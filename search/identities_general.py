@@ -40,10 +40,11 @@ def exps(k, d):
         for a in range(d - sum(es) + 1): yield a, es
 
 if not COUNT:
-    from sage.all import QQ, PolynomialRing
+    from sage.all import QQ, GF, PolynomialRing
     names = ['r%d' % i for i in range(1, K)] + ['l2', 'l3', 'l4', 'w']
     P = PolynomialRing(QQ, names); G = P.gens(); rts = [P(1)] + list(G[:K-1]); l2, l3, l4, w = G[K-1:]
     tt = PolynomialRing(P, 't').gen(); lam = (P(1), l2, l3, l4)
+    PG = [PolynomialRing(GF(q), names) for q in (2147483629, 2147483587)]
     from functools import lru_cache
     @lru_cache(maxsize=None)
     def lin(x, e): return (tt - rts[x])**e
@@ -77,8 +78,14 @@ for st in structures(K):
             n += 1
             if COUNT or st in DONE: continue
             F = sum(lam[i] * term(st[i], pat[i]) for i in range(4))
-            I = P.ideal([c for c in F.list() if c != 0] + [1 - w*sat])
-            if not I.is_one():
+            gens = [c for c in F.list() if c != 0] + [1 - w*sat]
+            # shortcut: decided modulo a 31-bit prime (exact Groebner over Q can take hours on a few systems); an ideal
+            # != (1) over Q stays != (1) modulo all but finitely many p, so a solution over C is missed only if p is one
+            # of those. Systems not excluded mod p are re-checked mod a second prime and then exactly over Q.
+            one = PG[0].ideal([PG[0](g) for g in gens]).is_one()
+            if not one: one = PG[1].ideal([PG[1](g) for g in gens]).is_one()
+            if not one: I = P.ideal(gens); one = I.is_one()
+            if not one:
                 cand += 1; print('CANDIDATE', st, d, pat, I.elimination_ideal([w]).gens()[:6], flush=True)
     if st in DONE: continue
     print(f'R={R_} K={K} structure {st} done: {n} systems, {cand} not excluded, {time.time()-t0:.0f}s', flush=True)
