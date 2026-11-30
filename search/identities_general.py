@@ -71,12 +71,32 @@ if os.environ.get('DONE') and os.path.exists(os.environ['DONE']):
     for l in open(os.environ['DONE']):
         if ' done: ' in l: DONE.add(ast.literal_eval(l.split('structure ', 1)[1].split(' done:')[0]))
         if l.startswith('PROGRESS '): st_, k_ = l[9:].rsplit(' ', 1); PROG[ast.literal_eval(st_)] = int(k_)
+def symmetries(st):
+    """maps pat -> equivalent pat: relabellings + term permutations fixing st (any nonzero root can be scaled to 1,
+    any lambda to 1), composed with t -> 1/t (swaps a and b). An identity for pat gives one for every image."""
+    L = 1 + max((x for t in st for x in t), default=0); out = []
+    for perm in itertools.permutations(range(L)):
+        for order in itertools.permutations(range(4)):
+            if tuple(tuple(sorted(perm[x] for x in st[o])) for o in order) != st: continue
+            def f(pat, d, perm=perm, order=order):
+                return tuple((pat[o][0], tuple(e for _, e in sorted(zip((perm[x] for x in st[o]), pat[o][1])))) for o in order)
+            out.append(f)
+    inv = lambda pat, d: tuple((d - a - sum(es), es) for a, es in pat)
+    return out + [lambda pat, d, f=f: f(inv(pat, d), d) for f in out]
+
+def canonical(st, syms, pat, d):   # keep one system per orbit: skip pat if an equivalent one is smaller
+    return all(not st_sorted_less(st, g(pat, d), pat) for g in syms)
+
+def st_sorted_less(st, q, pat):    # compare after the usual ordering of equal-structure terms
+    key = lambda x: tuple(sorted(zip(st, x)))
+    return key(q) < key(pat)
+
 n = cand = 0; t0 = tp = time.time(); idx = 0
 for st in structures(K):
     L = 1 + max((x for t in st for x in t), default=0)
     if not COUNT:
         for f_ in (FQ, F1, F2): f_.term.cache_clear()
-    loc = 0
+    loc = 0; syms = symmetries(st)
     dmin = max(R_*len(t) for t in st)
     for d in range(dmin, 2*K + 6 + 1):
         for pat in itertools.product(*[list(exps(len(t), d)) for t in st]):
@@ -88,6 +108,7 @@ for st in structures(K):
             if idx % nparts != part: continue
             n += 1; loc += 1
             if COUNT or st in DONE or loc <= PROG.get(st, 0): continue
+            if not canonical(st, syms, pat, d): continue
             if loc % 20000 == 0 or time.time() - tp > 300:   # all systems before this one are decided
                 print(f'PROGRESS {st} {loc - 1}', flush=True); tp = time.time()
             # shortcut: decided modulo a 31-bit prime (exact Groebner over Q can take hours on a few systems); an ideal
