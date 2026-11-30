@@ -71,7 +71,7 @@ if os.environ.get('DONE') and os.path.exists(os.environ['DONE']):
     for l in open(os.environ['DONE']):
         if ' done: ' in l: DONE.add(ast.literal_eval(l.split('structure ', 1)[1].split(' done:')[0]))
         if l.startswith('PROGRESS '): st_, k_ = l[9:].rsplit(' ', 1); PROG[ast.literal_eval(st_)] = int(k_)
-n = cand = 0; t0 = time.time(); idx = 0
+n = cand = 0; t0 = tp = time.time(); idx = 0
 for st in structures(K):
     L = 1 + max((x for t in st for x in t), default=0)
     if not COUNT:
@@ -88,7 +88,8 @@ for st in structures(K):
             if idx % nparts != part: continue
             n += 1; loc += 1
             if COUNT or st in DONE or loc <= PROG.get(st, 0): continue
-            if loc % 20000 == 0: print(f'PROGRESS {st} {loc - 1}', flush=True)   # all systems before this one are decided
+            if loc % 20000 == 0 or time.time() - tp > 300:   # all systems before this one are decided
+                print(f'PROGRESS {st} {loc - 1}', flush=True); tp = time.time()
             # shortcut: decided modulo a 31-bit prime (exact Groebner over Q can take hours on a few systems); an ideal
             # != (1) over Q stays != (1) modulo all but finitely many p, so a solution over C is missed only if p is one
             # of those. Systems not excluded mod p are re-checked mod a second prime and then exactly over Q.
