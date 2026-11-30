@@ -41,18 +41,28 @@ def exps(k, d):
 
 if not COUNT:
     from sage.all import QQ, GF, PolynomialRing
-    names = ['r%d' % i for i in range(1, K)] + ['l2', 'l3', 'l4', 'w']
-    P = PolynomialRing(QQ, names); G = P.gens(); rts = [P(1)] + list(G[:K-1]); l2, l3, l4, w = G[K-1:]
-    tt = PolynomialRing(P, 't').gen(); lam = (P(1), l2, l3, l4)
-    PG = [PolynomialRing(GF(q), names) for q in (2147483629, 2147483587)]
     from functools import lru_cache
-    @lru_cache(maxsize=None)
-    def lin(x, e): return (tt - rts[x])**e
-    @lru_cache(maxsize=3000)
-    def term(labels, pat):
-        a, es = pat; f = tt**a
-        for x, e in zip(labels, es): f *= lin(x, e)
-        return f
+    names = ['r%d' % i for i in range(1, K)] + ['l2', 'l3', 'l4', 'w']
+    class Field:
+        """polynomials built directly over the base field (converting Q -> GF(p) leaks memory in Sage)"""
+        def __init__(self, k):
+            self.P = PolynomialRing(k, names); G = self.P.gens()
+            self.rts = [self.P(1)] + list(G[:K-1]); self.lam = (self.P(1),) + tuple(G[K-1:K+2]); self.w = G[K+2]
+            self.tt = PolynomialRing(self.P, 't').gen(); self.term = lru_cache(maxsize=3000)(self._term)
+        def _term(self, labels, pat):
+            a, es = pat; f = self.tt**a
+            for x, e in zip(labels, es): f *= (self.tt - self.rts[x])**e
+            return f
+        def sat(self, L):
+            l = self.lam; s = l[1]*l[2]*l[3]
+            for i in range(1, L):
+                s *= self.rts[i]
+                for j in range(i): s *= self.rts[i] - self.rts[j]
+            return s
+        def ideal(self, st, pat, L):
+            F = sum(self.lam[i] * self.term(st[i], pat[i]) for i in range(4))
+            return self.P.ideal([c for c in F.list() if c != 0] + [1 - self.w*self.sat(L)])
+    FQ, F1, F2 = Field(QQ), Field(GF(2147483629)), Field(GF(2147483587))
 import os, ast
 DONE = set()
 if os.environ.get('DONE') and os.path.exists(os.environ['DONE']):
@@ -62,11 +72,7 @@ n = cand = 0; t0 = time.time(); idx = 0
 for st in structures(K):
     L = 1 + max((x for t in st for x in t), default=0)
     if not COUNT:
-        term.cache_clear()
-        sat = l2*l3*l4
-        for i in range(1, L):
-            sat *= rts[i]
-            for j in range(i): sat *= rts[i] - rts[j]
+        for f_ in (FQ, F1, F2): f_.term.cache_clear()
     dmin = max(R_*len(t) for t in st)
     for d in range(dmin, 2*K + 6 + 1):
         for pat in itertools.product(*[list(exps(len(t), d)) for t in st]):
@@ -78,16 +84,16 @@ for st in structures(K):
             if idx % nparts != part: continue
             n += 1
             if COUNT or st in DONE: continue
-            F = sum(lam[i] * term(st[i], pat[i]) for i in range(4))
-            gens = [c for c in F.list() if c != 0] + [1 - w*sat]
             # shortcut: decided modulo a 31-bit prime (exact Groebner over Q can take hours on a few systems); an ideal
             # != (1) over Q stays != (1) modulo all but finitely many p, so a solution over C is missed only if p is one
             # of those. Systems not excluded mod p are re-checked mod a second prime and then exactly over Q.
-            one = PG[0].ideal([PG[0](g) for g in gens]).is_one()
+            one = F1.ideal(st, pat, L).is_one()
+            if not one: one = F2.ideal(st, pat, L).is_one()
+            if not one: I = FQ.ideal(st, pat, L); one = I.is_one()
             if not one: one = PG[1].ideal([PG[1](g) for g in gens]).is_one()
             if not one: I = P.ideal(gens); one = I.is_one()
             if not one:
-                cand += 1; print('CANDIDATE', st, d, pat, I.elimination_ideal([w]).gens()[:6], flush=True)
+                cand += 1; print('CANDIDATE', st, d, pat, I.elimination_ideal([FQ.w]).gens()[:6], flush=True)
     if st in DONE: continue
     print(f'R={R_} K={K} structure {st} done: {n} systems, {cand} not excluded, {time.time()-t0:.0f}s', flush=True)
 print(f'R={R_} K={K} part {part}/{nparts} FINISHED: {n} systems, {cand} not excluded', flush=True)
