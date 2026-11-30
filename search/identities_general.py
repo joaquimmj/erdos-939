@@ -63,6 +63,8 @@ if not COUNT:
             F = sum(self.lam[i] * self.term(st[i], pat[i]) for i in range(4))
             return self.P.ideal([c for c in F.list() if c != 0] + [1 - self.w*self.sat(L)])
     FQ, F1, F2 = Field(QQ), Field(GF(2147483629)), Field(GF(2147483587))
+    def is_one(I):   # slimgb is ~4x faster than std here; the ideal is (1) iff its Groebner basis has a nonzero constant
+        return any(g.is_constant() and g != 0 for g in I.groebner_basis('libsingular:slimgb'))
 import os, ast
 DONE = set(); PROG = {}   # PROG: structure -> systems of this part already decided (workers are restarted: Singular leaks)
 if os.environ.get('DONE') and os.path.exists(os.environ['DONE']):
@@ -90,13 +92,10 @@ for st in structures(K):
             # shortcut: decided modulo a 31-bit prime (exact Groebner over Q can take hours on a few systems); an ideal
             # != (1) over Q stays != (1) modulo all but finitely many p, so a solution over C is missed only if p is one
             # of those. Systems not excluded mod p are re-checked mod a second prime and then exactly over Q.
-            one = F1.ideal(st, pat, L).is_one()
-            if not one: one = F2.ideal(st, pat, L).is_one()
-            if not one: I = FQ.ideal(st, pat, L); one = I.is_one()
-            if not one: one = PG[1].ideal([PG[1](g) for g in gens]).is_one()
-            if not one: I = P.ideal(gens); one = I.is_one()
-            if not one:
-                cand += 1; print('CANDIDATE', st, d, pat, I.elimination_ideal([FQ.w]).gens()[:6], flush=True)
+            one = is_one(F1.ideal(st, pat, L))
+            if not one: one = is_one(F2.ideal(st, pat, L))
+            if not one:      # survives modulo both primes: logged, analysed exactly over Q afterwards (can take hours)
+                cand += 1; print('MODSURVIVOR', st, d, pat, flush=True)
     if st in DONE: continue
     print(f'R={R_} K={K} structure {st} done: {n} systems, {cand} not excluded, {time.time()-t0:.0f}s', flush=True)
 print(f'R={R_} K={K} part {part}/{nparts} FINISHED: {n} systems, {cand} not excluded', flush=True)
