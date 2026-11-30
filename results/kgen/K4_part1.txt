@@ -1,0 +1,4 @@
+R=5 K=4 structure ((0,), (0,), (0,), (1,)) done: 75399 systems, 0 not excluded, 89s
+R=5 K=4 structure ((0,), (0,), (1,), (1,)) done: 189891 systems, 0 not excluded, 206s
+R=5 K=4 structure ((0,), (0,), (1,), (2,)) done: 421689 systems, 0 not excluded, 438s
+CANDIDATE ((0,), (1,), (2,), (3,)) 6 ((1, (5,)), (0, (5,)), (1, (5,)), (0, (5,))) [l4 - 5, l3 + 1, l2 - 5, r2 + 1, r1 + r3, 5*r3^2 - 1]

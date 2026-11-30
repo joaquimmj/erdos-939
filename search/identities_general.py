@@ -44,6 +44,14 @@ if not COUNT:
     names = ['r%d' % i for i in range(1, K)] + ['l2', 'l3', 'l4', 'w']
     P = PolynomialRing(QQ, names); G = P.gens(); rts = [P(1)] + list(G[:K-1]); l2, l3, l4, w = G[K-1:]
     tt = PolynomialRing(P, 't').gen(); lam = (P(1), l2, l3, l4)
+    from functools import lru_cache
+    @lru_cache(maxsize=None)
+    def lin(x, e): return (tt - rts[x])**e
+    @lru_cache(maxsize=200000)
+    def term(labels, pat):
+        a, es = pat; f = tt**a
+        for x, e in zip(labels, es): f *= lin(x, e)
+        return f
 import os, ast
 DONE = set()
 if os.environ.get('DONE') and os.path.exists(os.environ['DONE']):
@@ -68,7 +76,7 @@ for st in structures(K):
             if idx % nparts != part: continue
             n += 1
             if COUNT or st in DONE: continue
-            F = sum(lam[i] * tt**pat[i][0] * P(1).parent()(1) * __import__('functools').reduce(lambda u, v: u*v, [(tt - rts[x])**e for x, e in zip(st[i], pat[i][1])], tt**0) for i in range(4))
+            F = sum(lam[i] * term(st[i], pat[i]) for i in range(4))
             I = P.ideal([c for c in F.list() if c != 0] + [1 - w*sat])
             if not I.is_one():
                 cand += 1; print('CANDIDATE', st, d, pat, I.elimination_ideal([w]).gens()[:6], flush=True)
