@@ -1,0 +1,1 @@
+R=5 H=3 maxroots=3 dmax=24 cs=1,2,-1: 4098928 projections, 0 genuine identities
