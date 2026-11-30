@@ -66,11 +66,15 @@ if not COUNT:
     def is_one(I):   # slimgb is ~4x faster than std here; the ideal is (1) iff its Groebner basis has a nonzero constant
         return any(g.is_constant() and g != 0 for g in I.groebner_basis('libsingular:slimgb'))
 import os, ast
-DONE = set(); PROG = {}   # PROG: structure -> systems of this part already decided (workers are restarted: Singular leaks)
+DONE = set(); PROG = {}; HARD = set()   # PROG: structure -> systems of this part already decided (workers are restarted: Singular leaks)
 if os.environ.get('DONE') and os.path.exists(os.environ['DONE']):
     for l in open(os.environ['DONE']):
         if ' done: ' in l: DONE.add(ast.literal_eval(l.split('structure ', 1)[1].split(' done:')[0]))
         if l.startswith('PROGRESS '): st_, k_ = l[9:].rsplit(' ', 1); PROG[ast.literal_eval(st_)] = int(k_)
+        if l.startswith('HARD '): st_, k_ = l[5:].rsplit(' ', 1); HARD.add((ast.literal_eval(st_), int(k_)))
+# EXACT=1: decide exactly over Q, skipping the first SKIP structures. The worker writes the system it is on to
+# DONE.cur; the supervisor kills a worker stuck on one system and appends 'HARD st loc' (left for separate treatment).
+EXACT = os.environ.get('EXACT') == '1'; SKIP = int(os.environ.get('SKIP', 0)); CUR = (os.environ.get('DONE') or 'x') + '.cur'
 def symmetries(st):
     """maps pat -> equivalent pat: relabellings + term permutations fixing st (any nonzero root can be scaled to 1,
     any lambda to 1), composed with t -> 1/t (swaps a and b). An identity for pat gives one for every image."""
@@ -91,8 +95,8 @@ def st_sorted_less(st, q, pat):    # compare after the usual ordering of equal-s
     key = lambda x: tuple(sorted(zip(st, x)))
     return key(q) < key(pat)
 
-n = cand = 0; t0 = tp = time.time(); idx = 0
-for st in structures(K):
+n = cand = 0; t0 = tp = tc = time.time(); idx = 0
+for nst, st in enumerate(structures(K)):
     L = 1 + max((x for t in st for x in t), default=0)
     if not COUNT:
         for f_ in (FQ, F1, F2): f_.term.cache_clear()
@@ -107,13 +111,19 @@ for st in structures(K):
             idx += 1
             if idx % nparts != part: continue
             n += 1; loc += 1
+            if EXACT and time.time() - tc > 60: open(CUR, 'a').close(); os.utime(CUR); tc = time.time()   # alive while enumerating
             if COUNT or st in DONE or loc <= PROG.get(st, 0): continue
-            if not canonical(st, syms, pat, d): continue
+            if not canonical(st, syms, pat, d) or (EXACT and nst < SKIP): continue
+            if (st, loc) in HARD: print('UNRESOLVED', st, loc, d, pat, flush=True); continue
             if loc % 20000 == 0 or time.time() - tp > 300:   # all systems before this one are decided
                 print(f'PROGRESS {st} {loc - 1}', flush=True); tp = time.time()
             # shortcut: decided modulo a 31-bit prime (exact Groebner over Q can take hours on a few systems); an ideal
             # != (1) over Q stays != (1) modulo all but finitely many p, so a solution over C is missed only if p is one
             # of those. Systems not excluded mod p are re-checked mod a second prime and then exactly over Q.
+            if EXACT:
+                with open(CUR, 'w') as fc: fc.write(f'{st} {loc}')
+                if not is_one(FQ.ideal(st, pat, L)): cand += 1; print('SURVIVOR', st, d, pat, flush=True)
+                continue
             one = is_one(F1.ideal(st, pat, L))
             if not one: one = is_one(F2.ideal(st, pat, L))
             if not one:      # survives modulo both primes: logged, analysed exactly over Q afterwards (can take hours)
