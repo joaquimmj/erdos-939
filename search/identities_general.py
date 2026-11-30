@@ -64,15 +64,17 @@ if not COUNT:
             return self.P.ideal([c for c in F.list() if c != 0] + [1 - self.w*self.sat(L)])
     FQ, F1, F2 = Field(QQ), Field(GF(2147483629)), Field(GF(2147483587))
 import os, ast
-DONE = set()
+DONE = set(); PROG = {}   # PROG: structure -> systems of this part already decided (workers are restarted: Singular leaks)
 if os.environ.get('DONE') and os.path.exists(os.environ['DONE']):
     for l in open(os.environ['DONE']):
         if ' done: ' in l: DONE.add(ast.literal_eval(l.split('structure ', 1)[1].split(' done:')[0]))
+        if l.startswith('PROGRESS '): st_, k_ = l[9:].rsplit(' ', 1); PROG[ast.literal_eval(st_)] = int(k_)
 n = cand = 0; t0 = time.time(); idx = 0
 for st in structures(K):
     L = 1 + max((x for t in st for x in t), default=0)
     if not COUNT:
         for f_ in (FQ, F1, F2): f_.term.cache_clear()
+    loc = 0
     dmin = max(R_*len(t) for t in st)
     for d in range(dmin, 2*K + 6 + 1):
         for pat in itertools.product(*[list(exps(len(t), d)) for t in st]):
@@ -82,8 +84,9 @@ for st in structures(K):
             if any(st[i] == st[j] and pat[i] < pat[j] for i in range(4) for j in range(i)): continue    # equal structures: order them
             idx += 1
             if idx % nparts != part: continue
-            n += 1
-            if COUNT or st in DONE: continue
+            n += 1; loc += 1
+            if COUNT or st in DONE or loc <= PROG.get(st, 0): continue
+            if loc % 20000 == 0: print(f'PROGRESS {st} {loc - 1}', flush=True)   # all systems before this one are decided
             # shortcut: decided modulo a 31-bit prime (exact Groebner over Q can take hours on a few systems); an ideal
             # != (1) over Q stays != (1) modulo all but finitely many p, so a solution over C is missed only if p is one
             # of those. Systems not excluded mod p are re-checked mod a second prime and then exactly over Q.
