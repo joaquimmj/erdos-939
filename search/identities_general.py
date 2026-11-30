@@ -48,7 +48,7 @@ if not COUNT:
     from functools import lru_cache
     @lru_cache(maxsize=None)
     def lin(x, e): return (tt - rts[x])**e
-    @lru_cache(maxsize=200000)
+    @lru_cache(maxsize=3000)
     def term(labels, pat):
         a, es = pat; f = tt**a
         for x, e in zip(labels, es): f *= lin(x, e)
@@ -62,6 +62,7 @@ n = cand = 0; t0 = time.time(); idx = 0
 for st in structures(K):
     L = 1 + max((x for t in st for x in t), default=0)
     if not COUNT:
+        term.cache_clear()
         sat = l2*l3*l4
         for i in range(1, L):
             sat *= rts[i]
