@@ -130,9 +130,15 @@ famille de solutions de dimension 1 (degré 4).
 en √5 ci-dessus (s = 0), qui n'est pas rationnelle.** Avec les propositions 1 et 2, tous les cas K <= 4 sont traités.
 Reste ouvert : K >= 5 (la borne devient d <= 2K − 6 + Σ min(a_i, 2) + Σ min(b_i, 2)), et les mécanismes hors de ce cadre.
 
-## Cas K = 5 : en cours (30/11/2026)
-`search/identities_general.py 5 5 part 4` : 36 098 358 systèmes en 26 structures de racines. Structures 1 à 5 décidées
-exactement sur Q ; à partir de la structure 6, chaque système est exclu modulo deux premiers de 31 bits (2147483629,
-2147483587), les survivants éventuels étant à revérifier sur Q. **Structures 1 à 7 terminées (23 617 577 systèmes) :
-aucun système non exclu.** La structure 8, ((0,), (1,), (2,), (3, 4)) (cinq racines distinctes), est lente en degré 10–11
-(≈ 1 s par système), instantanée au-delà. Sorties dans `results/kgen/K5_part*.txt` (ajoutées à la fin du calcul).
+## Cas K = 5 : fermé modulo deux premiers (30/11/2026, preuve assistée par ordinateur)
+`search/identities_general.py 5 5 part 4` : 26 structures de racines, **36 098 358 systèmes, aucun non exclu**
+(`results/kgen/K5_part*.txt`). Structures 1 à 5 décidées exactement sur Q ; structures 6 à 26 : chaque système est exclu
+modulo deux premiers de 31 bits (2147483629, 2147483587). Un idéal différent de (1) sur Q le reste modulo tous les
+premiers sauf un nombre fini, donc une identité sur C ne pourrait être manquée que si ces deux premiers tombaient tous
+deux parmi ces exceptions (pas une preuve formelle, mais une certitude pratique ; une vérification exacte sur Q des
+structures 6 à 26 reste à faire pour une preuve complète). À partir de la structure 8, un seul système par orbite
+sous les symétries (renommage des racines, permutation des termes de même structure, t -> 1/t qui échange a et b) :
+une identité pour un motif en donne une pour chaque image. Test : chaque orbite garde exactement un représentant
+(structures 1, 2, 3, 8). La même borne du wronskien vaut (d <= 4 + Σ min(a_i, 2) + Σ min(b_i, 2) <= 16).
+**Conséquence : aucune identité de Price à quatre termes avec K <= 5 n'existe pour r = 5 (hors l'identité en √5 de K = 4,
+non rationnelle), sous la réserve modulaire ci-dessus pour K = 5.** Reste ouvert : K >= 6 et les mécanismes hors de ce cadre.
