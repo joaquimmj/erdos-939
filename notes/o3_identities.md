@@ -133,6 +133,6 @@ Reste ouvert : K >= 5 (la borne devient d <= 2K − 6 + Σ min(a_i, 2) + Σ min(
 ## Cas K = 5 : en cours (30/11/2026)
 `search/identities_general.py 5 5 part 4` : 36 098 358 systèmes en 26 structures de racines. Structures 1 à 5 décidées
 exactement sur Q ; à partir de la structure 6, chaque système est exclu modulo deux premiers de 31 bits (2147483629,
-2147483587), les survivants éventuels étant à revérifier sur Q. **Structures 1 à 7 terminées (23617577 systèmes) :
+2147483587), les survivants éventuels étant à revérifier sur Q. **Structures 1 à 7 terminées (23 617 577 systèmes) :
 aucun système non exclu.** La structure 8, ((0,), (1,), (2,), (3, 4)) (cinq racines distinctes), est lente en degré 10–11
 (≈ 1 s par système), instantanée au-delà. Sorties dans `results/kgen/K5_part*.txt` (ajoutées à la fin du calcul).
