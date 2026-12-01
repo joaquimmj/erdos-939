@@ -156,3 +156,9 @@ La preuve exacte pour K = 5 se réduit donc à ces 16 systèmes.
 (chacun en moins de 80 min). La réserve modulaire ci-dessus tombe : **aucune identité de Price à quatre termes avec
 K <= 5 n'existe pour r = 5 (hors l'identité en √5 de K = 4, non rationnelle), preuve exacte sur Q assistée par ordinateur.**
 Reste ouvert : K >= 6 et les mécanismes hors de ce cadre.
+
+**K = 6 : mesure de faisabilité (01/12/2026).** 59 structures. Le simple comptage prend ~13 min par structure
+(20 154 475 systèmes pour chacune des deux premières, 9 982 008 pour la troisième : `results/kgen/counts_R5_K6.txt`),
+soit ~1 milliard de systèmes au total. Décision mod p : ~3 200 systèmes/s par cœur sur les structures à 2 racines,
+mais ~1 s par système sur celles à 5–6 racines (même après réduction par symétries) : plusieurs semaines sur 4 cœurs.
+La force brute ne suffit pas pour K = 6 ; il faut d'abord une réduction théorique (structures ou exposants).
