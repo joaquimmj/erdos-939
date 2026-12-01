@@ -74,7 +74,9 @@ if not COUNT:
         def ideal(self, st, pat, L):
             F = sum(self.lam[i] * self.term(st[i], pat[i]) for i in range(4))
             return self.P.ideal([c for c in F.list() if c != 0] + [1 - self.w*self.sat(L)])
-    FQ, F1, F2 = Field(QQ), Field(GF(2147483629)), Field(GF(2147483587))
+    # primes < 2^29: Singular handles them natively (larger ones leak ~8 KB per Groebner basis and run 2x slower);
+    # the K = 5 mod-p run used 2147483629 and 2147483587
+    FQ, F1, F2 = Field(QQ), Field(GF(536870909)), Field(GF(536870879))
     def is_one(I):   # slimgb is ~4x faster than std here; the ideal is (1) iff its Groebner basis has a nonzero constant
         return any(g.is_constant() and g != 0 for g in I.groebner_basis('libsingular:slimgb'))
 import os, ast
@@ -86,7 +88,7 @@ if os.environ.get('DONE') and os.path.exists(os.environ['DONE']):
         if l.startswith('HARD '): st_, k_ = l[5:].rsplit(' ', 1); k_ = (ast.literal_eval(st_), int(k_)); HARD[k_] = HARD.get(k_, 0) + 1
 # EXACT=1: decide exactly over Q, skipping the first SKIP structures. The worker writes the system it is on to
 # DONE.cur; the supervisor kills a worker stuck on one system and appends 'HARD st loc' (left for separate treatment).
-MODT = float(os.environ.get('MODT', 0)); EXACT = os.environ.get('EXACT') == '1'; SKIP = int(os.environ.get('SKIP', 0)); CUR = (os.environ.get('DONE') or 'x') + '.cur'
+MODT = float(os.environ.get('MODT', 0)); MAXRSS = int(os.environ.get('MAXRSS', 0)); import resource; EXACT = os.environ.get('EXACT') == '1'; SKIP = int(os.environ.get('SKIP', 0)); CUR = (os.environ.get('DONE') or 'x') + '.cur'
 def symmetries(st):
     """maps pat -> equivalent pat: relabellings + term permutations fixing st (any nonzero root can be scaled to 1,
     any lambda to 1), composed with t -> 1/t (swaps a and b). An identity for pat gives one for every image."""
@@ -133,6 +135,8 @@ for nst, st in enumerate(structures(K)):
             if not canonical(st, syms, pat, d) or (EXACT and nst < SKIP): continue
             if loc % 20000 == 0 or time.time() - tp > 60:   # all systems before this one are decided
                 print(f'PROGRESS {st} {loc - 1}', flush=True); tp = time.time()
+                # Singular leaks ~0.5 GB/min here: exit right after a checkpoint, the supervisor restarts the part
+                if MAXRSS and resource.getrusage(resource.RUSAGE_SELF).ru_maxrss > MAXRSS: sys.exit(0)
             if HARD.get((st, loc), 0) >= 2: print('UNRESOLVED', st, loc, d, pat, flush=True); continue
             if (st, loc) in HARD:      # exact Groebner over Q stuck on it: try the 4x4 minors (lambdas eliminated)
                 with open(CUR, 'w') as fc: fc.write(f'{st} {loc}')

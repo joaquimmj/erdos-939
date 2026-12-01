@@ -12,7 +12,7 @@ n=0
 for p in 0 1 2 3; do
   f=/home/user/k6out/K6_part$p.txt
   if grep -q FINISHED $f 2>/dev/null; then n=$((n+1)); continue; fi
-  pgrep -f "identities_general.py 5 6 $p 4" >/dev/null || (MODT=2 DONE=$f nohup setsid /home/user/sage-venv/bin/python identities_general.py 5 6 $p 4 >> $f 2>&1 &)
+  pgrep -f "identities_general.py 5 6 $p 4" >/dev/null || (MODT=2 MAXRSS=1500000 DONE=$f nohup setsid /home/user/sage-venv/bin/python identities_general.py 5 6 $p 4 >> $f 2>&1 &)
 done
 [ $n = 4 ] && echo "exit 0" > /home/user/job6.done
 grep -h "done:" /home/user/k6out/K6_part*.txt | wc -l
