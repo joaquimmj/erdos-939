@@ -42,6 +42,7 @@ def exps(k, d):
 if not COUNT:
     from sage.all import QQ, GF, PolynomialRing
     from functools import lru_cache
+    from cysignals.alarm import alarm, AlarmInterrupt, cancel_alarm
     names = ['r%d' % i for i in range(1, K)] + ['l2', 'l3', 'l4', 'w']
     class Field:
         """polynomials built directly over the base field (converting Q -> GF(p) leaks memory in Sage)"""
@@ -85,7 +86,7 @@ if os.environ.get('DONE') and os.path.exists(os.environ['DONE']):
         if l.startswith('HARD '): st_, k_ = l[5:].rsplit(' ', 1); k_ = (ast.literal_eval(st_), int(k_)); HARD[k_] = HARD.get(k_, 0) + 1
 # EXACT=1: decide exactly over Q, skipping the first SKIP structures. The worker writes the system it is on to
 # DONE.cur; the supervisor kills a worker stuck on one system and appends 'HARD st loc' (left for separate treatment).
-EXACT = os.environ.get('EXACT') == '1'; SKIP = int(os.environ.get('SKIP', 0)); CUR = (os.environ.get('DONE') or 'x') + '.cur'
+MODT = float(os.environ.get('MODT', 0)); EXACT = os.environ.get('EXACT') == '1'; SKIP = int(os.environ.get('SKIP', 0)); CUR = (os.environ.get('DONE') or 'x') + '.cur'
 def symmetries(st):
     """maps pat -> equivalent pat: relabellings + term permutations fixing st (any nonzero root can be scaled to 1,
     any lambda to 1), composed with t -> 1/t (swaps a and b). An identity for pat gives one for every image."""
@@ -147,8 +148,12 @@ for nst, st in enumerate(structures(K)):
                 if d <= 2*K + 1 and is_one(FQ.minors(st, pat, L)): continue
                 if not is_one(FQ.ideal(st, pat, L)): cand += 1; print('SURVIVOR', st, d, pat, flush=True)
                 continue
-            one = is_one(F1.ideal(st, pat, L))
-            if not one: one = is_one(F2.ideal(st, pat, L))
+            try:     # MODT seconds per system mod p (0: no limit); slower ones are logged MODHARD, decided apart
+                if MODT: alarm(MODT)
+                one = is_one(F1.ideal(st, pat, L))
+                if not one: one = is_one(F2.ideal(st, pat, L))
+                if MODT: cancel_alarm()
+            except AlarmInterrupt: print('MODHARD', st, loc, d, pat, flush=True); continue
             if not one:      # survives modulo both primes: logged, analysed exactly over Q afterwards (can take hours)
                 cand += 1; print('MODSURVIVOR', st, d, pat, flush=True)
     if st not in COUNTS:
