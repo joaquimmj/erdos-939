@@ -125,19 +125,21 @@ for nst, st in enumerate(structures(K)):
             if EXACT and time.time() - tc > 60: open(CUR, 'a').close(); os.utime(CUR); tc = time.time()   # alive while enumerating
             if COUNT or st in DONE or loc <= PROG.get(st, 0): continue
             if not canonical(st, syms, pat, d) or (EXACT and nst < SKIP): continue
+            if loc % 20000 == 0 or time.time() - tp > 60:   # all systems before this one are decided
+                print(f'PROGRESS {st} {loc - 1}', flush=True); tp = time.time()
             if HARD.get((st, loc), 0) >= 2: print('UNRESOLVED', st, loc, d, pat, flush=True); continue
             if (st, loc) in HARD:      # exact Groebner over Q stuck on it: try the 4x4 minors (lambdas eliminated)
                 with open(CUR, 'w') as fc: fc.write(f'{st} {loc}')
                 if is_one(FQ.minors(st, pat, L)): print('MINORS', st, loc, d, pat, flush=True)
                 else: print('UNRESOLVED', st, loc, d, pat, flush=True)
                 continue
-            if loc % 20000 == 0 or time.time() - tp > 300:   # all systems before this one are decided
-                print(f'PROGRESS {st} {loc - 1}', flush=True); tp = time.time()
             # shortcut: decided modulo a 31-bit prime (exact Groebner over Q can take hours on a few systems); an ideal
             # != (1) over Q stays != (1) modulo all but finitely many p, so a solution over C is missed only if p is one
             # of those. Systems not excluded mod p are re-checked mod a second prime and then exactly over Q.
             if EXACT:
                 with open(CUR, 'w') as fc: fc.write(f'{st} {loc}')
+                # low degree: Groebner over Q of the full system often stalls, the minors (4 fewer unknowns) do not
+                if d <= 2*K + 1 and is_one(FQ.minors(st, pat, L)): continue
                 if not is_one(FQ.ideal(st, pat, L)): cand += 1; print('SURVIVOR', st, d, pat, flush=True)
                 continue
             one = is_one(F1.ideal(st, pat, L))
