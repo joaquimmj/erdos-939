@@ -107,7 +107,12 @@ def st_sorted_less(st, q, pat):    # compare after the usual ordering of equal-s
     return key(q) < key(pat)
 
 n = cand = 0; t0 = tp = tc = time.time(); idx = 0
+# idx advance of each structure (all parts), cached so restarted workers skip finished structures without enumerating
+CNT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'results', 'kgen', f'counts_R{R_}_K{K}.txt')
+COUNTS = {ast.literal_eval(l.rsplit(' ', 1)[0]): int(l.rsplit(' ', 1)[1]) for l in open(CNT)} if os.path.exists(CNT) else {}
 for nst, st in enumerate(structures(K)):
+    if not COUNT and st in COUNTS and (st in DONE or (EXACT and nst < SKIP)): idx += COUNTS[st]; continue
+    idx0 = idx
     L = 1 + max((x for t in st for x in t), default=0)
     if not COUNT:
         for f_ in (FQ, F1, F2): f_.term.cache_clear()
@@ -146,6 +151,8 @@ for nst, st in enumerate(structures(K)):
             if not one: one = is_one(F2.ideal(st, pat, L))
             if not one:      # survives modulo both primes: logged, analysed exactly over Q afterwards (can take hours)
                 cand += 1; print('MODSURVIVOR', st, d, pat, flush=True)
+    if st not in COUNTS:
+        with open(CNT, 'a') as fc: fc.write(f'{st} {idx - idx0}\n')
     if st in DONE: continue
     print(f'R={R_} K={K} structure {st} done: {n} systems, {cand} not excluded, {time.time()-t0:.0f}s', flush=True)
 print(f'R={R_} K={K} part {part}/{nparts} FINISHED: {n} systems, {cand} not excluded', flush=True)
