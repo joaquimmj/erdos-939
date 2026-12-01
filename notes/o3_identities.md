@@ -150,3 +150,9 @@ par l'idéal des mineurs 4×4 (λ éliminés ; mineurs = (1) suffit à exclure).
 structure `((), (0,), (1, 2), (3, 4))` loc 3055, 13810, 15930, 16240 (d = 12–13) ; structure `((0,), (1,), (2,), (3, 4))`
 loc 1188, 1190, 1192, 1197, 1579, 1587, 1588 (d = 10), 6061, 11660, 11715, 11720, 11724 (d = 11).
 La preuve exacte pour K = 5 se réduit donc à ces 16 systèmes.
+
+**K = 5 fermé exactement sur Q (01/12/2026).** Les 16 systèmes restants, relancés sans limite de temps
+(`search/decide_one.py`, sorties `results/kgen/hard16/*.out`), sont tous exclus par l'idéal des mineurs 4×4 sur Q
+(chacun en moins de 80 min). La réserve modulaire ci-dessus tombe : **aucune identité de Price à quatre termes avec
+K <= 5 n'existe pour r = 5 (hors l'identité en √5 de K = 4, non rationnelle), preuve exacte sur Q assistée par ordinateur.**
+Reste ouvert : K >= 6 et les mécanismes hors de ce cadre.
