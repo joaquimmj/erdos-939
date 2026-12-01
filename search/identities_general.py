@@ -59,6 +59,17 @@ if not COUNT:
                 s *= self.rts[i]
                 for j in range(i): s *= self.rts[i] - self.rts[j]
             return s
+        def minors(self, st, pat, L):
+            """4x4 minors of the coefficient matrix of the four terms (the lambdas eliminated), saturated as above:
+            (1) means the four terms are independent for every admissible choice of roots, so no relation at all"""
+            from sage.all import matrix
+            cols = [self.term(st[i], pat[i]).list() for i in range(4)]; n = max(len(c) for c in cols)
+            M = matrix(self.P, [[c[k] if k < len(c) else 0 for c in cols] for k in range(n)])
+            s = self.P(1)
+            for i in range(1, L):
+                s *= self.rts[i]
+                for j in range(i): s *= self.rts[i] - self.rts[j]
+            return self.P.ideal(M.minors(4) + [1 - self.w*s])
         def ideal(self, st, pat, L):
             F = sum(self.lam[i] * self.term(st[i], pat[i]) for i in range(4))
             return self.P.ideal([c for c in F.list() if c != 0] + [1 - self.w*self.sat(L)])
@@ -66,12 +77,12 @@ if not COUNT:
     def is_one(I):   # slimgb is ~4x faster than std here; the ideal is (1) iff its Groebner basis has a nonzero constant
         return any(g.is_constant() and g != 0 for g in I.groebner_basis('libsingular:slimgb'))
 import os, ast
-DONE = set(); PROG = {}; HARD = set()   # PROG: structure -> systems of this part already decided (workers are restarted: Singular leaks)
+DONE = set(); PROG = {}; HARD = {}   # PROG: structure -> systems of this part already decided (workers are restarted: Singular leaks)
 if os.environ.get('DONE') and os.path.exists(os.environ['DONE']):
     for l in open(os.environ['DONE']):
         if ' done: ' in l: DONE.add(ast.literal_eval(l.split('structure ', 1)[1].split(' done:')[0]))
         if l.startswith('PROGRESS '): st_, k_ = l[9:].rsplit(' ', 1); PROG[ast.literal_eval(st_)] = int(k_)
-        if l.startswith('HARD '): st_, k_ = l[5:].rsplit(' ', 1); HARD.add((ast.literal_eval(st_), int(k_)))
+        if l.startswith('HARD '): st_, k_ = l[5:].rsplit(' ', 1); k_ = (ast.literal_eval(st_), int(k_)); HARD[k_] = HARD.get(k_, 0) + 1
 # EXACT=1: decide exactly over Q, skipping the first SKIP structures. The worker writes the system it is on to
 # DONE.cur; the supervisor kills a worker stuck on one system and appends 'HARD st loc' (left for separate treatment).
 EXACT = os.environ.get('EXACT') == '1'; SKIP = int(os.environ.get('SKIP', 0)); CUR = (os.environ.get('DONE') or 'x') + '.cur'
@@ -114,7 +125,12 @@ for nst, st in enumerate(structures(K)):
             if EXACT and time.time() - tc > 60: open(CUR, 'a').close(); os.utime(CUR); tc = time.time()   # alive while enumerating
             if COUNT or st in DONE or loc <= PROG.get(st, 0): continue
             if not canonical(st, syms, pat, d) or (EXACT and nst < SKIP): continue
-            if (st, loc) in HARD: print('UNRESOLVED', st, loc, d, pat, flush=True); continue
+            if HARD.get((st, loc), 0) >= 2: print('UNRESOLVED', st, loc, d, pat, flush=True); continue
+            if (st, loc) in HARD:      # exact Groebner over Q stuck on it: try the 4x4 minors (lambdas eliminated)
+                with open(CUR, 'w') as fc: fc.write(f'{st} {loc}')
+                if is_one(FQ.minors(st, pat, L)): print('MINORS', st, loc, d, pat, flush=True)
+                else: print('UNRESOLVED', st, loc, d, pat, flush=True)
+                continue
             if loc % 20000 == 0 or time.time() - tp > 300:   # all systems before this one are decided
                 print(f'PROGRESS {st} {loc - 1}', flush=True); tp = time.time()
             # shortcut: decided modulo a 31-bit prime (exact Groebner over Q can take hours on a few systems); an ideal
