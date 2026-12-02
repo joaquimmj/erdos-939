@@ -137,6 +137,7 @@ for nst, st in enumerate(structures(K)):
                 print(f'PROGRESS {st} {loc - 1}', flush=True); tp = time.time()
                 # Singular leaks ~0.5 GB/min here: exit right after a checkpoint, the supervisor restarts the part
                 if MAXRSS and resource.getrusage(resource.RUSAGE_SELF).ru_maxrss > MAXRSS: sys.exit(0)
+            if not EXACT and (st, loc) in HARD: print('MODHARD', st, loc, d, pat, flush=True); continue   # watchdog-killed
             if HARD.get((st, loc), 0) >= 2: print('UNRESOLVED', st, loc, d, pat, flush=True); continue
             if (st, loc) in HARD:      # exact Groebner over Q stuck on it: try the 4x4 minors (lambdas eliminated)
                 with open(CUR, 'w') as fc: fc.write(f'{st} {loc}')
@@ -158,8 +159,11 @@ for nst, st in enumerate(structures(K)):
                 if not one: one = is_one(F2.ideal(st, pat, L))
                 if MODT: cancel_alarm()
             except AlarmInterrupt:   # full system slow (5-6 roots): the 4x4 minors (lambdas eliminated) usually take < 0.5 s
+                # the alarm does not always interrupt the minors: the supervisor kills a worker whose CUR is stale
+                with open(CUR, 'w') as fc: fc.write(f'{st} {loc}')
                 try: alarm(MODT); one = is_one(F1.minors(st, pat, L)); cancel_alarm()
                 except AlarmInterrupt: print('MODHARD', st, loc, d, pat, flush=True); continue
+                finally: open(CUR, 'w').close()
             if not one:      # survives modulo both primes: logged, analysed exactly over Q afterwards (can take hours)
                 cand += 1; print('MODSURVIVOR', st, d, pat, flush=True)
     if st not in COUNTS:

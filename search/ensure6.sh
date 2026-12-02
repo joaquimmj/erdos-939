@@ -12,6 +12,10 @@ n=0
 for p in 0 1 2 3; do
   f=/home/user/k6out/K6_part$p.txt
   if grep -q FINISHED $f 2>/dev/null; then n=$((n+1)); continue; fi
+  # stuck in the minors fallback for over 2 min: kill, log HARD (the restarted worker reports it MODHARD and moves on)
+  if [ -s $f.cur ] && [ $(( $(date +%s) - $(stat -c %Y $f.cur) )) -gt 120 ]; then
+    pkill -f "identities_general.py 5 6 $p 4"; echo "HARD $(cat $f.cur)" >> $f; : > $f.cur; sleep 1
+  fi
   pgrep -f "identities_general.py 5 6 $p 4" >/dev/null || (MODT=2 MAXRSS=1500000 DONE=$f nohup setsid /home/user/sage-venv/bin/python identities_general.py 5 6 $p 4 >> $f 2>&1 &)
 done
 [ $n = 4 ] && echo "exit 0" > /home/user/job6.done
