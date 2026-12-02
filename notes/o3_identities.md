@@ -162,3 +162,13 @@ Reste ouvert : K >= 6 et les mécanismes hors de ce cadre.
 soit ~1 milliard de systèmes au total. Décision mod p : ~3 200 systèmes/s par cœur sur les structures à 2 racines,
 mais ~1 s par système sur celles à 5–6 racines (même après réduction par symétries) : plusieurs semaines sur 4 cœurs.
 La force brute ne suffit pas pour K = 6 ; il faut d'abord une réduction théorique (structures ou exposants).
+
+## Cas K = 6 : classification modulo p (02/12/2026)
+`search/identities_general.py 5 6 part 4` (supervision `search/ensure6.sh`, `search/loop6.sh`) : 59 structures,
+**619 267 868 systèmes, aucun MODSURVIVOR** (`results/kgen/K6_part*.txt`, comptes `results/kgen/counts_R5_K6.txt`).
+Structures 1–4 décidées modulo 2147483629 / 2147483587, la suite modulo 536870909 / 536870879 (premiers < 2^29 :
+Singular les traite nativement ; les grands fuyaient ~8 Ko par base de Gröbner). Par système : idéal complet ≤ 0,5 s,
+sinon mineurs 4×4 ≤ 2 s, sinon noté MODHARD (9 148 systèmes, surtout structures à 5–6 racines, degrés 13–18).
+Second passage en cours (`search/decide_modhard.py`, 300 s par système, sorties `results/kgen/MH_part*.txt`) :
+au 02/12 18 h, 1 458 exclus, 12 TIMEOUT, 9 STUCK, aucun non exclu. Même réserve modulaire que K = 5 avant la
+vérification exacte : il faudra une passe exacte sur Q pour une preuve.
