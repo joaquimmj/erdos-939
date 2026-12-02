@@ -153,11 +153,13 @@ for nst, st in enumerate(structures(K)):
                 if not is_one(FQ.ideal(st, pat, L)): cand += 1; print('SURVIVOR', st, d, pat, flush=True)
                 continue
             try:     # MODT seconds per system mod p (0: no limit); slower ones are logged MODHARD, decided apart
-                if MODT: alarm(MODT)
+                if MODT: alarm(min(MODT, 0.5))
                 one = is_one(F1.ideal(st, pat, L))
                 if not one: one = is_one(F2.ideal(st, pat, L))
                 if MODT: cancel_alarm()
-            except AlarmInterrupt: print('MODHARD', st, loc, d, pat, flush=True); continue
+            except AlarmInterrupt:   # full system slow (5-6 roots): the 4x4 minors (lambdas eliminated) usually take < 0.5 s
+                try: alarm(MODT); one = is_one(F1.minors(st, pat, L)); cancel_alarm()
+                except AlarmInterrupt: print('MODHARD', st, loc, d, pat, flush=True); continue
             if not one:      # survives modulo both primes: logged, analysed exactly over Q afterwards (can take hours)
                 cand += 1; print('MODSURVIVOR', st, d, pat, flush=True)
     if st not in COUNTS:
