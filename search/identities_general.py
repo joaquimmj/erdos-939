@@ -110,6 +110,7 @@ def st_sorted_less(st, q, pat):    # compare after the usual ordering of equal-s
     return key(q) < key(pat)
 
 n = cand = 0; t0 = tp = tc = time.time(); idx = 0
+if MODT: open(CUR, 'w').close()   # a stale CUR from an earlier worker would trip the supervisor's watchdog
 # idx advance of each structure (all parts), cached so restarted workers skip finished structures without enumerating
 CNT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'results', 'kgen', f'counts_R{R_}_K{K}.txt')
 COUNTS = {ast.literal_eval(l.rsplit(' ', 1)[0]): int(l.rsplit(' ', 1)[1]) for l in open(CNT)} if os.path.exists(CNT) else {}
@@ -130,7 +131,7 @@ for nst, st in enumerate(structures(K)):
             idx += 1
             if idx % nparts != part: continue
             n += 1; loc += 1
-            if EXACT and time.time() - tc > 60: open(CUR, 'a').close(); os.utime(CUR); tc = time.time()   # alive while enumerating
+            if (EXACT or MODT) and time.time() - tc > 60: open(CUR, 'a').close(); os.utime(CUR); tc = time.time()   # alive while enumerating
             if COUNT or st in DONE or loc <= PROG.get(st, 0): continue
             if not canonical(st, syms, pat, d) or (EXACT and nst < SKIP): continue
             if loc % 20000 == 0 or time.time() - tp > 60:   # all systems before this one are decided
@@ -153,17 +154,16 @@ for nst, st in enumerate(structures(K)):
                 if d <= 2*K + 1 and is_one(FQ.minors(st, pat, L)): continue
                 if not is_one(FQ.ideal(st, pat, L)): cand += 1; print('SURVIVOR', st, d, pat, flush=True)
                 continue
+            if MODT:   # the alarm does not always interrupt Singular: the supervisor kills a worker whose CUR is stale
+                with open(CUR, 'w') as fc: fc.write(f'{st} {loc}')
             try:     # MODT seconds per system mod p (0: no limit); slower ones are logged MODHARD, decided apart
                 if MODT: alarm(min(MODT, 0.5))
                 one = is_one(F1.ideal(st, pat, L))
                 if not one: one = is_one(F2.ideal(st, pat, L))
                 if MODT: cancel_alarm()
             except AlarmInterrupt:   # full system slow (5-6 roots): the 4x4 minors (lambdas eliminated) usually take < 0.5 s
-                # the alarm does not always interrupt the minors: the supervisor kills a worker whose CUR is stale
-                with open(CUR, 'w') as fc: fc.write(f'{st} {loc}')
                 try: alarm(MODT); one = is_one(F1.minors(st, pat, L)); cancel_alarm()
                 except AlarmInterrupt: print('MODHARD', st, loc, d, pat, flush=True); continue
-                finally: open(CUR, 'w').close()
             if not one:      # survives modulo both primes: logged, analysed exactly over Q afterwards (can take hours)
                 cand += 1; print('MODSURVIVOR', st, d, pat, flush=True)
     if st not in COUNTS:
