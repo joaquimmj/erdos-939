@@ -1,5 +1,5 @@
 # Decide MODHARD systems mod p without the 0.5 s / 2 s limits: usage decide_modhard.py in.txt out.txt
-# out gets 'ONE st loc' (excluded mod p), 'TIMEOUT st loc' (> 60 s) or 'NOTONE st loc d pat' (survives: check!).
+# out gets 'ONE st loc' (excluded mod p), 'TIMEOUT st loc' (> 15 s) or 'NOTONE st loc d pat' (survives: check!).
 # Restart-safe: skips systems already in out; a wrapper logs the one in out.cur if the process is killed.
 import sys, re, ast
 src, out = sys.argv[1], sys.argv[2]
@@ -18,7 +18,7 @@ for l in open(src):
     st, d, pat = ast.literal_eval(m[1]), int(m[3]), ast.literal_eval(m[4]); L = 1 + max(x for t in st for x in t)
     with open(out + '.cur', 'w') as fc: fc.write(key)
     try:
-        alarm(60); one = is_one(F1.minors(st, pat, L)) or is_one(F1.ideal(st, pat, L)); cancel_alarm()
+        alarm(15); one = is_one(F1.minors(st, pat, L)) or is_one(F1.ideal(st, pat, L)); cancel_alarm()
         r = 'ONE' if one else 'NOTONE'
     except AlarmInterrupt: r = 'TIMEOUT'
     with open(out, 'a') as fo: fo.write(f'{r} {key}' + (f' {d} {pat}' if r == 'NOTONE' else '') + '\n')
