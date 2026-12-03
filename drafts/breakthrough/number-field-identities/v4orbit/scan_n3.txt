@@ -1,0 +1,21 @@
+NONEMPTY n=3 grp=((5, 3),) b=1 chi=(-1,1) d=16 neq=4 dim=1
+NONEMPTY n=3 grp=((5, 3),) b=1 chi=(-1,-1) d=16 neq=4 dim=1
+NONEMPTY n=3 grp=((5, 3),) b=3 chi=(-1,-1) d=18 neq=4 dim=1
+NONEMPTY n=3 grp=((5, 2), (6, 1)) b=0 chi=(1,1) d=16 neq=5 dim=1
+NONEMPTY n=3 grp=((5, 2), (6, 1)) b=0 chi=(1,-1) d=16 neq=4 dim=2
+NONEMPTY n=3 grp=((5, 2), (6, 1)) b=0 chi=(-1,1) d=16 neq=4 dim=2
+NONEMPTY n=3 grp=((5, 2), (6, 1)) b=0 chi=(-1,-1) d=16 neq=4 dim=2
+NONEMPTY n=3 grp=((5, 1), (6, 2)) b=1 chi=(-1,-1) d=18 neq=4 dim=1
+NONEMPTY n=3 grp=((5, 1), (6, 1), (7, 1)) b=0 chi=(1,1) d=18 neq=5 dim=1
+NONEMPTY n=3 grp=((5, 1), (6, 1), (7, 1)) b=0 chi=(1,-1) d=18 neq=5 dim=1
+NONEMPTY n=3 grp=((5, 1), (6, 1), (7, 1)) b=0 chi=(-1,1) d=18 neq=5 dim=1
+NONEMPTY n=3 grp=((5, 1), (6, 1), (7, 1)) b=0 chi=(-1,-1) d=18 neq=4 dim=1
+NONEMPTY n=3 grp=((5, 1), (7, 2)) b=1 chi=(-1,1) d=20 neq=5 dim=1
+NONEMPTY n=3 grp=((5, 1), (7, 2)) b=1 chi=(-1,-1) d=20 neq=5 dim=1
+NONEMPTY n=3 grp=((6, 3),) b=0 chi=(1,1) d=18 neq=5 dim=2
+NONEMPTY n=3 grp=((6, 3),) b=0 chi=(1,-1) d=18 neq=5 dim=2
+NONEMPTY n=3 grp=((6, 3),) b=0 chi=(-1,-1) d=18 neq=4 dim=2
+NONEMPTY n=3 grp=((6, 1), (7, 2)) b=0 chi=(1,1) d=20 neq=6 dim=1
+NONEMPTY n=3 grp=((6, 1), (7, 2)) b=0 chi=(1,-1) d=20 neq=5 dim=2
+NONEMPTY n=3 grp=((6, 1), (7, 2)) b=0 chi=(-1,1) d=20 neq=5 dim=2
+NONEMPTY n=3 grp=((6, 1), (7, 2)) b=0 chi=(-1,-1) d=20 neq=5 dim=2
