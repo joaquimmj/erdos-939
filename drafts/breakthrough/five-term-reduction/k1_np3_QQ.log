@@ -1,0 +1,5 @@
+N=5 k=1 np=3 p=0 CMAX=2: 3 patterns
+0 ((1,), (4,)) cost=13/10 -> (1) 0.0s
+1 ((2,), (3,)) cost=7/6 -> (1) 0.0s
+2 ((5,),) cost=0 -> (1) 0.0s
+done, survivors=0, 0s

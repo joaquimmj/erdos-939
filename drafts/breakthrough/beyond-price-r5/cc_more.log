@@ -1,0 +1,32 @@
+Z/2 x Z/2  p=211: 209 parameter values with that rational torsion; dependent subsets: 0
+Z/2 x Z/4  p=211: 104 parameter values with that rational torsion; dependent subsets: 2
+   t = 15 small rationals [(15, 1), (30, 2), (45, 3)] d = 8 orders (4, 2, 4)
+   t = 105 small rationals [(-1, 2), (-2, 4), (-3, 6)] d = 8 orders (4, 2, 4)
+Z/2 x Z/6  p=211: 103 parameter values with that rational torsion; dependent subsets: 6
+   t = 58 small rationals [(58, 1), (-37, 3), (21, 4)] d = 6 orders (6, 3, 2)
+   t = 58 small rationals [(58, 1), (-37, 3), (21, 4)] d = 6 orders (3, 6, 2)
+   t = 158 small rationals [(-53, 1), (52, 3), (-1, 4)] d = 6 orders (6, 3, 2)
+   t = 158 small rationals [(-53, 1), (52, 3), (-1, 4)] d = 6 orders (3, 6, 2)
+   t = 205 small rationals [(-6, 1), (-12, 2), (-18, 3)] d = 6 orders (2, 6, 3)
+   t = 205 small rationals [(-6, 1), (-12, 2), (-18, 3)] d = 6 orders (2, 3, 6)
+Z/2 x Z/8  p=211: 104 parameter values with that rational torsion; dependent subsets: 0
+Z/2 x Z/2  p=401: 399 parameter values with that rational torsion; dependent subsets: 0
+Z/2 x Z/4  p=401: 199 parameter values with that rational torsion; dependent subsets: 2
+   t = 200 small rationals [(-1, 2), (-2, 4), (-3, 6)] d = 8 orders (4, 4, 2)
+   t = 315 small rationals [(57, 4), (-29, 5), (28, 9)] d = 8 orders (4, 2, 4)
+Z/2 x Z/6  p=401: 198 parameter values with that rational torsion; dependent subsets: 0
+Z/2 x Z/8  p=401: 196 parameter values with that rational torsion; dependent subsets: 4
+   t = 92 small rationals [(-33, 4), (59, 5), (-66, 8)] d = 8 orders (4, 2, 4)
+   t = 135 small rationals [(4, 3), (8, 6), (12, 9)] d = 8 orders (4, 4, 2)
+   t = 267 small rationals [(-1, 3), (-2, 6), (-3, 9)] d = 8 orders (2, 4, 4)
+   t = 310 small rationals [(37, 4), (-54, 5), (74, 8)] d = 8 orders (2, 4, 4)
+Z/2 x Z/2  p=601: 599 parameter values with that rational torsion; dependent subsets: 0
+Z/2 x Z/4  p=601: 299 parameter values with that rational torsion; dependent subsets: 0
+Z/2 x Z/6  p=601: 298 parameter values with that rational torsion; dependent subsets: 6
+   t = 146 small rationals [(-17, 4), (-34, 8), (-51, 12)] d = 6 orders (2, 3, 6)
+   t = 146 small rationals [(-17, 4), (-34, 8), (-51, 12)] d = 6 orders (2, 6, 3)
+   t = 150 small rationals [(-1, 4), (-2, 8), (-3, 12)] d = 6 orders (3, 2, 6)
+   t = 150 small rationals [(-1, 4), (-2, 8), (-3, 12)] d = 6 orders (6, 3, 2)
+   t = 304 small rationals [(7, 2), (14, 4), (21, 6)] d = 6 orders (6, 3, 2)
+   t = 304 small rationals [(7, 2), (14, 4), (21, 6)] d = 6 orders (3, 2, 6)
+Z/2 x Z/8  p=601: 296 parameter values with that rational torsion; dependent subsets: 0

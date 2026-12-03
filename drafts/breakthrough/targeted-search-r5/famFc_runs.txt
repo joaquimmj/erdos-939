@@ -1,0 +1,39 @@
+EXPECTED(heuristic, enum parts only) per decade of Y: 2:0.0560 3:0.0491 4:0.1076 5:0.0989 6:0.0759 7:0.0646 8:0.0521 9:0.0433 10:0.0344 11:0.0270 12:0.0204  total 0.6292
+DONE T=1e+13 parts=SL range=[0,584803548) reps=199343023 rep16=12487816 divhits=0 solutions=0 time=55s
+EXPECTED(heuristic, enum parts only) per decade of Y: 3:0.0574 4:0.1377 5:0.0827 6:0.0703 7:0.0623 8:0.0518 9:0.0431 10:0.0343 11:0.0269 12:0.0213 13:0.0160  total 0.6038
+DONE T=1e+14 parts=SL range=[0,2714417617) reps=926116835 rep16=57975823 divhits=0 solutions=0 time=255s
+T=1e+15 B=112247 nSP=5300 PmaxL=4308869380 nP5=1477 parts=SLD range=[0,4308869381)
+S done reps=1605228594 t=108s
+M list: 20771 values, 43815 reps, Mmax=1414145711404699
+L done large primes=101946337 reps=4056811816 t=580s
+D done Y tested=4251 hits(p^3 reps)=0 t=580s
+T=1e+15 reps=4056811816 (Y%16==0: 253844863) solutions=0 time=580s
+EXPECTED(heuristic, enum parts only) per decade of Y: 2:0.0229 3:0.0884 4:0.0949 5:0.0801 6:0.0685 7:0.0567 8:0.0492 9:0.0407 10:0.0328 11:0.0263 12:0.0206 13:0.0162 14:0.0120  total 0.6093
+DONE T=1e+15 parts=SLD range=[0,4308869381) reps=4056811816 rep16=253844863 divhits=0 solutions=0 time=580s
+T=1e+16 B=241828 nSP=10654 PmaxL=20000000000 nP5=2429 parts=SD range=[0,20000000001)
+S done reps=7391188307 t=485s
+D done Y tested=7278 hits(p^3 reps)=0 t=485s
+T=1e+16 reps=7391188307 (Y%16==0: 462310969) solutions=0 time=485s
+EXPECTED(heuristic, enum parts only) per decade of Y: 3:0.0575 4:0.1195 5:0.0881 6:0.0701 7:0.0621 8:0.0477 9:0.0339 10:0.0254 11:0.0182 12:0.0124 13:0.0085 14:0.0058 15:0.0037  total 0.5528
+DONE T=1e+16 parts=SD range=[0,20000000001) reps=7391188307 rep16=462310969 divhits=0 solutions=0 time=485s
+T=1e+16 B=241828 nSP=10654 PmaxL=20000000000 nP5=2429 parts=LD range=[0,4000000000)
+M list: 43123 values, 94703 reps, Mmax=14141805363208848
+L done large primes=94968443 reps=10599381749 t=1045s
+D done Y tested=7278 hits(p^3 reps)=0 t=1046s
+T=1e+16 reps=10599381749 (Y%16==0: 663029154) solutions=0 time=1046s
+EXPECTED(heuristic, enum parts only) per decade of Y: 8:0.0011 9:0.0064 10:0.0073 11:0.0081 12:0.0081 13:0.0076 14:0.0070 15:0.0052  total 0.0507
+DONE T=1e+16 parts=LD range=[0,4000000000) reps=10599381749 rep16=663029154 divhits=0 solutions=0 time=1046s
+T=1e+16 B=241828 nSP=10654 PmaxL=20000000000 nP5=2429 parts=LD range=[4000000000,12000000000)
+M list: 43123 values, 94703 reps, Mmax=14141805363208848
+L done large primes=175794963 reps=703164893 t=617s
+D done Y tested=7278 hits(p^3 reps)=0 t=618s
+T=1e+16 reps=703164893 (Y%16==0: 43945239) solutions=0 time=618s
+EXPECTED(heuristic, enum parts only) per decade of Y: 14:0.0000 15:0.0005  total 0.0005
+DONE T=1e+16 parts=LD range=[4000000000,12000000000) reps=703164893 rep16=43945239 divhits=0 solutions=0 time=618s
+T=1e+16 B=241828 nSP=10654 PmaxL=20000000000 nP5=2429 parts=LD range=[12000000000,1000000000000)
+M list: 43123 values, 94703 reps, Mmax=14141805363208848
+L done large primes=170327830 reps=218849520 t=583s
+D done Y tested=7278 hits(p^3 reps)=0 t=583s
+T=1e+16 reps=218849520 (Y%16==0: 13677620) solutions=0 time=583s
+EXPECTED(heuristic, enum parts only) per decade of Y: 15:0.0001  total 0.0001
+DONE T=1e+16 parts=LD range=[12000000000,1000000000000) reps=218849520 rep16=13677620 divhits=0 solutions=0 time=583s

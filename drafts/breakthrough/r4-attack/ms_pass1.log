@@ -1,0 +1,646 @@
+1 1 17 unresolved ['survive r=2 t=O M=1152 |S|=165888 used=13', 'survive r=2 t=(0, 0) M=1728 |S|=276480 used=13', 'survive r=2 t=(0, 0) M=1728 |S|=276480 used=13'] 10s
+1 1 97 unresolved ['survive r=2 t=O M=384 |S|=36864 used=12', 'survive r=2 t=(0, 0) M=864 |S|=82944 used=13', 'survive r=2 t=(0, 0) M=864 |S|=82944 used=13'] 17s
+1 2 33 closed ['survive r=2 t=(0, 0) M=1728 |S|=165888 used=11', 'EMPTY'] 20s
+1 3 19 closed ['survive r=1 t=O M=3326400 |S|=190080 used=34', 'survive r=1 t=(0, 0) M=735134400 |S|=44352 used=48', 'EMPTY'] 27s
+1 3 49 unresolved ['survive r=1 t=O M=16632000 |S|=177408 used=32', 'survive r=1 t=(0, 0) M=735134400 |S|=57024 used=48', 'survive r=1 t=(0, 0) M=33264000 |S|=76032 used=36'] 35s
+1 3 67 closed ['EMPTY'] 36s
+1 4 65 unresolved ['survive r=2 t=O M=1152 |S|=92160 used=12', 'survive r=2 t=(0, 0) M=864 |S|=207360 used=11', 'survive r=2 t=(0, 0) M=864 |S|=93312 used=12'] 43s
+1 5 1 unresolved ['survive r=1 t=O M=16632000 |S|=47520 used=36', 'survive r=1 t=(-5, 0) M=3326400 |S|=79200 used=38', 'survive r=1 t=O M=6652800 |S|=31680 used=35'] 47s
+1 5 21 closed ['EMPTY'] 47s
+1 6 97 unresolved ['survive r=2 t=O M=1728 |S|=82944 used=14', 'survive r=1 t=(0, 0) M=3024000 |S|=112896 used=32', 'survive r=3 t=(0, 0) M=192 |S|=81920 used=13'] 62s
+1 7 23 unresolved ['survive r=1 t=O M=13967553600 |S|=160512 used=50', 'survive r=2 t=(0, 0) M=864 |S|=184320 used=10', 'survive r=2 t=(0, 0) M=864 |S|=165888 used=9'] 70s
+1 8 33 unresolved ['survive r=1 t=O M=3024000 |S|=36288 used=30', 'survive r=2 t=O M=1728 |S|=248832 used=12', 'survive r=2 t=(0, 0) M=1728 |S|=165888 used=13'] 76s
+1 9 25 closed ['EMPTY'] 76s
+1 11 27 closed ['survive r=2 t=O M=864 |S|=103680 used=11', 'EMPTY'] 78s
+1 13 29 unresolved ['survive r=3 t=O M=144 |S|=248832 used=10', 'survive r=3 t=O M=108 |S|=157464 used=8', 'survive r=3 t=(0, 0) M=48 |S|=13824 used=8'] 90s
+1 14 1 unresolved ['survive r=2 t=O M=864 |S|=103680 used=13', 'survive r=1 t=(14, 0) M=43243200 |S|=44352 used=44', 'survive r=1 t=O M=1470268800 |S|=15840 used=53'] 99s
+1 15 1 unresolved ['survive r=1 t=O M=432432000 |S|=110880 used=42', 'survive r=1 t=(-15, 0) M=43243200 |S|=44352 used=47', 'survive r=1 t=O M=3326400 |S|=55440 used=37'] 107s
+1 15 31 closed ['survive r=2 t=O M=3456 |S|=82944 used=15', 'survive r=2 t=(0, 0) M=432 |S|=46080 used=8', 'EMPTY'] 112s
+1 15 46 closed ['EMPTY'] 113s
+1 15 76 closed ['EMPTY'] 113s
+1 17 33 unresolved ['survive r=2 t=O M=432 |S|=93312 used=7', 'survive r=2 t=O M=1728 |S|=124416 used=11', 'survive r=2 t=(0, 0) M=1728 |S|=165888 used=13'] 120s
+1 19 35 closed ['survive r=1 t=O M=3024000 |S|=37632 used=31', 'EMPTY'] 122s
+1 19 49 closed ['EMPTY'] 122s
+1 19 83 closed ['EMPTY'] 123s
+1 20 1 unresolved ['survive r=1 t=O M=13967553600 |S|=60192 used=52', 'survive r=1 t=(-20, 0) M=43243200 |S|=28512 used=45', 'survive r=1 t=O M=33264000 |S|=95040 used=37'] 128s
+1 21 1 unresolved ['survive r=1 t=O M=7351344000 |S|=31680 used=50', 'survive r=1 t=(21, 0) M=735134400 |S|=48708 used=47', 'survive r=1 t=O M=69837768000 |S|=150480 used=52'] 135s
+1 21 37 closed ['EMPTY'] 136s
+1 23 39 closed ['survive r=3 t=O M=144 |S|=141696 used=8', 'EMPTY'] 140s
+1 25 41 unresolved ['survive r=2 t=O M=1152 |S|=165888 used=12', 'survive r=1 t=(0, 0) M=3326400 |S|=266112 used=34', 'survive r=2 t=(0, 0) M=1728 |S|=276480 used=13'] 151s
+1 27 43 unresolved ['survive r=2 t=O M=432 |S|=20736 used=10', 'survive r=1 t=(0, 0) M=33264000 |S|=133056 used=36', 'survive r=1 t=(0, 0) M=16632000 |S|=44352 used=37'] 156s
+1 29 45 closed ['survive r=1 t=O M=302400 |S|=28800 used=29', 'EMPTY'] 158s
+1 31 1 unresolved ['survive r=1 t=O M=6652800 |S|=133056 used=34', 'survive r=1 t=(31, 0) M=13967553600 |S|=30096 used=53', 'survive r=1 t=O M=16632000 |S|=125664 used=33'] 163s
+1 31 2 unresolved ['survive r=1 t=O M=33264000 |S|=177408 used=33', 'survive r=2 t=O M=1728 |S|=92160 used=15', 'survive r=1 t=O M=3326400 |S|=126720 used=37'] 166s
+1 31 4 closed ['EMPTY'] 167s
+1 31 7 unresolved ['survive r=2 t=O M=864 |S|=41472 used=12', 'survive r=2 t=(0, 0) M=1728 |S|=82944 used=11', 'survive r=1 t=O M=86486400 |S|=31680 used=40'] 171s
+1 31 19 closed ['EMPTY'] 171s
+1 31 41 unresolved ['survive r=1 t=O M=1470268800 |S|=59136 used=50', 'survive r=2 t=(0, 0) M=432 |S|=46656 used=10', 'survive r=3 t=O M=96 |S|=138240 used=10'] 212s
+1 31 47 unresolved ['survive r=2 t=O M=864 |S|=27648 used=13', 'survive r=2 t=(0, 0) M=2160 |S|=23616 used=22', 'survive r=2 t=(0, 0) M=4320 |S|=165888 used=22'] 222s
+1 31 59 closed ['EMPTY'] 223s
+1 31 67 unresolved ['survive r=1 t=O M=6652800 |S|=155232 used=32', 'survive r=1 t=(0, 0) M=33264000 |S|=266112 used=41', 'survive r=2 t=(0, 0) M=216 |S|=23328 used=8'] 231s
+1 31 76 unresolved ['survive r=1 t=O M=3024000 |S|=29568 used=30', 'survive r=2 t=O M=1728 |S|=110592 used=15', 'survive r=1 t=(0, 0) M=3326400 |S|=266112 used=37'] 238s
+1 33 49 closed ['survive r=2 t=O M=864 |S|=124416 used=11', 'survive r=1 t=(0, 0) M=13967553600 |S|=120384 used=53', 'EMPTY'] 243s
+1 34 1 unresolved ['survive r=2 t=O M=432 |S|=38880 used=14', 'survive r=2 t=(-34, 0) M=1728 |S|=207360 used=14', 'survive r=1 t=O M=1512000 |S|=42336 used=37'] 248s
+1 35 51 unresolved ['survive r=3 t=O M=72 |S|=11808 used=7', 'survive r=3 t=O M=96 |S|=18432 used=8', 'survive r=3 t=(0, 0) M=144 |S|=165888 used=8'] 263s
+1 37 1 unresolved ['survive r=1 t=O M=86486400 |S|=19008 used=43', 'survive r=1 t=(37, 0) M=3326400 |S|=66528 used=40', 'survive r=1 t=O M=16632000 |S|=28512 used=34'] 268s
+1 37 53 unresolved ['survive r=3 t=O M=96 |S|=122880 used=9', 'survive r=2 t=(0, 0) M=864 |S|=186624 used=10', 'survive r=1 t=(0, 0) M=33264000 |S|=126720 used=40'] 303s
+1 39 1 unresolved ['survive r=2 t=O M=1728 |S|=207360 used=13', 'survive r=1 t=(-39, 0) M=3326400 |S|=133056 used=38', 'survive r=1 t=O M=432432000 |S|=19008 used=45'] 310s
+1 39 55 unresolved ['survive r=1 t=O M=16632000 |S|=110880 used=34', 'survive r=2 t=(0, 0) M=216 |S|=23328 used=6', 'survive r=2 t=(0, 0) M=1728 |S|=248832 used=12'] 316s
+1 41 57 unresolved ['survive r=2 t=O M=864 |S|=34560 used=14', 'survive r=1 t=(0, 0) M=33264000 |S|=221760 used=37', 'survive r=2 t=(0, 0) M=864 |S|=124416 used=10'] 321s
+1 43 11 closed ['survive r=2 t=O M=432 |S|=23328 used=10', 'EMPTY'] 323s
+1 43 59 unresolved ['survive r=2 t=O M=432 |S|=93312 used=9', 'survive r=1 t=(0, 0) M=3024000 |S|=48384 used=33', 'survive r=1 t=(0, 0) M=3326400 |S|=133056 used=36'] 328s
+1 45 61 unresolved ['survive r=2 t=O M=864 |S|=124416 used=10', 'survive r=3 t=(0, 0) M=64 |S|=16384 used=6', 'survive r=2 t=(0, 0) M=1152 |S|=73728 used=11'] 338s
+1 46 1 unresolved ['survive r=2 t=O M=1728 |S|=62208 used=16', 'survive r=1 t=(46, 0) M=3326400 |S|=55440 used=40', 'survive r=1 t=O M=33264000 |S|=66528 used=32'] 342s
+1 47 1 unresolved ['survive r=1 t=O M=33264000 |S|=63360 used=37', 'survive r=1 t=(47, 0) M=3326400 |S|=66528 used=37', 'survive r=1 t=O M=3675672000 |S|=152064 used=46'] 349s
+1 47 3 closed ['survive r=1 t=O M=6652800 |S|=88704 used=38', 'EMPTY'] 351s
+1 47 4 closed ['EMPTY'] 352s
+1 47 8 unresolved ['survive r=1 t=O M=3024000 |S|=57600 used=35', 'survive r=1 t=(0, 0) M=16632000 |S|=166320 used=35', 'survive r=2 t=O M=432 |S|=46656 used=10'] 358s
+1 47 17 unresolved ['survive r=3 t=O M=72 |S|=27648 used=8', 'survive r=1 t=(0, 0) M=16632000 |S|=164736 used=35', 'survive r=3 t=O M=96 |S|=98304 used=9'] 366s
+1 47 27 closed ['EMPTY'] 367s
+1 47 42 closed ['survive r=3 t=O M=72 |S|=13632 used=7', 'survive r=2 t=(0, 0) M=1728 |S|=124416 used=13', 'EMPTY'] 370s
+1 47 51 closed ['EMPTY'] 370s
+1 47 59 closed ['EMPTY'] 371s
+1 47 63 unresolved ['survive r=2 t=O M=864 |S|=124416 used=9', 'survive r=1 t=(0, 0) M=86486400 |S|=19008 used=41', 'survive r=3 t=(0, 0) M=96 |S|=36864 used=8'] 385s
+1 47 72 closed ['EMPTY'] 386s
+1 47 83 closed ['EMPTY'] 387s
+1 49 65 closed ['EMPTY'] 387s
+1 51 67 closed ['survive r=1 t=O M=43243200 |S|=66528 used=43', 'survive r=1 t=(0, 0) M=3024000 |S|=36288 used=31', 'EMPTY'] 392s
+1 53 1 unresolved ['survive r=1 t=O M=3675672000 |S|=26400 used=46', 'survive r=1 t=(53, 0) M=3326400 |S|=66528 used=38', 'survive r=1 t=O M=432432000 |S|=22176 used=41'] 399s
+1 53 69 closed ['survive r=1 t=O M=3326400 |S|=88704 used=37', 'survive r=2 t=(0, 0) M=1728 |S|=138240 used=13', 'EMPTY'] 403s
+1 55 1 unresolved ['survive r=2 t=O M=576 |S|=82944 used=10', 'survive r=1 t=(55, 0) M=3326400 |S|=66528 used=38', 'survive r=1 t=O M=86486400 |S|=28224 used=43'] 409s
+1 55 71 closed ['EMPTY'] 409s
+1 56 1 unresolved ['survive r=1 t=O M=735134400 |S|=15840 used=53', 'survive r=1 t=(56, 0) M=735134400 |S|=28512 used=50', 'survive r=2 t=O M=1728 |S|=207360 used=13'] 418s
+1 57 73 closed ['EMPTY'] 419s
+1 59 27 closed ['survive r=2 t=O M=1728 |S|=124416 used=14', 'EMPTY'] 421s
+1 59 75 closed ['survive r=2 t=O M=1728 |S|=248832 used=13', 'EMPTY'] 425s
+1 60 1 unresolved ['survive r=1 t=O M=1470268800 |S|=39600 used=51', 'survive r=1 t=(60, 0) M=43243200 |S|=55440 used=47', 'survive r=1 t=O M=216216000 |S|=27720 used=43'] 430s
+1 61 77 unresolved ['survive r=1 t=O M=33264000 |S|=133056 used=35', 'survive r=1 t=(0, 0) M=139675536000 |S|=131328 used=51', 'survive r=1 t=(0, 0) M=27935107200 |S|=43776 used=53'] 435s
+1 63 4 closed ['EMPTY'] 436s
+1 63 43 closed ['survive r=2 t=O M=1728 |S|=82944 used=13', 'survive r=1 t=(0, 0) M=3024000 |S|=34560 used=31', 'EMPTY'] 440s
+1 63 79 closed ['EMPTY'] 441s
+chunk 0 exit 0
+1 63 88 closed ['EMPTY'] 1s
+1 65 1 unresolved ['survive r=2 t=O M=432 |S|=51840 used=10', 'survive r=2 t=(-65, 0) M=576 |S|=82944 used=11', 'survive r=2 t=O M=864 |S|=207360 used=11'] 8s
+1 67 19 closed ['EMPTY'] 8s
+1 67 83 unresolved ['survive r=1 t=O M=3326400 |S|=66528 used=37', 'survive r=1 t=(0, 0) M=3024000 |S|=48384 used=34', 'survive r=1 t=(0, 0) M=16632000 |S|=66528 used=37'] 13s
+1 69 1 unresolved ['survive r=1 t=O M=33264000 |S|=73920 used=37', 'survive r=1 t=(69, 0) M=735134400 |S|=83160 used=48', 'survive r=1 t=O M=13967553600 |S|=210672 used=46'] 21s
+1 69 85 unresolved ['survive r=3 t=O M=72 |S|=62208 used=6', 'survive r=2 t=(0, 0) M=864 |S|=93312 used=9', 'survive r=3 t=O M=288 |S|=110592 used=11'] 29s
+1 71 87 closed ['survive r=1 t=O M=6652800 |S|=266112 used=32', 'survive r=2 t=(0, 0) M=8640 |S|=207360 used=23', 'EMPTY'] 36s
+1 73 89 unresolved ['nomodel', 'survive r=1 t=(0, 0) M=604800 |S|=78336 used=28', 'survive r=4 t=(0, 0) M=24 |S|=82944 used=5'] 68s
+1 75 91 closed ['survive r=2 t=O M=1728 |S|=248832 used=11', 'survive r=1 t=(0, 0) M=33264000 |S|=25344 used=39', 'EMPTY'] 74s
+1 77 1 unresolved ['survive r=1 t=O M=69837768000 |S|=63840 used=54', 'survive r=1 t=(77, 0) M=735134400 |S|=42768 used=49', 'survive r=2 t=O M=864 |S|=103680 used=10'] 80s
+1 77 93 closed ['survive r=1 t=O M=69837768000 |S|=287280 used=52', 'survive r=3 t=O M=144 |S|=69120 used=6', 'EMPTY'] 87s
+1 79 1 unresolved ['survive r=1 t=O M=139675536000 |S|=210672 used=51', 'survive r=1 t=(79, 0) M=3326400 |S|=55440 used=38', 'survive r=1 t=O M=16632000 |S|=133056 used=32'] 94s
+1 79 2 unresolved ['survive r=1 t=O M=3024000 |S|=129024 used=29', 'survive r=2 t=O M=1728 |S|=165888 used=16', 'survive r=1 t=O M=16632000 |S|=118272 used=39'] 100s
+1 79 4 closed ['EMPTY'] 101s
+1 79 5 unresolved ['survive r=2 t=O M=432 |S|=46656 used=11', 'survive r=2 t=O M=864 |S|=41472 used=13', 'survive r=2 t=O M=864 |S|=31104 used=14'] 106s
+1 79 8 closed ['EMPTY'] 106s
+1 79 10 closed ['survive r=1 t=O M=86486400 |S|=57024 used=40', 'survive r=2 t=(0, 0) M=864 |S|=103680 used=12', 'EMPTY'] 111s
+1 79 11 closed ['EMPTY'] 112s
+1 79 19 closed ['EMPTY'] 112s
+1 79 25 closed ['survive r=1 t=(0, 0) M=33264000 |S|=88704 used=33', 'survive r=2 t=(395, 0) M=576 |S|=41472 used=12', 'EMPTY'] 116s
+1 79 31 closed ['survive r=2 t=O M=432 |S|=46656 used=10', 'survive r=2 t=(0, 0) M=1728 |S|=82944 used=14', 'EMPTY'] 120s
+1 79 44 unresolved ['survive r=1 t=O M=604800 |S|=32256 used=29', 'survive r=1 t=(0, 0) M=216216000 |S|=127008 used=42', 'survive r=1 t=O M=735134400 |S|=27648 used=52'] 126s
+1 79 83 closed ['nomodel', 'EMPTY'] 127s
+1 79 88 closed ['survive r=2 t=O M=432 |S|=46656 used=9', 'EMPTY'] 129s
+1 79 95 unresolved ['survive r=2 t=O M=432 |S|=93312 used=9', 'survive r=2 t=(0, 0) M=1728 |S|=165312 used=13', 'survive r=2 t=(0, 0) M=216 |S|=23328 used=8'] 137s
+1 79 100 closed ['EMPTY'] 138s
+1 83 3 closed ['EMPTY'] 138s
+1 83 49 closed ['EMPTY'] 139s
+1 83 99 closed ['survive r=1 t=O M=735134400 |S|=269280 used=46', 'EMPTY'] 144s
+1 84 1 unresolved ['survive r=1 t=O M=139675536000 |S|=200640 used=53', 'survive r=1 t=(84, 0) M=3326400 |S|=207900 used=36', 'survive r=1 t=O M=16632000 |S|=71280 used=36'] 151s
+1 85 1 unresolved ['survive r=1 t=O M=16632000 |S|=79200 used=37', 'survive r=1 t=(85, 0) M=3326400 |S|=66528 used=37', 'survive r=1 t=O M=6652800 |S|=36960 used=37'] 155s
+1 86 17 unresolved ['survive r=2 t=O M=1728 |S|=165888 used=15', 'survive r=1 t=(0, 0) M=1512000 |S|=32832 used=35', 'survive r=3 t=O M=96 |S|=49152 used=11'] 176s
+1 89 73 unresolved ['rank_unproved', 'nomodel', 'survive r=4 t=O M=24 |S|=82944 used=5'] 205s
+1 94 1 unresolved ['survive r=2 t=O M=864 |S|=279936 used=11', 'survive r=1 t=(94, 0) M=3326400 |S|=66528 used=38', 'survive r=1 t=O M=16632000 |S|=23760 used=34'] 211s
+1 94 49 unresolved ['survive r=2 t=O M=864 |S|=279936 used=10', 'survive r=2 t=(658, 0) M=1728 |S|=41472 used=14', 'survive r=2 t=O M=432 |S|=23328 used=10'] 217s
+1 95 1 unresolved ['survive r=1 t=O M=16632000 |S|=188496 used=35', 'survive r=1 t=(95, 0) M=3326400 |S|=49896 used=39', 'survive r=1 t=O M=33264000 |S|=66528 used=38'] 222s
+1 95 6 closed ['survive r=2 t=O M=1728 |S|=82944 used=14', 'survive r=2 t=(0, 0) M=3456 |S|=147456 used=14', 'EMPTY'] 225s
+1 95 11 unresolved ['survive r=3 t=O M=64 |S|=32768 used=6', 'survive r=3 t=(0, 0) M=96 |S|=61440 used=8', 'survive r=3 t=O M=96 |S|=11520 used=10'] 249s
+1 95 26 closed ['EMPTY'] 250s
+2 3 35 closed ['EMPTY'] 251s
+2 5 37 unresolved ['survive r=2 t=O M=864 |S|=124416 used=12', 'survive r=3 t=(0, 0) M=72 |S|=31488 used=10', 'survive r=2 t=(0, 0) M=384 |S|=36864 used=9'] 261s
+2 7 39 unresolved ['survive r=1 t=O M=16632000 |S|=38016 used=39', 'survive r=2 t=(0, 0) M=3456 |S|=184320 used=13', 'survive r=2 t=O M=1728 |S|=62208 used=12'] 266s
+2 9 41 closed ['survive r=1 t=O M=6652800 |S|=33264 used=37', 'survive r=3 t=(0, 0) M=48 |S|=27648 used=7', 'EMPTY'] 276s
+2 11 43 unresolved ['survive r=1 t=O M=7351344000 |S|=274176 used=49', 'survive r=2 t=(0, 0) M=864 |S|=103680 used=12', 'survive r=2 t=(0, 0) M=432 |S|=25920 used=9'] 283s
+2 13 45 closed ['survive r=2 t=O M=3456 |S|=179712 used=15', 'survive r=2 t=(0, 0) M=864 |S|=31104 used=13', 'EMPTY'] 286s
+2 13 93 closed ['survive r=2 t=O M=1728 |S|=186624 used=12', 'EMPTY'] 288s
+2 15 47 closed ['EMPTY'] 289s
+2 17 49 unresolved ['survive r=2 t=O M=1728 |S|=248832 used=14', 'survive r=2 t=(0, 0) M=576 |S|=82944 used=10', 'survive r=1 t=(0, 0) M=16632000 |S|=152064 used=36'] 296s
+2 19 51 closed ['survive r=1 t=O M=3024000 |S|=46080 used=32', 'EMPTY'] 299s
+2 19 67 unresolved ['survive r=1 t=O M=604800 |S|=60480 used=30', 'survive r=2 t=(0, 0) M=864 |S|=62208 used=14', 'survive r=2 t=O M=1728 |S|=188928 used=13'] 304s
+2 21 53 unresolved ['survive r=2 t=(0, 0) M=864 |S|=31104 used=12', 'survive r=1 t=(0, 0) M=6652800 |S|=177408 used=35', 'survive r=2 t=(0, 0) M=864 |S|=62208 used=10'] 310s
+2 23 55 unresolved ['survive r=1 t=O M=16632000 |S|=57024 used=35', 'survive r=2 t=(0, 0) M=1728 |S|=248832 used=12', 'survive r=2 t=(0, 0) M=1728 |S|=207360 used=12'] 316s
+2 25 57 closed ['survive r=2 t=O M=384 |S|=36864 used=9', 'EMPTY'] 320s
+2 27 59 closed ['EMPTY'] 321s
+2 29 61 unresolved ['survive r=2 t=O M=576 |S|=46080 used=12', 'survive r=1 t=(0, 0) M=16632000 |S|=144144 used=37', 'survive r=2 t=(0, 0) M=864 |S|=47232 used=14'] 326s
+2 31 63 closed ['survive r=3 t=O M=96 |S|=29184 used=9', 'EMPTY'] 336s
+2 33 65 closed ['survive r=2 t=O M=1728 |S|=20736 used=14', 'EMPTY'] 338s
+2 35 67 closed ['EMPTY'] 338s
+2 37 69 closed ['survive r=2 t=O M=864 |S|=31104 used=13', 'EMPTY'] 339s
+2 39 71 closed ['EMPTY'] 340s
+2 41 73 unresolved ['survive r=2 t=O M=864 |S|=93312 used=12', 'survive r=1 t=(0, 0) M=16632000 |S|=95040 used=43', 'survive r=2 t=O M=864 |S|=93312 used=13'] 346s
+2 43 75 unresolved ['survive r=1 t=O M=16632000 |S|=133056 used=35', 'survive r=2 t=(0, 0) M=864 |S|=62208 used=11', 'survive r=2 t=(0, 0) M=1728 |S|=248832 used=11'] 351s
+2 45 77 closed ['EMPTY'] 352s
+2 47 79 unresolved ['survive r=3 t=O M=72 |S|=46656 used=9', 'survive r=2 t=(0, 0) M=576 |S|=41472 used=11', 'survive r=2 t=(0, 0) M=1728 |S|=186624 used=13'] 358s
+2 49 1 unresolved ['survive r=1 t=O M=27935107200 |S|=240768 used=52', 'survive r=1 t=O M=1512000 |S|=120960 used=32', 'survive r=1 t=O M=43243200 |S|=57024 used=45'] 367s
+2 51 83 closed ['EMPTY'] 368s
+2 53 85 closed ['survive r=2 t=O M=576 |S|=55296 used=13', 'EMPTY'] 370s
+2 55 7 closed ['EMPTY'] 371s
+2 55 87 closed ['EMPTY'] 372s
+2 57 89 unresolved ['survive r=2 t=O M=1728 |S|=248832 used=15', 'survive r=1 t=(0, 0) M=3024000 |S|=55296 used=34', 'survive r=2 t=(0, 0) M=1728 |S|=62208 used=12'] 377s
+2 59 11 unresolved ['survive r=1 t=(0, 0) M=16632000 |S|=168960 used=38', 'survive r=2 t=(0, 0) M=1728 |S|=96768 used=14', 'survive r=2 t=O M=1152 |S|=184320 used=12'] 384s
+2 59 91 unresolved ['survive r=1 t=O M=16632000 |S|=31680 used=39', 'survive r=2 t=(0, 0) M=1152 |S|=55296 used=14', 'survive r=2 t=(0, 0) M=576 |S|=82944 used=10'] 390s
+2 61 93 closed ['survive r=2 t=O M=864 |S|=20736 used=13', 'EMPTY'] 392s
+2 63 95 closed ['EMPTY'] 393s
+2 65 97 unresolved ['survive r=2 t=O M=432 |S|=46656 used=10', 'survive r=3 t=(0, 0) M=96 |S|=221184 used=9', 'survive r=2 t=(0, 0) M=576 |S|=41472 used=11'] 461s
+2 67 99 closed ['survive r=1 t=O M=1512000 |S|=76032 used=34', 'EMPTY'] 465s
+3 4 19 closed ['EMPTY'] 465s
+3 4 67 closed ['EMPTY'] 466s
+3 5 53 unresolved ['survive r=2 t=O M=1728 |S|=82944 used=12', 'survive r=3 t=(0, 0) M=144 |S|=256608 used=9', 'survive r=3 t=(0, 0) M=96 |S|=122880 used=7'] 485s
+3 5 83 closed ['EMPTY'] 486s
+chunk 80 exit 0
+3 7 55 unresolved ['survive r=2 t=O M=3456 |S|=165888 used=14', 'survive r=2 t=(0, 0) M=1728 |S|=248832 used=9', 'survive r=2 t=(0, 0) M=2880 |S|=73728 used=16'] 7s
+3 11 59 closed ['EMPTY'] 8s
+3 13 1 unresolved ['survive r=2 t=O M=1728 |S|=248832 used=13', 'survive r=2 t=O M=864 |S|=62208 used=10', 'survive r=2 t=O M=1728 |S|=103680 used=13'] 14s
+3 13 61 closed ['EMPTY'] 14s
+3 17 65 unresolved ['survive r=3 t=O M=96 |S|=55296 used=8', 'survive r=2 t=O M=1728 |S|=248832 used=13', 'survive r=2 t=(0, 0) M=864 |S|=93312 used=12'] 22s
+3 19 67 closed ['survive r=3 t=O M=96 |S|=49152 used=10', 'EMPTY'] 37s
+3 23 71 unresolved ['survive r=2 t=O M=384 |S|=15360 used=10', 'survive r=2 t=(0, 0) M=3456 |S|=207360 used=14', 'survive r=2 t=(0, 0) M=384 |S|=18432 used=9'] 44s
+3 25 73 unresolved ['survive r=2 t=O M=1728 |S|=82944 used=13', 'survive r=2 t=O M=1728 |S|=124416 used=11', 'survive r=2 t=(0, 0) M=1728 |S|=103680 used=14'] 49s
+3 29 2 closed ['EMPTY'] 49s
+3 29 17 unresolved ['survive r=2 t=O M=864 |S|=46656 used=12', 'survive r=2 t=O M=864 |S|=24192 used=13', 'survive r=2 t=O M=1728 |S|=248832 used=12'] 55s
+3 29 77 unresolved ['survive r=3 t=O M=72 |S|=15552 used=6', 'survive r=3 t=(0, 0) M=108 |S|=93312 used=8', 'survive r=3 t=(0, 0) M=80 |S|=49152 used=7'] 90s
+3 31 79 closed ['survive r=2 t=O M=1728 |S|=248832 used=11', 'EMPTY'] 93s
+3 35 83 closed ['survive r=3 t=O M=192 |S|=294912 used=11', 'EMPTY'] 113s
+3 37 85 closed ['survive r=2 t=O M=1728 |S|=124416 used=12', 'EMPTY'] 115s
+3 41 89 closed ['EMPTY'] 116s
+3 43 19 closed ['EMPTY'] 117s
+3 43 91 closed ['survive r=3 t=O M=96 |S|=73728 used=8', 'survive r=2 t=(0, 0) M=1728 |S|=110592 used=12', 'EMPTY'] 123s
+3 47 95 closed ['survive r=2 t=O M=1728 |S|=82944 used=13', 'EMPTY'] 125s
+3 49 97 unresolved ['survive r=2 t=O M=1728 |S|=82944 used=11', 'survive r=2 t=(0, 0) M=1728 |S|=29952 used=16', 'survive r=1 t=(0, 0) M=6652800 |S|=25344 used=36'] 129s
+3 53 83 closed ['survive r=1 t=(0, 0) M=6652800 |S|=88704 used=35', 'EMPTY'] 132s
+3 61 4 unresolved ['survive r=2 t=O M=1728 |S|=110592 used=13', 'survive r=2 t=O M=864 |S|=62208 used=12', 'survive r=2 t=O M=1728 |S|=62208 used=16'] 136s
+3 61 19 unresolved ['survive r=2 t=O M=1728 |S|=248832 used=13', 'survive r=2 t=O M=3456 |S|=165888 used=14', 'survive r=2 t=O M=576 |S|=73728 used=11'] 141s
+3 61 46 closed ['EMPTY'] 141s
+3 62 83 closed ['EMPTY'] 142s
+3 77 5 closed ['survive r=3 t=O M=192 |S|=258048 used=8', 'EMPTY'] 213s
+3 77 20 unresolved ['survive r=3 t=O M=192 |S|=286720 used=8', 'survive r=2 t=O M=1728 |S|=124416 used=11', 'survive r=3 t=(0, 0) M=216 |S|=186624 used=9'] 296s
+3 77 89 unresolved ['survive r=2 t=O M=1728 |S|=248832 used=9', 'survive r=2 t=(0, 0) M=1728 |S|=138240 used=11', 'survive r=3 t=(0, 0) M=144 |S|=103680 used=8'] 303s
+3 89 83 closed ['survive r=2 t=O M=864 |S|=124416 used=10', 'EMPTY'] 306s
+4 5 69 closed ['survive r=2 t=O M=1728 |S|=103680 used=13', 'EMPTY'] 308s
+4 7 71 unresolved ['survive r=2 t=O M=8640 |S|=82944 used=25', 'survive r=1 t=(0, 0) M=16632000 |S|=88704 used=36', 'survive r=2 t=(0, 0) M=384 |S|=12288 used=12'] 314s
+4 9 73 unresolved ['survive r=2 t=O M=3456 |S|=82944 used=16', 'survive r=2 t=(0, 0) M=1728 |S|=259200 used=13', 'survive r=1 t=(0, 0) M=16632000 |S|=88704 used=40'] 319s
+4 11 59 closed ['EMPTY'] 319s
+4 11 75 closed ['survive r=1 t=O M=139675536000 |S|=268128 used=50', 'EMPTY'] 323s
+4 13 77 closed ['survive r=1 t=O M=6652800 |S|=133056 used=34', 'survive r=1 t=(0, 0) M=139675536000 |S|=87552 used=53', 'EMPTY'] 328s
+4 15 79 unresolved ['survive r=2 t=O M=1728 |S|=103680 used=14', 'survive r=2 t=(0, 0) M=864 |S|=93312 used=11', 'survive r=2 t=(0, 0) M=1728 |S|=165888 used=13'] 333s
+4 17 1 unresolved ['survive r=2 t=O M=1728 |S|=230400 used=13', 'survive r=2 t=(-34, 0) M=1728 |S|=248832 used=15', 'survive r=2 t=O M=576 |S|=51200 used=12'] 340s
+4 19 83 unresolved ['survive r=1 t=O M=86486400 |S|=57024 used=43', 'survive r=1 t=(0, 0) M=3024000 |S|=32256 used=33', 'survive r=1 t=(0, 0) M=3024000 |S|=38880 used=33'] 346s
+4 21 85 closed ['survive r=2 t=(0, 0) M=3456 |S|=82944 used=15', 'EMPTY'] 347s
+4 23 87 closed ['survive r=2 t=O M=432 |S|=46656 used=9', 'EMPTY'] 350s
+4 25 89 closed ['EMPTY'] 350s
+4 27 91 closed ['EMPTY'] 351s
+4 29 13 unresolved ['survive r=3 t=O M=96 |S|=110592 used=10', 'survive r=3 t=O M=64 |S|=16384 used=7', 'survive r=3 t=O M=48 |S|=20736 used=8'] 391s
+4 29 93 unresolved ['survive r=1 t=O M=16632000 |S|=76032 used=36', 'survive r=1 t=(0, 0) M=33264000 |S|=221760 used=38', 'survive r=1 t=(0, 0) M=216216000 |S|=36960 used=46'] 399s
+4 31 95 unresolved ['survive r=2 t=O M=864 |S|=103680 used=11', 'survive r=2 t=(0, 0) M=1728 |S|=103680 used=14', 'survive r=2 t=(0, 0) M=864 |S|=139968 used=11'] 403s
+4 33 97 unresolved ['survive r=2 t=O M=1728 |S|=82944 used=14', 'survive r=2 t=(0, 0) M=864 |S|=82944 used=10', 'survive r=2 t=(0, 0) M=1728 |S|=248832 used=13'] 411s
+4 35 99 closed ['EMPTY'] 412s
+4 41 25 closed ['EMPTY'] 412s
+4 43 11 closed ['EMPTY'] 413s
+4 51 67 closed ['EMPTY'] 414s
+4 67 19 closed ['EMPTY'] 414s
+4 67 83 closed ['nomodel', 'EMPTY'] 415s
+4 83 3 closed ['EMPTY'] 415s
+4 91 43 closed ['EMPTY'] 416s
+4 97 1 closed ['EMPTY'] 417s
+5 7 87 unresolved ['survive r=2 t=O M=864 |S|=186624 used=9', 'survive r=1 t=(0, 0) M=3024000 |S|=36288 used=33', 'survive r=1 t=(0, 0) M=7351344000 |S|=44352 used=51'] 424s
+5 9 89 closed ['EMPTY'] 425s
+5 11 1 closed ['survive r=2 t=O M=576 |S|=82944 used=10', 'EMPTY'] 428s
+5 11 26 closed ['EMPTY'] 429s
+5 11 56 closed ['survive r=2 t=(0, 0) M=576 |S|=82944 used=8', 'EMPTY'] 431s
+5 11 91 unresolved ['survive r=2 t=O M=576 |S|=165888 used=8', 'survive r=2 t=(0, 0) M=1728 |S|=193536 used=12', 'survive r=2 t=(0, 0) M=864 |S|=124416 used=10'] 440s
+5 13 93 closed ['survive r=2 t=O M=432 |S|=51840 used=8', 'EMPTY'] 442s
+5 17 97 unresolved ['rank_unproved', 'survive r=3 t=(0, 0) M=96 |S|=221184 used=8', 'survive r=3 t=(0, 0) M=72 |S|=51840 used=8'] 513s
+5 19 99 closed ['survive r=3 t=O M=64 |S|=32768 used=5', 'EMPTY'] 523s
+5 27 2 closed ['EMPTY'] 523s
+5 27 47 closed ['EMPTY'] 524s
+5 27 92 closed ['EMPTY'] 525s
+5 43 3 unresolved ['survive r=2 t=O M=1728 |S|=82944 used=12', 'survive r=2 t=O M=576 |S|=36864 used=11', 'survive r=1 t=O M=16632000 |S|=110880 used=40'] 530s
+5 43 8 closed ['EMPTY'] 530s
+5 43 28 closed ['EMPTY'] 531s
+5 43 88 closed ['EMPTY'] 531s
+5 43 98 closed ['EMPTY'] 532s
+5 59 4 unresolved ['survive r=2 t=O M=216 |S|=23328 used=8', 'survive r=2 t=O M=864 |S|=186624 used=12', 'survive r=1 t=O M=3024000 |S|=137088 used=33'] 539s
+5 59 29 unresolved ['survive r=3 t=O M=192 |S|=147456 used=11', 'survive r=2 t=(0, 0) M=864 |S|=248832 used=10', 'survive r=3 t=O M=96 |S|=65536 used=9'] 590s
+5 73 53 unresolved ['survive r=3 t=O M=96 |S|=221184 used=8', 'survive r=3 t=O M=96 |S|=55296 used=8', 'survive r=3 t=O M=96 |S|=110592 used=9'] 689s
+5 91 6 unresolved ['survive r=2 t=O M=3456 |S|=288000 used=13', 'survive r=2 t=(0, 0) M=1728 |S|=64512 used=13', 'survive r=3 t=O M=144 |S|=82944 used=10'] 695s
+5 91 31 closed ['EMPTY'] 695s
+5 91 41 unresolved ['survive r=2 t=O M=17280 |S|=221184 used=27', 'survive r=2 t=(0, 0) M=8640 |S|=165888 used=22', 'survive r=2 t=O M=864 |S|=279936 used=12'] 702s
+5 92 37 closed ['survive r=2 t=O M=432 |S|=41472 used=10', 'EMPTY'] 704s
+5 97 17 unresolved ['survive r=3 t=O M=72 |S|=18432 used=11', 'survive r=3 t=O M=96 |S|=24576 used=10', 'survive r=3 t=O M=72 |S|=41472 used=8'] 720s
+7 9 1 closed ['survive r=2 t=O M=1728 |S|=165888 used=12', 'EMPTY'] 724s
+chunk 160 exit 0
+7 9 22 closed ['EMPTY'] 2s
+7 9 46 unresolved ['survive r=1 t=(0, 0) M=735134400 |S|=152064 used=45', 'survive r=3 t=(0, 0) M=108 |S|=157464 used=6', 'survive r=3 t=(0, 0) M=96 |S|=12288 used=11'] 24s
+7 9 79 closed ['EMPTY'] 25s
+7 25 2 closed ['EMPTY'] 26s
+7 25 37 closed ['survive r=2 t=O M=1728 |S|=207360 used=12', 'survive r=2 t=(0, 0) M=864 |S|=62208 used=12', 'EMPTY'] 29s
+7 25 67 closed ['EMPTY'] 30s
+7 41 3 closed ['survive r=1 t=O M=3675672000 |S|=66528 used=53', 'EMPTY'] 33s
+7 41 12 closed ['EMPTY'] 34s
+7 41 13 unresolved ['survive r=2 t=O M=1728 |S|=207360 used=12', 'survive r=2 t=O M=384 |S|=36864 used=9', 'survive r=2 t=O M=576 |S|=82944 used=11'] 42s
+7 41 38 closed ['survive r=2 t=(0, 0) M=8640 |S|=207360 used=24', 'EMPTY'] 45s
+7 41 52 unresolved ['survive r=2 t=O M=1728 |S|=207360 used=12', 'survive r=2 t=(0, 0) M=1152 |S|=163840 used=12', 'survive r=2 t=O M=1728 |S|=184320 used=14'] 53s
+7 41 89 closed ['nomodel', 'nomodel', 'EMPTY'] 54s
+7 57 4 unresolved ['survive r=3 t=O M=48 |S|=11520 used=8', 'survive r=2 t=O M=2160 |S|=22032 used=23', 'survive r=3 t=O M=192 |S|=49152 used=12'] 73s
+7 71 23 unresolved ['survive r=3 t=O M=96 |S|=122880 used=7', 'survive r=3 t=(0, 0) M=96 |S|=116736 used=8', 'survive r=3 t=(0, 0) M=180 |S|=51192 used=14'] 98s
+7 71 39 closed ['EMPTY'] 99s
+7 73 5 closed ['survive r=2 t=O M=432 |S|=62208 used=9', 'survive r=2 t=O M=432 |S|=23328 used=10', 'EMPTY'] 102s
+7 73 10 closed ['EMPTY'] 103s
+7 73 20 unresolved ['survive r=2 t=O M=432 |S|=62208 used=9', 'survive r=1 t=(0, 0) M=216216000 |S|=50688 used=43', 'survive r=2 t=(0, 0) M=864 |S|=186624 used=11'] 108s
+7 73 40 closed ['survive r=1 t=O M=3675672000 |S|=47520 used=47', 'survive r=2 t=(0, 0) M=1728 |S|=248832 used=15', 'EMPTY'] 115s
+7 73 83 closed ['EMPTY'] 115s
+7 83 3 closed ['survive r=2 t=O M=432 |S|=20736 used=9', 'EMPTY'] 117s
+7 86 71 unresolved ['survive r=3 t=O M=96 |S|=61440 used=10', 'survive r=3 t=O M=96 |S|=18432 used=9', 'survive r=2 t=O M=17280 |S|=248832 used=27'] 143s
+7 89 3 closed ['EMPTY'] 143s
+7 89 6 unresolved ['survive r=2 t=O M=432 |S|=25920 used=9', 'survive r=1 t=O M=16632000 |S|=57024 used=37', 'survive r=2 t=O M=1728 |S|=124416 used=13'] 147s
+7 89 12 closed ['EMPTY'] 148s
+7 89 41 unresolved ['survive r=3 t=O M=48 |S|=27648 used=6', 'survive r=3 t=O M=96 |S|=55296 used=9', 'survive r=3 t=O M=96 |S|=221184 used=8'] 248s
+7 89 61 closed ['survive r=2 t=O M=432 |S|=46656 used=9', 'survive r=2 t=O M=864 |S|=41472 used=11', 'EMPTY'] 251s
+7 89 66 closed ['survive r=1 t=(0, 0) M=33264000 |S|=209088 used=36', 'survive r=3 t=O M=108 |S|=23328 used=7', 'EMPTY'] 256s
+7 89 83 closed ['EMPTY'] 257s
+8 17 49 closed ['EMPTY'] 258s
+8 37 5 unresolved ['survive r=3 t=O M=96 |S|=73728 used=10', 'survive r=2 t=O M=864 |S|=124416 used=13', 'survive r=2 t=O M=384 |S|=36864 used=9'] 284s
+8 41 73 closed ['nomodel', 'survive r=2 t=(0, 0) M=576 |S|=82944 used=13', 'EMPTY'] 288s
+8 67 3 closed ['survive r=2 t=O M=1728 |S|=239616 used=15', 'EMPTY'] 293s
+8 91 11 closed ['survive r=2 t=O M=2880 |S|=55296 used=22', 'EMPTY'] 295s
+8 97 49 closed ['EMPTY'] 296s
+8 97 65 unresolved ['survive r=3 t=O M=108 |S|=157464 used=8', 'survive r=2 t=O M=864 |S|=186624 used=11', 'survive r=2 t=O M=576 |S|=41472 used=11'] 341s
+9 11 59 unresolved ['survive r=2 t=(0, 0) M=864 |S|=62208 used=11', 'survive r=2 t=(0, 0) M=3456 |S|=124416 used=14', 'survive r=1 t=O M=604800 |S|=80640 used=26'] 346s
+9 20 89 closed ['EMPTY'] 347s
+9 23 2 closed ['survive r=2 t=O M=1728 |S|=248832 used=10', 'EMPTY'] 351s
+9 23 29 closed ['EMPTY'] 352s
+9 23 47 unresolved ['survive r=1 t=O M=3326400 |S|=33264 used=37', 'survive r=1 t=(0, 0) M=3326400 |S|=50688 used=35', 'survive r=1 t=O M=33264000 |S|=28512 used=38'] 355s
+9 23 59 unresolved ['survive r=2 t=O M=1728 |S|=138240 used=12', 'survive r=2 t=(0, 0) M=864 |S|=46656 used=11', 'survive r=2 t=(0, 0) M=1728 |S|=248832 used=14'] 362s
+9 31 25 closed ['EMPTY'] 362s
+9 47 89 closed ['EMPTY'] 363s
+9 55 4 unresolved ['survive r=2 t=O M=576 |S|=55296 used=9', 'survive r=2 t=(-330, 0) M=1728 |S|=20736 used=15', 'survive r=2 t=O M=864 |S|=186624 used=9'] 367s
+9 55 49 closed ['survive r=2 t=O M=576 |S|=55296 used=8', 'survive r=2 t=O M=1728 |S|=41472 used=14', 'EMPTY'] 371s
+9 61 25 unresolved ['survive r=2 t=(0, 0) M=864 |S|=51840 used=14', 'survive r=2 t=(-915, 0) M=1728 |S|=124416 used=13', 'survive r=3 t=O M=64 |S|=19968 used=6'] 381s
+9 67 19 unresolved ['survive r=3 t=O M=192 |S|=65536 used=12', 'survive r=2 t=O M=1728 |S|=46080 used=15', 'survive r=1 t=O M=3024000 |S|=72576 used=29'] 413s
+9 71 2 closed ['EMPTY'] 415s
+9 71 5 closed ['survive r=1 t=O M=3024000 |S|=32256 used=31', 'EMPTY'] 419s
+9 71 20 closed ['EMPTY'] 419s
+9 71 50 closed ['survive r=2 t=O M=5760 |S|=147456 used=22', 'EMPTY'] 426s
+9 76 25 closed ['EMPTY'] 427s
+9 97 1 closed ['EMPTY'] 428s
+10 83 3 closed ['EMPTY'] 428s
+10 89 9 closed ['survive r=2 t=O M=864 |S|=62208 used=12', 'EMPTY'] 431s
+11 19 35 closed ['survive r=3 t=O M=240 |S|=36864 used=15', 'survive r=2 t=(0, 0) M=1728 |S|=211968 used=11', 'EMPTY'] 449s
+11 19 43 closed ['survive r=1 t=O M=4050590544000 |S|=40320 used=53', 'EMPTY'] 455s
+11 21 2 closed ['EMPTY'] 456s
+11 26 59 closed ['EMPTY'] 457s
+11 27 59 closed ['rank_unproved', 'EMPTY'] 457s
+11 29 43 unresolved ['survive r=1 t=(0, 0) M=69837768000 |S|=153216 used=54', 'survive r=2 t=(0, 0) M=432 |S|=20736 used=11', 'survive r=2 t=(0, 0) M=432 |S|=25920 used=11'] 462s
+11 31 91 unresolved ['survive r=2 t=O M=2160 |S|=198288 used=18', 'survive r=2 t=O M=864 |S|=47232 used=11', 'survive r=3 t=O M=96 |S|=42240 used=9'] 479s
+11 34 27 closed ['EMPTY'] 480s
+11 37 3 closed ['survive r=2 t=O M=864 |S|=248832 used=9', 'EMPTY'] 483s
+11 37 27 closed ['survive r=2 t=O M=864 |S|=248832 used=9', 'EMPTY'] 486s
+11 37 58 unresolved ['survive r=1 t=O M=86486400 |S|=55296 used=42', 'survive r=1 t=(0, 0) M=1470268800 |S|=157248 used=49', 'survive r=2 t=O M=864 |S|=46080 used=13'] 492s
+11 46 43 closed ['EMPTY'] 493s
+11 47 31 unresolved ['survive r=2 t=O M=5400 |S|=103680 used=22', 'survive r=2 t=O M=1728 |S|=184320 used=12', 'survive r=2 t=(0, 0) M=4320 |S|=248832 used=21'] 502s
+11 53 4 unresolved ['survive r=2 t=O M=864 |S|=165888 used=9', 'survive r=1 t=O M=3675672000 |S|=80640 used=50', 'survive r=2 t=O M=1152 |S|=83968 used=15'] 510s
+11 53 37 closed ['nomodel', 'nomodel', 'EMPTY'] 512s
+11 53 59 unresolved ['survive r=2 t=O M=1728 |S|=290304 used=13', 'survive r=2 t=O M=1152 |S|=165888 used=12', 'survive r=2 t=O M=864 |S|=186624 used=9'] 518s
+11 53 82 closed ['EMPTY'] 519s
+11 67 3 unresolved ['survive r=3 t=O M=96 |S|=147456 used=8', 'survive r=2 t=O M=1728 |S|=248832 used=12', 'survive r=1 t=O M=3326400 |S|=44352 used=34'] 568s
+11 69 5 closed ['survive r=3 t=O M=96 |S|=32768 used=8', 'EMPTY'] 579s
+11 69 56 closed ['survive r=2 t=O M=3456 |S|=82944 used=12', 'EMPTY'] 581s
+11 71 23 closed ['EMPTY'] 582s
+11 73 43 closed ['EMPTY'] 582s
+11 85 6 unresolved ['survive r=2 t=O M=1728 |S|=103680 used=13', 'survive r=3 t=O M=144 |S|=69120 used=9', 'survive r=2 t=O M=1728 |S|=124416 used=12'] 588s
+11 85 41 unresolved ['survive r=2 t=O M=576 |S|=46080 used=10', 'survive r=2 t=O M=576 |S|=41984 used=11', 'survive r=2 t=O M=864 |S|=186624 used=8'] 593s
+chunk 240 exit 0
+11 85 61 closed ['EMPTY'] 1s
+12 53 5 unresolved ['survive r=3 t=O M=108 |S|=52488 used=8', 'survive r=2 t=O M=1728 |S|=82944 used=14', 'survive r=3 t=O M=96 |S|=122880 used=7'] 23s
+12 65 17 unresolved ['survive r=2 t=O M=1728 |S|=82944 used=13', 'survive r=3 t=O M=96 |S|=18432 used=10', 'survive r=2 t=O M=864 |S|=139968 used=12'] 32s
+12 73 25 unresolved ['survive r=2 t=O M=1728 |S|=248832 used=13', 'survive r=2 t=O M=864 |S|=62208 used=13', 'survive r=2 t=O M=1728 |S|=103680 used=14'] 37s
+12 89 41 closed ['EMPTY'] 38s
+13 19 2 unresolved ['survive r=1 t=O M=6652800 |S|=133056 used=35', 'survive r=2 t=O M=1728 |S|=41472 used=17', 'survive r=1 t=O M=1512000 |S|=103680 used=33'] 44s
+13 19 31 closed ['EMPTY'] 44s
+13 19 67 unresolved ['survive r=2 t=O M=288 |S|=41472 used=9', 'survive r=2 t=(0, 0) M=864 |S|=186624 used=13', 'survive r=2 t=O M=432 |S|=34992 used=11'] 51s
+13 19 71 closed ['EMPTY'] 52s
+13 19 97 unresolved ['survive r=2 t=O M=3456 |S|=147456 used=15', 'survive r=2 t=O M=864 |S|=93312 used=12', 'survive r=2 t=(0, 0) M=432 |S|=25920 used=12'] 56s
+13 27 61 unresolved ['survive r=2 t=(0, 0) M=1728 |S|=124416 used=13', 'survive r=3 t=(0, 0) M=48 |S|=27648 used=6', 'survive r=1 t=(0, 0) M=3024000 |S|=32256 used=30'] 69s
+13 35 3 closed ['EMPTY'] 70s
+13 35 68 unresolved ['survive r=2 t=O M=864 |S|=55296 used=11', 'survive r=2 t=O M=1728 |S|=165888 used=13', 'survive r=2 t=O M=1728 |S|=51840 used=16'] 74s
+13 41 93 closed ['nomodel', 'EMPTY'] 74s
+13 51 4 unresolved ['survive r=2 t=O M=1728 |S|=124416 used=13', 'survive r=2 t=O M=1728 |S|=248832 used=13', 'survive r=2 t=O M=864 |S|=62208 used=12'] 80s
+13 67 2 closed ['EMPTY'] 81s
+13 67 5 unresolved ['survive r=1 t=O M=16632000 |S|=44352 used=39', 'survive r=2 t=O M=864 |S|=62208 used=12', 'survive r=3 t=O M=96 |S|=221184 used=9'] 146s
+13 67 31 closed ['EMPTY'] 147s
+13 67 44 closed ['survive r=2 t=O M=432 |S|=93312 used=9', 'EMPTY'] 149s
+13 67 70 unresolved ['survive r=4 t=O M=12 |S|=1944 used=5', 'survive r=2 t=(0, 0) M=864 |S|=186624 used=11', 'survive r=3 t=O M=144 |S|=75816 used=10'] 157s
+13 67 97 closed ['EMPTY'] 158s
+13 75 43 closed ['EMPTY'] 159s
+13 83 2 closed ['EMPTY'] 159s
+13 83 6 closed ['survive r=2 t=O M=1728 |S|=124416 used=14', 'survive r=2 t=O M=3456 |S|=239616 used=15', 'EMPTY'] 163s
+13 83 18 closed ['EMPTY'] 164s
+13 83 19 closed ['EMPTY'] 165s
+13 83 54 closed ['EMPTY'] 165s
+13 83 57 closed ['EMPTY'] 166s
+13 83 58 unresolved ['survive r=1 t=O M=1512000 |S|=66528 used=29', 'survive r=2 t=O M=1728 |S|=105984 used=15', 'survive r=1 t=(0, 0) M=216216000 |S|=33264 used=44'] 171s
+13 83 71 unresolved ['survive r=1 t=O M=3326400 |S|=88704 used=36', 'survive r=1 t=(0, 0) M=16632000 |S|=33792 used=34', 'survive r=2 t=O M=384 |S|=40960 used=10'] 176s
+13 99 7 unresolved ['survive r=2 t=O M=864 |S|=31104 used=9', 'survive r=1 t=O M=6652800 |S|=57024 used=34', 'survive r=3 t=O M=108 |S|=34992 used=7'] 191s
+13 99 73 closed ['survive r=3 t=O M=288 |S|=82944 used=12', 'EMPTY'] 197s
+14 19 3 unresolved ['survive r=1 t=O M=216216000 |S|=19008 used=47', 'survive r=2 t=(0, 0) M=1728 |S|=62208 used=13', 'survive r=3 t=O M=384 |S|=122880 used=12'] 219s
+14 61 45 unresolved ['survive r=2 t=O M=1728 |S|=165888 used=14', 'survive r=2 t=O M=1728 |S|=165888 used=13', 'survive r=2 t=O M=3456 |S|=165888 used=15'] 226s
+15 17 2 closed ['EMPTY'] 227s
+15 17 77 closed ['survive r=2 t=O M=1728 |S|=110592 used=11', 'EMPTY'] 230s
+15 49 4 closed ['survive r=2 t=O M=1728 |S|=186624 used=13', 'EMPTY'] 232s
+15 49 79 closed ['EMPTY'] 233s
+15 97 7 closed ['survive r=2 t=O M=1728 |S|=124416 used=14', 'EMPTY'] 236s
+15 97 37 unresolved ['survive r=2 t=O M=1728 |S|=248832 used=11', 'survive r=2 t=O M=1728 |S|=248832 used=11', 'survive r=2 t=O M=864 |S|=186624 used=8'] 244s
+15 97 82 closed ['EMPTY'] 245s
+17 20 97 unresolved ['survive r=3 t=O M=144 |S|=165888 used=11', 'survive r=3 t=(0, 0) M=72 |S|=41472 used=8', 'survive r=3 t=(0, 0) M=144 |S|=98304 used=13'] 258s
+17 23 7 unresolved ['survive r=1 t=O M=1512000 |S|=32256 used=30', 'survive r=2 t=O M=864 |S|=82944 used=10', 'survive r=2 t=O M=864 |S|=124416 used=10'] 262s
+17 27 11 closed ['EMPTY'] 262s
+17 31 3 closed ['survive r=1 t=O M=3024000 |S|=56448 used=32', 'survive r=1 t=O M=6652800 |S|=63360 used=35', 'EMPTY'] 266s
+17 31 22 closed ['EMPTY'] 267s
+17 31 88 closed ['survive r=2 t=(0, 0) M=864 |S|=41472 used=10', 'EMPTY'] 270s
+17 38 1 unresolved ['survive r=2 t=(0, 0) M=864 |S|=62208 used=15', 'survive r=1 t=O M=16632000 |S|=202752 used=36', 'survive r=3 t=O M=144 |S|=207360 used=10'] 280s
+17 43 49 closed ['EMPTY'] 280s
+17 47 4 unresolved ['survive r=1 t=O M=33264000 |S|=221760 used=40', 'survive r=1 t=O M=16632000 |S|=50688 used=38', 'survive r=3 t=O M=144 |S|=103680 used=10'] 290s
+17 47 89 unresolved ['survive r=3 t=O M=96 |S|=46080 used=10', 'survive r=2 t=(0, 0) M=1728 |S|=279936 used=11', 'survive r=3 t=(0, 0) M=72 |S|=93312 used=6'] 332s
+17 63 5 closed ['EMPTY'] 333s
+17 63 20 closed ['survive r=3 t=O M=192 |S|=294912 used=9', 'EMPTY'] 354s
+17 79 6 unresolved ['survive r=2 t=O M=3456 |S|=248832 used=14', 'survive r=2 t=O M=864 |S|=31104 used=14', 'survive r=1 t=O M=6652800 |S|=88704 used=37'] 359s
+17 79 27 closed ['EMPTY'] 359s
+17 79 61 closed ['survive r=2 t=O M=1152 |S|=147456 used=13', 'EMPTY'] 363s
+17 79 91 closed ['survive r=1 t=(0, 0) M=33264000 |S|=133056 used=38', 'survive r=1 t=O M=33264000 |S|=25344 used=36', 'EMPTY'] 368s
+17 95 7 unresolved ['survive r=2 t=O M=432 |S|=93312 used=9', 'survive r=2 t=O M=864 |S|=82944 used=10', 'survive r=3 t=O M=192 |S|=172032 used=12'] 387s
+17 95 92 unresolved ['survive r=2 t=O M=576 |S|=62208 used=11', 'survive r=3 t=(0, 0) M=96 |S|=41472 used=9', 'survive r=2 t=(0, 0) M=1728 |S|=186624 used=13'] 407s
+19 20 99 closed ['survive r=2 t=(0, 0) M=1728 |S|=41472 used=14', 'survive r=3 t=(0, 0) M=72 |S|=31104 used=6', 'EMPTY'] 418s
+19 26 83 closed ['EMPTY'] 418s
+19 29 3 unresolved ['survive r=2 t=O M=432 |S|=51840 used=10', 'survive r=2 t=O M=1152 |S|=53248 used=12', 'survive r=2 t=O M=1728 |S|=186624 used=13'] 426s
+19 29 14 unresolved ['survive r=2 t=(0, 0) M=2160 |S|=209952 used=18', 'survive r=3 t=O M=96 |S|=14336 used=12', 'survive r=2 t=(0, 0) M=576 |S|=41472 used=11'] 436s
+19 29 31 closed ['EMPTY'] 437s
+19 29 79 closed ['EMPTY'] 437s
+19 29 98 unresolved ['survive r=1 t=O M=43243200 |S|=22176 used=45', 'survive r=2 t=(0, 0) M=432 |S|=25920 used=12', 'survive r=3 t=(0, 0) M=108 |S|=104976 used=8'] 475s
+19 41 67 closed ['survive r=2 t=(0, 0) M=1152 |S|=110592 used=13', 'nomodel', 'EMPTY'] 478s
+19 45 4 closed ['EMPTY'] 478s
+19 46 67 closed ['EMPTY'] 479s
+19 56 3 closed ['EMPTY'] 479s
+19 59 3 closed ['survive r=3 t=O M=64 |S|=28672 used=6', 'EMPTY'] 490s
+19 61 5 closed ['survive r=1 t=O M=3024000 |S|=31104 used=33', 'EMPTY'] 492s
+19 61 100 unresolved ['survive r=2 t=O M=432 |S|=62208 used=10', 'survive r=3 t=O M=144 |S|=109056 used=11', 'survive r=2 t=O M=864 |S|=93312 used=11'] 500s
+19 77 6 unresolved ['survive r=2 t=O M=8640 |S|=186624 used=20', 'survive r=3 t=O M=384 |S|=122880 used=13', 'survive r=2 t=O M=1728 |S|=62208 used=12'] 528s
+19 77 24 closed ['EMPTY'] 529s
+19 77 61 unresolved ['survive r=3 t=O M=96 |S|=98304 used=7', 'survive r=1 t=(0, 0) M=1512000 |S|=40320 used=31', 'survive r=1 t=(0, 0) M=3024000 |S|=27648 used=28'] 558s
+19 93 7 unresolved ['survive r=3 t=O M=108 |S|=52488 used=6', 'survive r=2 t=O M=864 |S|=116640 used=8', 'survive r=3 t=O M=96 |S|=64512 used=8'] 583s
+19 97 67 closed ['nomodel', 'EMPTY'] 584s
+21 43 4 unresolved ['survive r=2 t=O M=1728 |S|=82944 used=13', 'survive r=2 t=O M=1728 |S|=124416 used=16', 'survive r=3 t=O M=96 |S|=55296 used=7'] 602s
+21 43 79 closed ['nomodel', 'nomodel', 'EMPTY'] 603s
+chunk 320 exit 0
+21 59 5 closed ['survive r=3 t=O M=192 |S|=196608 used=11', 'EMPTY'] 20s
+21 89 5 unresolved ['survive r=3 t=O M=192 |S|=147456 used=10', 'survive r=3 t=O M=192 |S|=212992 used=8', 'survive r=3 t=O M=108 |S|=79704 used=6'] 140s
+22 49 1 unresolved ['survive r=1 t=O M=432432000 |S|=20736 used=46', 'survive r=1 t=O M=216216000 |S|=36288 used=49', 'survive r=2 t=(-154, 0) M=1728 |S|=103680 used=14'] 144s
+22 53 5 closed ['survive r=2 t=O M=1728 |S|=186624 used=14', 'survive r=3 t=O M=216 |S|=279936 used=11', 'EMPTY'] 151s
+22 97 1 closed ['EMPTY'] 152s
+23 25 3 closed ['EMPTY'] 153s
+23 25 8 closed ['EMPTY'] 153s
+23 25 73 closed ['EMPTY'] 154s
+23 34 7 unresolved ['survive r=3 t=(0, 0) M=72 |S|=51840 used=7', 'survive r=2 t=(0, 0) M=864 |S|=186624 used=8', 'survive r=2 t=O M=864 |S|=103680 used=9'] 170s
+23 37 5 unresolved ['survive r=2 t=O M=864 |S|=165888 used=11', 'survive r=2 t=O M=864 |S|=82944 used=10', 'survive r=2 t=O M=1152 |S|=248832 used=12'] 176s
+23 38 7 closed ['EMPTY'] 176s
+23 41 1 unresolved ['survive r=3 t=O M=96 |S|=196608 used=8', 'nomodel', 'survive r=2 t=(0, 0) M=1728 |S|=82944 used=14'] 230s
+23 41 4 unresolved ['survive r=3 t=O M=96 |S|=245760 used=8', 'survive r=2 t=O M=864 |S|=186624 used=10', 'survive r=1 t=O M=3326400 |S|=66528 used=35'] 295s
+23 49 1 closed ['EMPTY'] 295s
+23 57 5 unresolved ['survive r=2 t=O M=864 |S|=46656 used=12', 'survive r=2 t=O M=1728 |S|=105984 used=12', 'survive r=3 t=O M=216 |S|=279936 used=9'] 307s
+23 57 11 closed ['EMPTY'] 308s
+23 57 17 closed ['survive r=3 t=O M=96 |S|=61440 used=9', 'EMPTY'] 326s
+23 61 7 closed ['EMPTY'] 326s
+23 67 19 closed ['rank_unproved', 'EMPTY'] 327s
+23 68 7 closed ['EMPTY'] 328s
+23 73 6 closed ['survive r=2 t=O M=576 |S|=36864 used=11', 'EMPTY'] 330s
+23 77 71 unresolved ['nomodel', 'survive r=3 t=O M=192 |S|=147456 used=7', 'nomodel'] 368s
+23 89 7 unresolved ['survive r=2 t=O M=864 |S|=41472 used=12', 'survive r=2 t=O M=432 |S|=93312 used=8', 'survive r=2 t=O M=216 |S|=23328 used=6'] 372s
+23 89 43 closed ['EMPTY'] 373s
+23 89 61 closed ['rank_unproved', 'rank_unproved', 'EMPTY'] 373s
+23 89 83 closed ['nomodel', 'EMPTY'] 374s
+23 91 43 unresolved ['rank_unproved', 'survive r=2 t=(0, 0) M=1728 |S|=188928 used=12', 'survive r=2 t=(0, 0) M=432 |S|=25920 used=9'] 377s
+23 93 29 closed ['EMPTY'] 378s
+25 31 41 unresolved ['survive r=2 t=O M=864 |S|=141696 used=11', 'survive r=3 t=(0, 0) M=144 |S|=114048 used=11', 'survive r=3 t=O M=96 |S|=138240 used=9'] 418s
+25 38 73 closed ['rank_unproved', 'EMPTY'] 419s
+25 39 4 closed ['EMPTY'] 419s
+25 44 9 closed ['survive r=2 t=O M=864 |S|=103680 used=11', 'EMPTY'] 421s
+25 59 9 closed ['EMPTY'] 422s
+25 71 6 unresolved ['survive r=2 t=O M=384 |S|=20480 used=9', 'survive r=2 t=O M=864 |S|=20736 used=12', 'survive r=1 t=O M=33264000 |S|=55440 used=37'] 425s
+25 83 3 closed ['EMPTY'] 426s
+25 87 7 unresolved ['survive r=2 t=O M=864 |S|=31104 used=11', 'survive r=2 t=O M=432 |S|=25344 used=9', 'survive r=2 t=O M=864 |S|=32256 used=11'] 429s
+25 87 52 unresolved ['survive r=2 t=(0, 0) M=3456 |S|=165888 used=15', 'survive r=2 t=(0, 0) M=576 |S|=36864 used=13', 'survive r=2 t=O M=1728 |S|=41472 used=14'] 433s
+26 49 17 closed ['EMPTY'] 434s
+26 67 19 closed ['EMPTY'] 435s
+26 67 83 closed ['EMPTY'] 436s
+27 37 4 unresolved ['survive r=2 t=O M=1728 |S|=82944 used=14', 'survive r=1 t=O M=3024000 |S|=64512 used=30', 'survive r=2 t=O M=864 |S|=82944 used=10'] 439s
+27 43 91 closed ['EMPTY'] 440s
+27 53 5 closed ['EMPTY'] 441s
+27 53 23 closed ['EMPTY'] 441s
+27 53 71 closed ['EMPTY'] 442s
+27 53 86 closed ['EMPTY'] 442s
+27 68 11 closed ['EMPTY'] 443s
+27 74 11 closed ['EMPTY'] 443s
+27 77 59 closed ['EMPTY'] 444s
+27 83 11 closed ['EMPTY'] 444s
+27 85 7 closed ['EMPTY'] 445s
+27 89 59 closed ['EMPTY'] 445s
+28 41 89 unresolved ['survive r=3 t=(0, 0) M=480 |S|=264192 used=21', 'survive r=3 t=O M=72 |S|=23328 used=7', 'survive r=3 t=(0, 0) M=96 |S|=221184 used=8'] 543s
+28 83 3 closed ['EMPTY'] 544s
+29 31 79 closed ['survive r=2 t=O M=432 |S|=23328 used=12', 'EMPTY'] 545s
+29 35 4 unresolved ['survive r=2 t=O M=1728 |S|=124416 used=14', 'survive r=2 t=O M=864 |S|=186624 used=9', 'survive r=2 t=O M=432 |S|=29160 used=10'] 552s
+29 51 5 closed ['survive r=3 t=O M=96 |S|=32768 used=9', 'survive r=2 t=O M=1728 |S|=165888 used=13', 'EMPTY'] 563s
+29 51 71 closed ['EMPTY'] 563s
+29 67 4 closed ['survive r=2 t=O M=864 |S|=62208 used=12', 'EMPTY'] 565s
+29 67 6 unresolved ['survive r=2 t=O M=864 |S|=32400 used=12', 'survive r=2 t=O M=1728 |S|=124416 used=16', 'survive r=1 t=O M=16632000 |S|=77616 used=37'] 570s
+29 67 92 unresolved ['nomodel', 'survive r=2 t=(0, 0) M=1728 |S|=44928 used=16', 'nomodel'] 571s
+29 67 93 closed ['EMPTY'] 572s
+29 79 61 closed ['EMPTY'] 572s
+29 83 7 unresolved ['survive r=3 t=O M=72 |S|=41472 used=7', 'survive r=3 t=O M=96 |S|=49152 used=10', 'survive r=2 t=O M=576 |S|=46080 used=13'] 601s
+29 83 59 closed ['rank_unproved', 'EMPTY'] 601s
+29 99 8 unresolved ['survive r=2 t=O M=1728 |S|=31104 used=13', 'survive r=1 t=O M=6652800 |S|=236544 used=33', 'survive r=3 t=(0, 0) M=192 |S|=147456 used=10'] 657s
+31 33 1 closed ['survive r=3 t=O M=48 |S|=18432 used=5', 'survive r=1 t=O M=3326400 |S|=81312 used=34', 'EMPTY'] 665s
+31 33 4 unresolved ['survive r=3 t=O M=48 |S|=18432 used=5', 'survive r=3 t=O M=144 |S|=25920 used=11', 'survive r=1 t=O M=432432000 |S|=18432 used=48'] 675s
+31 49 5 closed ['survive r=1 t=O M=33264000 |S|=139392 used=32', 'survive r=2 t=O M=5400 |S|=14400 used=23', 'EMPTY'] 681s
+31 49 10 closed ['survive r=2 t=(0, 0) M=864 |S|=51840 used=10', 'EMPTY'] 683s
+31 49 20 closed ['EMPTY'] 683s
+31 53 79 closed ['EMPTY'] 683s
+31 58 79 closed ['EMPTY'] 684s
+31 65 6 unresolved ['survive r=2 t=O M=1728 |S|=184320 used=12', 'survive r=3 t=O M=144 |S|=248832 used=8', 'survive r=2 t=O M=1728 |S|=165888 used=12'] 697s
+31 71 7 unresolved ['survive r=3 t=O M=240 |S|=121856 used=16', 'survive r=2 t=O M=4320 |S|=139968 used=20', 'survive r=3 t=(0, 0) M=96 |S|=61440 used=8'] 752s
+31 74 15 unresolved ['survive r=3 t=(0, 0) M=72 |S|=12960 used=10', 'survive r=2 t=O M=1728 |S|=62208 used=13', 'survive r=2 t=O M=1728 |S|=248832 used=11'] 758s
+31 83 99 unresolved ['survive r=2 t=O M=216 |S|=23328 used=6', 'survive r=3 t=(0, 0) M=216 |S|=212544 used=9', 'survive r=3 t=(0, 0) M=96 |S|=20736 used=7'] 776s
+31 97 8 unresolved ['survive r=3 t=O M=72 |S|=93312 used=7', 'survive r=2 t=O M=1728 |S|=103680 used=14', 'survive r=3 t=(0, 0) M=96 |S|=124416 used=10'] 836s
+33 35 83 closed ['EMPTY'] 837s
+33 37 1 closed ['EMPTY'] 838s
+chunk 400 exit 0
+33 47 5 unresolved ['survive r=2 t=O M=1728 |S|=155520 used=11', 'survive r=2 t=O M=1728 |S|=248832 used=10', 'survive r=2 t=(0, 0) M=1728 |S|=124416 used=10'] 8s
+33 79 7 unresolved ['survive r=2 t=O M=1728 |S|=248832 used=10', 'survive r=2 t=O M=1728 |S|=165888 used=12', 'survive r=3 t=(0, 0) M=72 |S|=12960 used=6'] 17s
+33 95 8 closed ['EMPTY'] 18s
+33 97 1 unresolved ['survive r=2 t=O M=864 |S|=27648 used=12', 'survive r=2 t=O M=3456 |S|=165888 used=13', 'survive r=2 t=O M=864 |S|=92160 used=11'] 24s
+35 59 19 closed ['nomodel', 'EMPTY'] 25s
+35 61 6 closed ['survive r=2 t=O M=432 |S|=23328 used=9', 'survive r=3 t=O M=192 |S|=65536 used=10', 'EMPTY'] 49s
+35 61 31 closed ['EMPTY'] 49s
+35 73 3 closed ['survive r=2 t=O M=432 |S|=19440 used=9', 'EMPTY'] 51s
+35 89 19 closed ['survive r=2 t=O M=1728 |S|=248832 used=14', 'EMPTY'] 55s
+35 93 8 closed ['EMPTY'] 55s
+35 94 19 closed ['EMPTY'] 56s
+36 49 1 closed ['EMPTY'] 57s
+36 79 31 closed ['EMPTY'] 58s
+37 43 5 unresolved ['survive r=3 t=O M=64 |S|=45056 used=7', 'survive r=1 t=O M=33264000 |S|=177408 used=35', 'survive r=3 t=O M=64 |S|=18432 used=8'] 80s
+37 46 53 unresolved ['survive r=2 t=(0, 0) M=576 |S|=41472 used=13', 'survive r=3 t=(0, 0) M=288 |S|=110592 used=13', 'survive r=3 t=(0, 0) M=108 |S|=72576 used=9'] 114s
+37 59 6 closed ['survive r=2 t=(0, 0) M=1728 |S|=186624 used=11', 'survive r=2 t=O M=3456 |S|=165888 used=16', 'EMPTY'] 119s
+37 59 23 closed ['EMPTY'] 120s
+37 59 97 unresolved ['survive r=2 t=O M=864 |S|=124416 used=12', 'survive r=1 t=(0, 0) M=6652800 |S|=50688 used=36', 'survive r=2 t=(0, 0) M=576 |S|=83968 used=11'] 127s
+37 75 7 closed ['EMPTY'] 128s
+37 91 8 closed ['EMPTY'] 130s
+37 93 13 unresolved ['survive r=2 t=O M=2160 |S|=20736 used=20', 'survive r=1 t=O M=16632000 |S|=205920 used=35', 'survive r=2 t=O M=17280 |S|=276480 used=22'] 139s
+39 41 2 closed ['EMPTY'] 140s
+39 41 5 closed ['survive r=2 t=O M=576 |S|=41472 used=11', 'EMPTY'] 143s
+39 56 23 closed ['survive r=2 t=O M=864 |S|=31104 used=12', 'survive r=3 t=O M=192 |S|=40960 used=10', 'EMPTY'] 150s
+39 73 7 unresolved ['survive r=2 t=O M=1728 |S|=248832 used=11', 'survive r=2 t=O M=1728 |S|=55296 used=12', 'survive r=2 t=O M=864 |S|=184320 used=10'] 157s
+39 73 34 closed ['EMPTY'] 158s
+39 76 7 unresolved ['survive r=2 t=(0, 0) M=1728 |S|=124416 used=13', 'survive r=2 t=O M=1728 |S|=248832 used=12', 'survive r=2 t=O M=864 |S|=58320 used=11'] 166s
+39 89 8 closed ['EMPTY'] 166s
+40 83 3 closed ['survive r=2 t=O M=864 |S|=116640 used=11', 'EMPTY'] 170s
+40 89 9 closed ['EMPTY'] 171s
+40 99 19 closed ['EMPTY'] 172s
+41 43 9 unresolved ['survive r=3 t=(0, 0) M=108 |S|=279936 used=7', 'survive r=1 t=O M=3326400 |S|=59136 used=36', 'survive r=1 t=O M=3024000 |S|=80640 used=30'] 191s
+41 49 33 closed ['EMPTY'] 192s
+41 55 6 closed ['survive r=2 t=(0, 0) M=1728 |S|=139968 used=12', 'survive r=2 t=O M=1152 |S|=110592 used=10', 'EMPTY'] 198s
+41 55 76 unresolved ['survive r=3 t=(0, 0) M=144 |S|=85536 used=10', 'survive r=3 t=(0, 0) M=192 |S|=294912 used=11', 'survive r=3 t=O M=96 |S|=14336 used=12'] 237s
+41 71 7 unresolved ['survive r=2 t=O M=384 |S|=27648 used=10', 'survive r=2 t=O M=384 |S|=36864 used=11', 'survive r=2 t=O M=384 |S|=24576 used=9'] 245s
+41 71 11 unresolved ['survive r=1 t=O M=3024000 |S|=46080 used=31', 'survive r=1 t=O M=735134400 |S|=21504 used=49', 'survive r=2 t=O M=8640 |S|=31104 used=23'] 254s
+41 71 53 closed ['nomodel', 'nomodel', 'EMPTY'] 255s
+41 71 94 closed ['rank_unproved', 'EMPTY'] 256s
+41 73 9 unresolved ['survive r=2 t=O M=1728 |S|=248832 used=12', 'survive r=1 t=O M=3326400 |S|=42240 used=35', 'survive r=3 t=O M=192 |S|=32768 used=13'] 275s
+41 75 11 closed ['EMPTY'] 276s
+41 87 8 closed ['EMPTY'] 276s
+43 51 19 closed ['EMPTY'] 277s
+43 53 6 closed ['survive r=2 t=O M=864 |S|=93312 used=11', 'EMPTY'] 283s
+43 53 9 closed ['EMPTY'] 283s
+43 53 11 unresolved ['survive r=2 t=(0, 0) M=864 |S|=34560 used=13', 'survive r=2 t=O M=432 |S|=25920 used=10', 'survive r=2 t=O M=864 |S|=92160 used=11'] 288s
+43 57 25 unresolved ['survive r=3 t=O M=96 |S|=40960 used=10', 'survive r=2 t=O M=864 |S|=186624 used=9', 'survive r=2 t=(0, 0) M=3456 |S|=138240 used=15'] 310s
+43 69 7 closed ['EMPTY'] 311s
+43 69 22 unresolved ['survive r=2 t=(0, 0) M=1728 |S|=31104 used=13', 'survive r=1 t=(0, 0) M=3024000 |S|=145152 used=30', 'survive r=2 t=O M=1728 |S|=124416 used=12'] 319s
+43 69 88 closed ['EMPTY'] 319s
+43 74 59 unresolved ['survive r=1 t=O M=16632000 |S|=88704 used=36', 'survive r=2 t=(0, 0) M=576 |S|=34560 used=12', 'survive r=2 t=(0, 0) M=1152 |S|=138240 used=14'] 329s
+43 85 8 closed ['EMPTY'] 330s
+44 71 23 closed ['EMPTY'] 330s
+44 97 49 unresolved ['survive r=2 t=O M=576 |S|=41472 used=12', 'survive r=1 t=O M=69837768000 |S|=229824 used=54', 'survive r=1 t=O M=3024000 |S|=40320 used=31'] 337s
+45 67 7 unresolved ['survive r=2 t=O M=1152 |S|=55296 used=10', 'survive r=2 t=O M=1728 |S|=92160 used=12', 'survive r=2 t=O M=1728 |S|=82944 used=12'] 343s
+45 67 97 closed ['EMPTY'] 344s
+45 83 8 unresolved ['survive r=2 t=O M=864 |S|=31104 used=12', 'survive r=2 t=O M=864 |S|=62208 used=12', 'survive r=2 t=O M=864 |S|=186624 used=9'] 348s
+46 99 19 unresolved ['survive r=2 t=(0, 0) M=1728 |S|=124416 used=13', 'survive r=2 t=(0, 0) M=1152 |S|=165888 used=10', 'survive r=2 t=O M=1728 |S|=124416 used=10'] 354s
+47 49 6 closed ['survive r=3 t=(0, 0) M=216 |S|=134784 used=8', 'EMPTY'] 362s
+47 49 54 closed ['survive r=3 t=(0, 0) M=216 |S|=134784 used=8', 'EMPTY'] 369s
+47 49 89 closed ['survive r=2 t=(0, 0) M=216 |S|=23328 used=8', 'EMPTY'] 373s
+47 53 95 closed ['EMPTY'] 374s
+47 65 7 unresolved ['survive r=2 t=O M=1728 |S|=62208 used=13', 'survive r=1 t=O M=33264000 |S|=152064 used=37', 'survive r=2 t=O M=864 |S|=116640 used=10'] 380s
+47 65 37 unresolved ['survive r=2 t=O M=1728 |S|=101376 used=13', 'survive r=2 t=O M=1728 |S|=184320 used=12', 'survive r=2 t=(0, 0) M=432 |S|=46656 used=8'] 385s
+47 73 15 unresolved ['survive r=1 t=(0, 0) M=1470268800 |S|=22176 used=49', 'survive r=2 t=O M=1728 |S|=248832 used=12', 'survive r=2 t=O M=1728 |S|=248832 used=12'] 397s
+47 97 9 unresolved ['survive r=3 t=O M=64 |S|=65536 used=6', 'survive r=2 t=O M=1728 |S|=41472 used=15', 'survive r=1 t=O M=33264000 |S|=110880 used=38'] 422s
+49 53 1 closed ['rank_unproved', 'EMPTY'] 423s
+49 57 1 closed ['survive r=3 t=O M=192 |S|=188416 used=12', 'survive r=1 t=(399, 0) M=735134400 |S|=50688 used=51', 'EMPTY'] 458s
+49 58 1 closed ['EMPTY'] 459s
+49 59 27 closed ['EMPTY'] 459s
+49 72 1 closed ['EMPTY'] 460s
+49 74 1 closed ['EMPTY'] 461s
+49 76 17 closed ['EMPTY'] 463s
+49 79 2 closed ['EMPTY'] 463s
+49 79 8 unresolved ['survive r=2 t=O M=432 |S|=58320 used=10', 'survive r=2 t=O M=576 |S|=46080 used=11', 'survive r=2 t=O M=1728 |S|=165888 used=13'] 469s
+49 83 17 closed ['survive r=2 t=(0, 0) M=1728 |S|=221184 used=13', 'EMPTY'] 473s
+49 86 1 closed ['EMPTY'] 474s
+49 95 4 closed ['survive r=2 t=O M=576 |S|=67584 used=11', 'EMPTY'] 478s
+49 95 9 unresolved ['survive r=2 t=O M=576 |S|=49152 used=10', 'survive r=2 t=(1995, 0) M=1728 |S|=46656 used=12', 'survive r=2 t=O M=3456 |S|=73728 used=14'] 484s
+49 99 1 closed ['EMPTY'] 484s
+chunk 480 exit 0
+50 91 11 closed ['EMPTY'] 1s
+51 61 7 closed ['EMPTY'] 2s
+51 61 79 closed ['EMPTY'] 3s
+51 61 91 closed ['survive r=2 t=O M=1728 |S|=248832 used=13', 'EMPTY'] 7s
+51 77 8 closed ['EMPTY'] 8s
+52 59 11 unresolved ['survive r=2 t=O M=432 |S|=23328 used=12', 'survive r=1 t=O M=1512000 |S|=80640 used=31', 'survive r=2 t=O M=384 |S|=73728 used=9'] 19s
+52 83 19 unresolved ['survive r=2 t=O M=1728 |S|=124416 used=16', 'survive r=2 t=(0, 0) M=1728 |S|=64512 used=15', 'survive r=2 t=O M=864 |S|=93312 used=13'] 26s
+53 59 7 unresolved ['survive r=1 t=O M=3024000 |S|=41472 used=31', 'survive r=3 t=O M=72 |S|=12960 used=10', 'survive r=3 t=O M=48 |S|=13824 used=6'] 32s
+53 59 17 unresolved ['survive r=4 t=O M=48 |S|=155648 used=9', 'survive r=1 t=O M=3024000 |S|=92160 used=31', 'survive r=4 t=O M=96 |S|=294912 used=13'] 227s
+53 71 23 closed ['EMPTY'] 229s
+53 75 8 unresolved ['survive r=3 t=O M=108 |S|=52488 used=7', 'survive r=1 t=O M=6652800 |S|=44352 used=37', 'survive r=2 t=O M=864 |S|=62208 used=12'] 249s
+53 87 23 closed ['survive r=2 t=(0, 0) M=1728 |S|=62208 used=13', 'survive r=1 t=O M=16632000 |S|=288288 used=34', 'EMPTY'] 256s
+53 91 9 closed ['survive r=2 t=O M=5760 |S|=294912 used=21', 'EMPTY'] 262s
+53 91 29 unresolved ['survive r=1 t=O M=33264000 |S|=38016 used=38', 'survive r=4 t=(0, 0) M=40 |S|=83200 used=7', 'nomodel'] 356s
+53 97 49 closed ['EMPTY'] 357s
+55 57 7 closed ['EMPTY'] 357s
+55 72 7 closed ['EMPTY'] 358s
+55 73 8 closed ['EMPTY'] 359s
+55 89 9 closed ['EMPTY'] 359s
+55 89 34 unresolved ['survive r=3 t=O M=96 |S|=138240 used=7', 'survive r=3 t=O M=144 |S|=108864 used=11', 'survive r=4 t=O M=48 |S|=186624 used=10'] 387s
+57 71 8 unresolved ['survive r=3 t=O M=192 |S|=147456 used=10', 'survive r=1 t=O M=6652800 |S|=66528 used=38', 'survive r=2 t=(0, 0) M=960 |S|=34816 used=17'] 442s
+58 61 77 closed ['EMPTY'] 443s
+59 69 2 closed ['EMPTY'] 444s
+59 69 8 unresolved ['survive r=3 t=(0, 0) M=72 |S|=17280 used=8', 'survive r=2 t=O M=864 |S|=25920 used=13', 'survive r=3 t=(0, 0) M=192 |S|=40960 used=12'] 458s
+59 85 9 closed ['survive r=2 t=O M=432 |S|=46656 used=9', 'survive r=3 t=O M=288 |S|=221184 used=11', 'EMPTY'] 465s
+59 85 19 unresolved ['survive r=2 t=(0, 0) M=432 |S|=44928 used=10', 'survive r=3 t=O M=144 |S|=207360 used=9', 'survive r=2 t=(0, 0) M=1152 |S|=165888 used=12'] 482s
+61 62 13 unresolved ['survive r=2 t=(0, 0) M=432 |S|=20664 used=12', 'survive r=1 t=O M=16632000 |S|=177408 used=35', 'survive r=3 t=O M=144 |S|=279936 used=11'] 491s
+61 67 8 unresolved ['survive r=1 t=O M=3675672000 |S|=16896 used=49', 'survive r=1 t=O M=16632000 |S|=177408 used=41', 'survive r=2 t=O M=864 |S|=46080 used=16'] 500s
+61 67 31 closed ['EMPTY'] 501s
+61 77 13 unresolved ['survive r=4 t=O M=40 |S|=39296 used=9', 'survive r=2 t=O M=2160 |S|=44352 used=21', 'survive r=2 t=O M=864 |S|=48384 used=12'] 593s
+61 83 9 unresolved ['survive r=2 t=O M=576 |S|=165888 used=9', 'survive r=2 t=O M=1728 |S|=16128 used=15', 'survive r=3 t=O M=216 |S|=72576 used=11'] 602s
+61 99 10 closed ['EMPTY'] 602s
+63 65 8 closed ['survive r=2 t=O M=3456 |S|=46080 used=14', 'survive r=3 t=O M=144 |S|=41472 used=10', 'EMPTY'] 607s
+63 71 23 closed ['EMPTY'] 610s
+63 97 10 unresolved ['survive r=2 t=O M=864 |S|=23328 used=12', 'survive r=2 t=O M=1728 |S|=51840 used=15', 'survive r=2 t=O M=576 |S|=82944 used=11'] 614s
+65 79 9 closed ['EMPTY'] 615s
+65 82 17 unresolved ['survive r=2 t=(0, 0) M=576 |S|=82944 used=12', 'survive r=2 t=(0, 0) M=864 |S|=92160 used=12', 'survive r=3 t=O M=96 |S|=122880 used=9'] 626s
+67 68 35 closed ['EMPTY'] 627s
+67 73 35 closed ['survive r=2 t=O M=864 |S|=186624 used=10', 'EMPTY'] 633s
+67 74 99 closed ['EMPTY'] 633s
+67 77 9 closed ['survive r=2 t=O M=432 |S|=20736 used=9', 'EMPTY'] 635s
+67 82 19 closed ['EMPTY'] 635s
+67 83 19 closed ['nomodel', 'EMPTY'] 636s
+67 92 19 unresolved ['survive r=1 t=(0, 0) M=33264000 |S|=133056 used=41', 'survive r=2 t=(0, 0) M=432 |S|=25920 used=10', 'survive r=2 t=(0, 0) M=864 |S|=186624 used=9'] 641s
+67 93 10 closed ['EMPTY'] 642s
+68 91 27 closed ['EMPTY'] 643s
+69 91 10 closed ['EMPTY'] 643s
+71 73 9 unresolved ['survive r=3 t=O M=48 |S|=27648 used=7', 'survive r=2 t=O M=2880 |S|=156672 used=21', 'survive r=2 t=O M=2880 |S|=46080 used=19'] 654s
+71 73 91 closed ['EMPTY'] 655s
+71 79 15 unresolved ['survive r=3 t=O M=96 |S|=53760 used=11', 'survive r=2 t=O M=2880 |S|=82944 used=16', 'survive r=3 t=O M=96 |S|=110592 used=9'] 711s
+71 89 10 closed ['survive r=3 t=O M=48 |S|=11232 used=8', 'EMPTY'] 719s
+71 94 55 closed ['EMPTY'] 720s
+71 97 7 unresolved ['survive r=1 t=(0, 0) M=16632000 |S|=44352 used=38', 'survive r=2 t=O M=384 |S|=32768 used=12', 'survive r=2 t=O M=720 |S|=34560 used=18'] 725s
+73 77 41 unresolved ['nomodel', 'survive r=1 t=O M=1512000 |S|=40320 used=29', 'nomodel'] 726s
+73 87 10 closed ['survive r=3 t=O M=144 |S|=145152 used=10', 'survive r=2 t=O M=1728 |S|=165888 used=13', 'EMPTY'] 736s
+73 91 89 unresolved ['survive r=3 t=(0, 0) M=72 |S|=46080 used=7', 'survive r=2 t=O M=864 |S|=24192 used=12', 'survive r=2 t=(0, 0) M=576 |S|=36864 used=12'] 752s
+77 83 10 closed ['survive r=3 t=O M=96 |S|=40960 used=9', 'survive r=2 t=O M=1728 |S|=207360 used=12', 'EMPTY'] 765s
+77 94 13 closed ['EMPTY'] 766s
+79 97 11 unresolved ['survive r=3 t=O M=48 |S|=12288 used=7', 'survive r=3 t=O M=144 |S|=55296 used=13', 'survive r=1 t=O M=6652800 |S|=24192 used=35'] 776s
+79 97 31 unresolved ['survive r=4 t=O M=48 |S|=81920 used=9', 'survive r=4 t=O M=48 |S|=196608 used=9', 'nomodel'] 879s
+79 99 19 closed ['EMPTY'] 880s
+83 91 19 unresolved ['survive r=3 t=(0, 0) M=96 |S|=57024 used=9', 'survive r=1 t=(0, 0) M=33264000 |S|=31680 used=35', 'survive r=2 t=O M=864 |S|=103680 used=11'] 888s
+83 93 11 unresolved ['survive r=2 t=(0, 0) M=8640 |S|=82944 used=23', 'survive r=3 t=O M=96 |S|=55296 used=6', 'survive r=2 t=O M=3456 |S|=110592 used=11'] 910s
+83 93 29 closed ['EMPTY'] 911s
+83 97 19 closed ['EMPTY'] 912s
+83 97 67 closed ['EMPTY'] 912s
+85 91 11 unresolved ['survive r=2 t=O M=432 |S|=93312 used=6', 'survive r=2 t=O M=1728 |S|=202752 used=10', 'survive r=2 t=O M=864 |S|=69120 used=10'] 918s
+87 89 2 closed ['EMPTY'] 919s
+87 89 11 closed ['EMPTY'] 919s
+87 95 47 closed ['survive r=3 t=(0, 0) M=72 |S|=30720 used=7', 'survive r=2 t=(0, 0) M=1728 |S|=82944 used=13', 'EMPTY'] 942s
+89 91 73 unresolved ['survive r=3 t=(0, 0) M=72 |S|=59616 used=9', 'survive r=2 t=(0, 0) M=864 |S|=22464 used=12', 'rank_unproved'] 965s
+89 94 9 unresolved ['survive r=2 t=(0, 0) M=1728 |S|=207360 used=13', 'survive r=2 t=O M=1728 |S|=124416 used=10', 'survive r=2 t=O M=1728 |S|=248832 used=13'] 973s
+93 97 1 closed ['nomodel', 'survive r=2 t=O M=1728 |S|=124416 used=10', 'EMPTY'] 976s
+95 97 2 closed ['EMPTY'] 977s
+95 97 12 closed ['EMPTY'] 977s
+95 97 27 closed ['EMPTY'] 978s
+chunk 560 exit 0
+chunk 640 exit 0
+ALLDONE

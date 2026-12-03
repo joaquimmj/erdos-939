@@ -104,3 +104,46 @@ tetrahedron of the rot4 invariants. K = 6, 7, 8 = how many of its 8 roots sit at
 **Consequence (exact mod 19 + spurious-free):** no K = 7 Price-type identity of excess <= 3 over any number field in
 which 19 has a degree-1 prime, except the tetrahedral one; in particular none over Q unless 19 is a bad prime for it
 (second prime: see below).
+
+## Session 4 (03/12/2026, "reprends"; container restarted again)
+### Bookkeeping fixes
+- `modp/chain.sh` had a bug: `runall` counted DONE lines of a not-yet-existing output file, got an empty string, and the
+  loop exited at once, writing a false `FINISHED`. So the K7 excess-4 (p = 13) and K8 excess-2 (p = 17) runs listed in
+  `modp/chainlog.txt` **never ran**. Fixed in `modp/chain3.sh` / `chain4.sh` (results in `modp/chainlog3.txt`, `chainlog4.txt`).
+- t -> -t K = 8 slice (`neg8/`): the 101 SURVIVORs of part 9 are all degenerate (exact check of the keys: T0 = T1 and
+  T2 = T3 identically, same roots and exponents, lambda_1 = -1, lambda_2 = -lambda_3: zero sub-sums; negsym's identical-term
+  filter only handled sigma != id). Part 120 crashed twice (Singular MemoryError, no checkpoint); 27 distinct TIMEOUT systems
+  in parts 75, 119, 120, 131.
+### Mod-p decision of the t -> -t slice (`negmodp.py`, numpy, exhaustive over F_p, one unknown z per root pair)
+Calibration: R = 5, K = 4: p = 11 and 19 (5 a square) give 12 HIT lines (the sqrt 5 identity), p = 13 gives 0.
+- The 27 TIMEOUT systems: **0 F_23-points** (`negp/to_p23.txt`).
+- Part 120 (45 528 systems, never completed exactly): **0 F_23-points** (`negp/p120_p23.txt`).
+- **t -> -t symmetric K = 8 slice, final status:** 2 548 128 systems; all decided exactly over Q (no survivor except the
+  degenerate zero-sub-sum ones of part 9) except part 120 and 27 TIMEOUT systems, which have no F_23-point
+  (a rational identity there would need 23 to be a bad prime). No new identity.
+### General configurations, distinct roots (modp2), p = 13 (`modp/chainlog3.txt`)
+- K = 7 excess <= 3 (1382 configs, second prime after p = 19): only config 30 has F_13-points (16, the tetrahedral identity
+  again, 13 = 1 mod 3) (`modp/K7_ex23_p13.txt`).
+- K = 7 excess 4 with d <= 11 (2831 configs, `modp/K7_ex4_small.txt`): **no F_13-point** (`K7_ex4_small_p13.txt`).
+- K = 8 excess 2 (110 configs, d = 11, 7 free roots): **no F_13-point** (`K8_ex2_p13.txt`).
+### Caveat on small primes, and the collision-allowed search (`modp/modp3.c`, env COLL=1)
+With distinct-root enumeration, a rational identity is seen mod p only if its L roots stay distinct and nonzero mod p.
+For L = 7 and p = 13 or 19 a "random" rational root set survives with probability only ~11 % / ~26 % (falling factorial /
+power), so the distinct-root negatives above are weak for rational identities with large-height roots (they are strong for
+identities over number fields with small-height roots, and for families). Fix: let free labels take any value in F_p
+(0 and coincidences allowed). Merged roots keep exponents >= 5 and t^a absorbs a root at 0, so the reduction of a rational
+identity is still an F_p-point of the configuration unless p divides a denominator (root -> infinity), the fixed labels
+collide, or the relation degenerates mod p (rank < 3 or a lambda = 0). Calibration with COLL=1: K = 4 excess 1 at p = 11:
+exactly the sqrt 5 hits (configs 2, 4, 5, 8, 9, 11, 12 lines); conic config at p = 13: the same 16 hits; no collision hits.
+- K = 7 excess <= 3 (1382 configs) at p = 13 with COLL=1 (4.8e6 value tuples per config, `modp/K7_ex23_p13_coll.txt`,
+  classified by `modp/classify_coll.py`): 1102 HIT lines = 16 DISTINCT (config 30, tetrahedral) + 1086 COMMON (after the
+  collision the four terms share a root, i.e. the reduction of a lower-degree relation with exponents < 5 once the common
+  factor is removed: degenerate). **No MERGED hit.** So a rational K = 7 identity of excess <= 3 must have 13 as a
+  bad prime in the narrow sense (a root with 13 in its denominator relative to the normalisation, the normalised labels
+  colliding, a lambda vanishing mod 13, or a collision producing a common root): far less likely than the ~89 % failure
+  chance of the distinct-root test. Not a proof.
+- **K = 7 excess 4, all 30 441 configurations** (d = 10-12, up to 6 free roots; 9.34e9 root tuples, distinct roots):
+  **no F_13-point at all** (no HIT, no DEGEN; `modp/K7_only4_p13.txt`). Weak for rational identities (see caveat: ~11 %
+  survival of a random rational root set mod 13), strong against identities over number fields with a degree-1 prime above 13
+  and small-height roots, and against positive-dimensional families (those have F_p-points for all large p, and p = 13 is
+  only marginal: Lang-Weil not quantified here).

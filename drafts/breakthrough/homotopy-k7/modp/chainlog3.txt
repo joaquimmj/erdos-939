@@ -1,0 +1,4 @@
+FINISHED 13 K7_ex23.txt 16 HIT lines
+FINISHED 13 K7_ex4_small.txt 0 HIT lines
+FINISHED 13 K8_ex2.txt 0 HIT lines
+P120 FINISHED p=23 part=120/134: 45528 systems, 0 hits, 262s

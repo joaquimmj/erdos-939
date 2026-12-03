@@ -1,0 +1,14 @@
+K=600 M=1e+13 QMAX=1e+100 |5-powerful<=M|=3402 |fifth-power-free<=K|=580
+C=50 pairs=28371 t=115s hits=0
+C=100 pairs=56163 t=194s hits=0
+C=150 pairs=84534 t=268s hits=0
+C=200 pairs=112326 t=335s hits=0
+C=250 pairs=140118 t=395s hits=0
+C=300 pairs=167910 t=453s hits=0
+C=350 pairs=196281 t=509s hits=0
+C=400 pairs=224073 t=561s hits=0
+C=450 pairs=251865 t=614s hits=0
+C=500 pairs=279657 t=666s hits=0
+C=550 pairs=307449 t=719s hits=0
+C=600 pairs=335820 t=766s hits=0
+DONE pairs=335820 hits=0 t=766s

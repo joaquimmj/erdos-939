@@ -1,0 +1,12 @@
+{"A": 1, "B": 1, "C": 17, "status": "unresolved", "quotients": ["survive r=2 t=O M=1152 |S|=165888 used=13", "survive r=2 t=(0, 0) M=1728 |S|=276480 used=13", "survive r=2 t=(0, 0) M=1728 |S|=276480 used=13"]}
+{"A": 1, "B": 1, "C": 97, "status": "unresolved", "quotients": ["survive r=2 t=O M=384 |S|=36864 used=12", "survive r=2 t=(0, 0) M=864 |S|=82944 used=13", "survive r=2 t=(0, 0) M=864 |S|=82944 used=13"]}
+{"A": 1, "B": 2, "C": 33, "status": "closed", "quotients": ["survive r=2 t=(0, 0) M=1728 |S|=165888 used=11", "EMPTY"]}
+{"A": 1, "B": 3, "C": 19, "status": "closed", "quotients": ["survive r=1 t=O M=3326400 |S|=190080 used=34", "survive r=1 t=(0, 0) M=735134400 |S|=44352 used=48", "EMPTY"]}
+{"A": 1, "B": 3, "C": 49, "status": "unresolved", "quotients": ["survive r=1 t=O M=16632000 |S|=177408 used=32", "survive r=1 t=(0, 0) M=735134400 |S|=57024 used=48", "survive r=1 t=(0, 0) M=33264000 |S|=76032 used=36"]}
+{"A": 1, "B": 3, "C": 67, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 1, "B": 4, "C": 65, "status": "unresolved", "quotients": ["survive r=2 t=O M=1152 |S|=92160 used=12", "survive r=2 t=(0, 0) M=864 |S|=207360 used=11", "survive r=2 t=(0, 0) M=864 |S|=93312 used=12"]}
+{"A": 1, "B": 5, "C": 1, "status": "unresolved", "quotients": ["survive r=1 t=O M=16632000 |S|=47520 used=36", "survive r=1 t=(-5, 0) M=3326400 |S|=79200 used=38", "survive r=1 t=O M=6652800 |S|=31680 used=35"]}
+{"A": 1, "B": 5, "C": 21, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 1, "B": 6, "C": 97, "status": "unresolved", "quotients": ["survive r=2 t=O M=1728 |S|=82944 used=14", "survive r=1 t=(0, 0) M=3024000 |S|=112896 used=32", "survive r=3 t=(0, 0) M=192 |S|=81920 used=13"]}
+{"A": 1, "B": 7, "C": 23, "status": "unresolved", "quotients": ["survive r=1 t=O M=13967553600 |S|=160512 used=50", "survive r=2 t=(0, 0) M=864 |S|=184320 used=10", "survive r=2 t=(0, 0) M=864 |S|=165888 used=9"]}
+{"A": 1, "B": 8, "C": 33, "status": "unresolved", "quotients": ["survive r=1 t=O M=3024000 |S|=36288 used=30", "survive r=2 t=O M=1728 |S|=248832 used=12", "survive r=2 t=(0, 0) M=1728 |S|=165888 used=13"]}

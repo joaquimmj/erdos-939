@@ -1,0 +1,636 @@
+{"A": 1, "B": 1, "C": 17, "status": "unresolved", "quotients": ["survive r=2 t=O M=1152 |S|=165888 used=13", "survive r=2 t=(0, 0) M=1728 |S|=276480 used=13", "survive r=2 t=(0, 0) M=1728 |S|=276480 used=13"]}
+{"A": 1, "B": 1, "C": 97, "status": "unresolved", "quotients": ["survive r=2 t=O M=384 |S|=36864 used=12", "survive r=2 t=(0, 0) M=864 |S|=82944 used=13", "survive r=2 t=(0, 0) M=864 |S|=82944 used=13"]}
+{"A": 1, "B": 2, "C": 33, "status": "closed", "quotients": ["survive r=2 t=(0, 0) M=1728 |S|=165888 used=11", "EMPTY"]}
+{"A": 1, "B": 3, "C": 19, "status": "closed", "quotients": ["survive r=1 t=O M=3326400 |S|=190080 used=34", "survive r=1 t=(0, 0) M=735134400 |S|=44352 used=48", "EMPTY"]}
+{"A": 1, "B": 3, "C": 49, "status": "unresolved", "quotients": ["survive r=1 t=O M=16632000 |S|=177408 used=32", "survive r=1 t=(0, 0) M=735134400 |S|=57024 used=48", "survive r=1 t=(0, 0) M=33264000 |S|=76032 used=36"]}
+{"A": 1, "B": 3, "C": 67, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 1, "B": 4, "C": 65, "status": "unresolved", "quotients": ["survive r=2 t=O M=1152 |S|=92160 used=12", "survive r=2 t=(0, 0) M=864 |S|=207360 used=11", "survive r=2 t=(0, 0) M=864 |S|=93312 used=12"]}
+{"A": 1, "B": 5, "C": 1, "status": "unresolved", "quotients": ["survive r=1 t=O M=16632000 |S|=47520 used=36", "survive r=1 t=(-5, 0) M=3326400 |S|=79200 used=38", "survive r=1 t=O M=6652800 |S|=31680 used=35"]}
+{"A": 1, "B": 5, "C": 21, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 1, "B": 6, "C": 97, "status": "unresolved", "quotients": ["survive r=2 t=O M=1728 |S|=82944 used=14", "survive r=1 t=(0, 0) M=3024000 |S|=112896 used=32", "survive r=3 t=(0, 0) M=192 |S|=81920 used=13"]}
+{"A": 1, "B": 7, "C": 23, "status": "unresolved", "quotients": ["survive r=1 t=O M=13967553600 |S|=160512 used=50", "survive r=2 t=(0, 0) M=864 |S|=184320 used=10", "survive r=2 t=(0, 0) M=864 |S|=165888 used=9"]}
+{"A": 1, "B": 8, "C": 33, "status": "unresolved", "quotients": ["survive r=1 t=O M=3024000 |S|=36288 used=30", "survive r=2 t=O M=1728 |S|=248832 used=12", "survive r=2 t=(0, 0) M=1728 |S|=165888 used=13"]}
+{"A": 1, "B": 9, "C": 25, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 1, "B": 11, "C": 27, "status": "closed", "quotients": ["survive r=2 t=O M=864 |S|=103680 used=11", "EMPTY"]}
+{"A": 1, "B": 13, "C": 29, "status": "unresolved", "quotients": ["survive r=3 t=O M=144 |S|=248832 used=10", "survive r=3 t=O M=108 |S|=157464 used=8", "survive r=3 t=(0, 0) M=48 |S|=13824 used=8"]}
+{"A": 1, "B": 14, "C": 1, "status": "unresolved", "quotients": ["survive r=2 t=O M=864 |S|=103680 used=13", "survive r=1 t=(14, 0) M=43243200 |S|=44352 used=44", "survive r=1 t=O M=1470268800 |S|=15840 used=53"]}
+{"A": 1, "B": 15, "C": 1, "status": "unresolved", "quotients": ["survive r=1 t=O M=432432000 |S|=110880 used=42", "survive r=1 t=(-15, 0) M=43243200 |S|=44352 used=47", "survive r=1 t=O M=3326400 |S|=55440 used=37"]}
+{"A": 1, "B": 15, "C": 31, "status": "closed", "quotients": ["survive r=2 t=O M=3456 |S|=82944 used=15", "survive r=2 t=(0, 0) M=432 |S|=46080 used=8", "EMPTY"]}
+{"A": 1, "B": 15, "C": 46, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 1, "B": 15, "C": 76, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 1, "B": 17, "C": 33, "status": "unresolved", "quotients": ["survive r=2 t=O M=432 |S|=93312 used=7", "survive r=2 t=O M=1728 |S|=124416 used=11", "survive r=2 t=(0, 0) M=1728 |S|=165888 used=13"]}
+{"A": 1, "B": 19, "C": 35, "status": "closed", "quotients": ["survive r=1 t=O M=3024000 |S|=37632 used=31", "EMPTY"]}
+{"A": 1, "B": 19, "C": 49, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 1, "B": 19, "C": 83, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 1, "B": 20, "C": 1, "status": "unresolved", "quotients": ["survive r=1 t=O M=13967553600 |S|=60192 used=52", "survive r=1 t=(-20, 0) M=43243200 |S|=28512 used=45", "survive r=1 t=O M=33264000 |S|=95040 used=37"]}
+{"A": 1, "B": 21, "C": 1, "status": "unresolved", "quotients": ["survive r=1 t=O M=7351344000 |S|=31680 used=50", "survive r=1 t=(21, 0) M=735134400 |S|=48708 used=47", "survive r=1 t=O M=69837768000 |S|=150480 used=52"]}
+{"A": 1, "B": 21, "C": 37, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 1, "B": 23, "C": 39, "status": "closed", "quotients": ["survive r=3 t=O M=144 |S|=141696 used=8", "EMPTY"]}
+{"A": 1, "B": 25, "C": 41, "status": "unresolved", "quotients": ["survive r=2 t=O M=1152 |S|=165888 used=12", "survive r=1 t=(0, 0) M=3326400 |S|=266112 used=34", "survive r=2 t=(0, 0) M=1728 |S|=276480 used=13"]}
+{"A": 1, "B": 27, "C": 43, "status": "unresolved", "quotients": ["survive r=2 t=O M=432 |S|=20736 used=10", "survive r=1 t=(0, 0) M=33264000 |S|=133056 used=36", "survive r=1 t=(0, 0) M=16632000 |S|=44352 used=37"]}
+{"A": 1, "B": 29, "C": 45, "status": "closed", "quotients": ["survive r=1 t=O M=302400 |S|=28800 used=29", "EMPTY"]}
+{"A": 1, "B": 31, "C": 1, "status": "unresolved", "quotients": ["survive r=1 t=O M=6652800 |S|=133056 used=34", "survive r=1 t=(31, 0) M=13967553600 |S|=30096 used=53", "survive r=1 t=O M=16632000 |S|=125664 used=33"]}
+{"A": 1, "B": 31, "C": 2, "status": "unresolved", "quotients": ["survive r=1 t=O M=33264000 |S|=177408 used=33", "survive r=2 t=O M=1728 |S|=92160 used=15", "survive r=1 t=O M=3326400 |S|=126720 used=37"]}
+{"A": 1, "B": 31, "C": 4, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 1, "B": 31, "C": 7, "status": "unresolved", "quotients": ["survive r=2 t=O M=864 |S|=41472 used=12", "survive r=2 t=(0, 0) M=1728 |S|=82944 used=11", "survive r=1 t=O M=86486400 |S|=31680 used=40"]}
+{"A": 1, "B": 31, "C": 19, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 1, "B": 31, "C": 41, "status": "unresolved", "quotients": ["survive r=1 t=O M=1470268800 |S|=59136 used=50", "survive r=2 t=(0, 0) M=432 |S|=46656 used=10", "survive r=3 t=O M=96 |S|=138240 used=10"]}
+{"A": 1, "B": 31, "C": 47, "status": "unresolved", "quotients": ["survive r=2 t=O M=864 |S|=27648 used=13", "survive r=2 t=(0, 0) M=2160 |S|=23616 used=22", "survive r=2 t=(0, 0) M=4320 |S|=165888 used=22"]}
+{"A": 1, "B": 31, "C": 59, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 1, "B": 31, "C": 67, "status": "unresolved", "quotients": ["survive r=1 t=O M=6652800 |S|=155232 used=32", "survive r=1 t=(0, 0) M=33264000 |S|=266112 used=41", "survive r=2 t=(0, 0) M=216 |S|=23328 used=8"]}
+{"A": 1, "B": 31, "C": 76, "status": "unresolved", "quotients": ["survive r=1 t=O M=3024000 |S|=29568 used=30", "survive r=2 t=O M=1728 |S|=110592 used=15", "survive r=1 t=(0, 0) M=3326400 |S|=266112 used=37"]}
+{"A": 1, "B": 33, "C": 49, "status": "closed", "quotients": ["survive r=2 t=O M=864 |S|=124416 used=11", "survive r=1 t=(0, 0) M=13967553600 |S|=120384 used=53", "EMPTY"]}
+{"A": 1, "B": 34, "C": 1, "status": "unresolved", "quotients": ["survive r=2 t=O M=432 |S|=38880 used=14", "survive r=2 t=(-34, 0) M=1728 |S|=207360 used=14", "survive r=1 t=O M=1512000 |S|=42336 used=37"]}
+{"A": 1, "B": 35, "C": 51, "status": "unresolved", "quotients": ["survive r=3 t=O M=72 |S|=11808 used=7", "survive r=3 t=O M=96 |S|=18432 used=8", "survive r=3 t=(0, 0) M=144 |S|=165888 used=8"]}
+{"A": 1, "B": 37, "C": 1, "status": "unresolved", "quotients": ["survive r=1 t=O M=86486400 |S|=19008 used=43", "survive r=1 t=(37, 0) M=3326400 |S|=66528 used=40", "survive r=1 t=O M=16632000 |S|=28512 used=34"]}
+{"A": 1, "B": 37, "C": 53, "status": "unresolved", "quotients": ["survive r=3 t=O M=96 |S|=122880 used=9", "survive r=2 t=(0, 0) M=864 |S|=186624 used=10", "survive r=1 t=(0, 0) M=33264000 |S|=126720 used=40"]}
+{"A": 1, "B": 39, "C": 1, "status": "unresolved", "quotients": ["survive r=2 t=O M=1728 |S|=207360 used=13", "survive r=1 t=(-39, 0) M=3326400 |S|=133056 used=38", "survive r=1 t=O M=432432000 |S|=19008 used=45"]}
+{"A": 1, "B": 39, "C": 55, "status": "unresolved", "quotients": ["survive r=1 t=O M=16632000 |S|=110880 used=34", "survive r=2 t=(0, 0) M=216 |S|=23328 used=6", "survive r=2 t=(0, 0) M=1728 |S|=248832 used=12"]}
+{"A": 1, "B": 41, "C": 57, "status": "unresolved", "quotients": ["survive r=2 t=O M=864 |S|=34560 used=14", "survive r=1 t=(0, 0) M=33264000 |S|=221760 used=37", "survive r=2 t=(0, 0) M=864 |S|=124416 used=10"]}
+{"A": 1, "B": 43, "C": 11, "status": "closed", "quotients": ["survive r=2 t=O M=432 |S|=23328 used=10", "EMPTY"]}
+{"A": 1, "B": 43, "C": 59, "status": "unresolved", "quotients": ["survive r=2 t=O M=432 |S|=93312 used=9", "survive r=1 t=(0, 0) M=3024000 |S|=48384 used=33", "survive r=1 t=(0, 0) M=3326400 |S|=133056 used=36"]}
+{"A": 1, "B": 45, "C": 61, "status": "unresolved", "quotients": ["survive r=2 t=O M=864 |S|=124416 used=10", "survive r=3 t=(0, 0) M=64 |S|=16384 used=6", "survive r=2 t=(0, 0) M=1152 |S|=73728 used=11"]}
+{"A": 1, "B": 46, "C": 1, "status": "unresolved", "quotients": ["survive r=2 t=O M=1728 |S|=62208 used=16", "survive r=1 t=(46, 0) M=3326400 |S|=55440 used=40", "survive r=1 t=O M=33264000 |S|=66528 used=32"]}
+{"A": 1, "B": 47, "C": 1, "status": "unresolved", "quotients": ["survive r=1 t=O M=33264000 |S|=63360 used=37", "survive r=1 t=(47, 0) M=3326400 |S|=66528 used=37", "survive r=1 t=O M=3675672000 |S|=152064 used=46"]}
+{"A": 1, "B": 47, "C": 3, "status": "closed", "quotients": ["survive r=1 t=O M=6652800 |S|=88704 used=38", "EMPTY"]}
+{"A": 1, "B": 47, "C": 4, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 1, "B": 47, "C": 8, "status": "unresolved", "quotients": ["survive r=1 t=O M=3024000 |S|=57600 used=35", "survive r=1 t=(0, 0) M=16632000 |S|=166320 used=35", "survive r=2 t=O M=432 |S|=46656 used=10"]}
+{"A": 1, "B": 47, "C": 17, "status": "unresolved", "quotients": ["survive r=3 t=O M=72 |S|=27648 used=8", "survive r=1 t=(0, 0) M=16632000 |S|=164736 used=35", "survive r=3 t=O M=96 |S|=98304 used=9"]}
+{"A": 1, "B": 47, "C": 27, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 1, "B": 47, "C": 42, "status": "closed", "quotients": ["survive r=3 t=O M=72 |S|=13632 used=7", "survive r=2 t=(0, 0) M=1728 |S|=124416 used=13", "EMPTY"]}
+{"A": 1, "B": 47, "C": 51, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 1, "B": 47, "C": 59, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 1, "B": 47, "C": 63, "status": "unresolved", "quotients": ["survive r=2 t=O M=864 |S|=124416 used=9", "survive r=1 t=(0, 0) M=86486400 |S|=19008 used=41", "survive r=3 t=(0, 0) M=96 |S|=36864 used=8"]}
+{"A": 1, "B": 47, "C": 72, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 1, "B": 47, "C": 83, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 1, "B": 49, "C": 65, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 1, "B": 51, "C": 67, "status": "closed", "quotients": ["survive r=1 t=O M=43243200 |S|=66528 used=43", "survive r=1 t=(0, 0) M=3024000 |S|=36288 used=31", "EMPTY"]}
+{"A": 1, "B": 53, "C": 1, "status": "unresolved", "quotients": ["survive r=1 t=O M=3675672000 |S|=26400 used=46", "survive r=1 t=(53, 0) M=3326400 |S|=66528 used=38", "survive r=1 t=O M=432432000 |S|=22176 used=41"]}
+{"A": 1, "B": 53, "C": 69, "status": "closed", "quotients": ["survive r=1 t=O M=3326400 |S|=88704 used=37", "survive r=2 t=(0, 0) M=1728 |S|=138240 used=13", "EMPTY"]}
+{"A": 1, "B": 55, "C": 1, "status": "unresolved", "quotients": ["survive r=2 t=O M=576 |S|=82944 used=10", "survive r=1 t=(55, 0) M=3326400 |S|=66528 used=38", "survive r=1 t=O M=86486400 |S|=28224 used=43"]}
+{"A": 1, "B": 55, "C": 71, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 1, "B": 56, "C": 1, "status": "unresolved", "quotients": ["survive r=1 t=O M=735134400 |S|=15840 used=53", "survive r=1 t=(56, 0) M=735134400 |S|=28512 used=50", "survive r=2 t=O M=1728 |S|=207360 used=13"]}
+{"A": 1, "B": 57, "C": 73, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 1, "B": 59, "C": 27, "status": "closed", "quotients": ["survive r=2 t=O M=1728 |S|=124416 used=14", "EMPTY"]}
+{"A": 1, "B": 59, "C": 75, "status": "closed", "quotients": ["survive r=2 t=O M=1728 |S|=248832 used=13", "EMPTY"]}
+{"A": 1, "B": 60, "C": 1, "status": "unresolved", "quotients": ["survive r=1 t=O M=1470268800 |S|=39600 used=51", "survive r=1 t=(60, 0) M=43243200 |S|=55440 used=47", "survive r=1 t=O M=216216000 |S|=27720 used=43"]}
+{"A": 1, "B": 61, "C": 77, "status": "unresolved", "quotients": ["survive r=1 t=O M=33264000 |S|=133056 used=35", "survive r=1 t=(0, 0) M=139675536000 |S|=131328 used=51", "survive r=1 t=(0, 0) M=27935107200 |S|=43776 used=53"]}
+{"A": 1, "B": 63, "C": 4, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 1, "B": 63, "C": 43, "status": "closed", "quotients": ["survive r=2 t=O M=1728 |S|=82944 used=13", "survive r=1 t=(0, 0) M=3024000 |S|=34560 used=31", "EMPTY"]}
+{"A": 1, "B": 63, "C": 79, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 1, "B": 63, "C": 88, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 1, "B": 65, "C": 1, "status": "unresolved", "quotients": ["survive r=2 t=O M=432 |S|=51840 used=10", "survive r=2 t=(-65, 0) M=576 |S|=82944 used=11", "survive r=2 t=O M=864 |S|=207360 used=11"]}
+{"A": 1, "B": 67, "C": 19, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 1, "B": 67, "C": 83, "status": "unresolved", "quotients": ["survive r=1 t=O M=3326400 |S|=66528 used=37", "survive r=1 t=(0, 0) M=3024000 |S|=48384 used=34", "survive r=1 t=(0, 0) M=16632000 |S|=66528 used=37"]}
+{"A": 1, "B": 69, "C": 1, "status": "unresolved", "quotients": ["survive r=1 t=O M=33264000 |S|=73920 used=37", "survive r=1 t=(69, 0) M=735134400 |S|=83160 used=48", "survive r=1 t=O M=13967553600 |S|=210672 used=46"]}
+{"A": 1, "B": 69, "C": 85, "status": "unresolved", "quotients": ["survive r=3 t=O M=72 |S|=62208 used=6", "survive r=2 t=(0, 0) M=864 |S|=93312 used=9", "survive r=3 t=O M=288 |S|=110592 used=11"]}
+{"A": 1, "B": 71, "C": 87, "status": "closed", "quotients": ["survive r=1 t=O M=6652800 |S|=266112 used=32", "survive r=2 t=(0, 0) M=8640 |S|=207360 used=23", "EMPTY"]}
+{"A": 1, "B": 73, "C": 89, "status": "unresolved", "quotients": ["nomodel", "survive r=1 t=(0, 0) M=604800 |S|=78336 used=28", "survive r=4 t=(0, 0) M=24 |S|=82944 used=5"]}
+{"A": 1, "B": 75, "C": 91, "status": "closed", "quotients": ["survive r=2 t=O M=1728 |S|=248832 used=11", "survive r=1 t=(0, 0) M=33264000 |S|=25344 used=39", "EMPTY"]}
+{"A": 1, "B": 77, "C": 1, "status": "unresolved", "quotients": ["survive r=1 t=O M=69837768000 |S|=63840 used=54", "survive r=1 t=(77, 0) M=735134400 |S|=42768 used=49", "survive r=2 t=O M=864 |S|=103680 used=10"]}
+{"A": 1, "B": 77, "C": 93, "status": "closed", "quotients": ["survive r=1 t=O M=69837768000 |S|=287280 used=52", "survive r=3 t=O M=144 |S|=69120 used=6", "EMPTY"]}
+{"A": 1, "B": 79, "C": 1, "status": "unresolved", "quotients": ["survive r=1 t=O M=139675536000 |S|=210672 used=51", "survive r=1 t=(79, 0) M=3326400 |S|=55440 used=38", "survive r=1 t=O M=16632000 |S|=133056 used=32"]}
+{"A": 1, "B": 79, "C": 2, "status": "unresolved", "quotients": ["survive r=1 t=O M=3024000 |S|=129024 used=29", "survive r=2 t=O M=1728 |S|=165888 used=16", "survive r=1 t=O M=16632000 |S|=118272 used=39"]}
+{"A": 1, "B": 79, "C": 4, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 1, "B": 79, "C": 5, "status": "unresolved", "quotients": ["survive r=2 t=O M=432 |S|=46656 used=11", "survive r=2 t=O M=864 |S|=41472 used=13", "survive r=2 t=O M=864 |S|=31104 used=14"]}
+{"A": 1, "B": 79, "C": 8, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 1, "B": 79, "C": 10, "status": "closed", "quotients": ["survive r=1 t=O M=86486400 |S|=57024 used=40", "survive r=2 t=(0, 0) M=864 |S|=103680 used=12", "EMPTY"]}
+{"A": 1, "B": 79, "C": 11, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 1, "B": 79, "C": 19, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 1, "B": 79, "C": 25, "status": "closed", "quotients": ["survive r=1 t=(0, 0) M=33264000 |S|=88704 used=33", "survive r=2 t=(395, 0) M=576 |S|=41472 used=12", "EMPTY"]}
+{"A": 1, "B": 79, "C": 31, "status": "closed", "quotients": ["survive r=2 t=O M=432 |S|=46656 used=10", "survive r=2 t=(0, 0) M=1728 |S|=82944 used=14", "EMPTY"]}
+{"A": 1, "B": 79, "C": 44, "status": "unresolved", "quotients": ["survive r=1 t=O M=604800 |S|=32256 used=29", "survive r=1 t=(0, 0) M=216216000 |S|=127008 used=42", "survive r=1 t=O M=735134400 |S|=27648 used=52"]}
+{"A": 1, "B": 79, "C": 83, "status": "closed", "quotients": ["nomodel", "EMPTY"]}
+{"A": 1, "B": 79, "C": 88, "status": "closed", "quotients": ["survive r=2 t=O M=432 |S|=46656 used=9", "EMPTY"]}
+{"A": 1, "B": 79, "C": 95, "status": "unresolved", "quotients": ["survive r=2 t=O M=432 |S|=93312 used=9", "survive r=2 t=(0, 0) M=1728 |S|=165312 used=13", "survive r=2 t=(0, 0) M=216 |S|=23328 used=8"]}
+{"A": 1, "B": 79, "C": 100, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 1, "B": 83, "C": 3, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 1, "B": 83, "C": 49, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 1, "B": 83, "C": 99, "status": "closed", "quotients": ["survive r=1 t=O M=735134400 |S|=269280 used=46", "EMPTY"]}
+{"A": 1, "B": 84, "C": 1, "status": "unresolved", "quotients": ["survive r=1 t=O M=139675536000 |S|=200640 used=53", "survive r=1 t=(84, 0) M=3326400 |S|=207900 used=36", "survive r=1 t=O M=16632000 |S|=71280 used=36"]}
+{"A": 1, "B": 85, "C": 1, "status": "unresolved", "quotients": ["survive r=1 t=O M=16632000 |S|=79200 used=37", "survive r=1 t=(85, 0) M=3326400 |S|=66528 used=37", "survive r=1 t=O M=6652800 |S|=36960 used=37"]}
+{"A": 1, "B": 86, "C": 17, "status": "unresolved", "quotients": ["survive r=2 t=O M=1728 |S|=165888 used=15", "survive r=1 t=(0, 0) M=1512000 |S|=32832 used=35", "survive r=3 t=O M=96 |S|=49152 used=11"]}
+{"A": 1, "B": 89, "C": 73, "status": "unresolved", "quotients": ["rank_unproved", "nomodel", "survive r=4 t=O M=24 |S|=82944 used=5"]}
+{"A": 1, "B": 94, "C": 1, "status": "unresolved", "quotients": ["survive r=2 t=O M=864 |S|=279936 used=11", "survive r=1 t=(94, 0) M=3326400 |S|=66528 used=38", "survive r=1 t=O M=16632000 |S|=23760 used=34"]}
+{"A": 1, "B": 94, "C": 49, "status": "unresolved", "quotients": ["survive r=2 t=O M=864 |S|=279936 used=10", "survive r=2 t=(658, 0) M=1728 |S|=41472 used=14", "survive r=2 t=O M=432 |S|=23328 used=10"]}
+{"A": 1, "B": 95, "C": 1, "status": "unresolved", "quotients": ["survive r=1 t=O M=16632000 |S|=188496 used=35", "survive r=1 t=(95, 0) M=3326400 |S|=49896 used=39", "survive r=1 t=O M=33264000 |S|=66528 used=38"]}
+{"A": 1, "B": 95, "C": 6, "status": "closed", "quotients": ["survive r=2 t=O M=1728 |S|=82944 used=14", "survive r=2 t=(0, 0) M=3456 |S|=147456 used=14", "EMPTY"]}
+{"A": 1, "B": 95, "C": 11, "status": "unresolved", "quotients": ["survive r=3 t=O M=64 |S|=32768 used=6", "survive r=3 t=(0, 0) M=96 |S|=61440 used=8", "survive r=3 t=O M=96 |S|=11520 used=10"]}
+{"A": 1, "B": 95, "C": 26, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 2, "B": 3, "C": 35, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 2, "B": 5, "C": 37, "status": "unresolved", "quotients": ["survive r=2 t=O M=864 |S|=124416 used=12", "survive r=3 t=(0, 0) M=72 |S|=31488 used=10", "survive r=2 t=(0, 0) M=384 |S|=36864 used=9"]}
+{"A": 2, "B": 7, "C": 39, "status": "unresolved", "quotients": ["survive r=1 t=O M=16632000 |S|=38016 used=39", "survive r=2 t=(0, 0) M=3456 |S|=184320 used=13", "survive r=2 t=O M=1728 |S|=62208 used=12"]}
+{"A": 2, "B": 9, "C": 41, "status": "closed", "quotients": ["survive r=1 t=O M=6652800 |S|=33264 used=37", "survive r=3 t=(0, 0) M=48 |S|=27648 used=7", "EMPTY"]}
+{"A": 2, "B": 11, "C": 43, "status": "unresolved", "quotients": ["survive r=1 t=O M=7351344000 |S|=274176 used=49", "survive r=2 t=(0, 0) M=864 |S|=103680 used=12", "survive r=2 t=(0, 0) M=432 |S|=25920 used=9"]}
+{"A": 2, "B": 13, "C": 45, "status": "closed", "quotients": ["survive r=2 t=O M=3456 |S|=179712 used=15", "survive r=2 t=(0, 0) M=864 |S|=31104 used=13", "EMPTY"]}
+{"A": 2, "B": 13, "C": 93, "status": "closed", "quotients": ["survive r=2 t=O M=1728 |S|=186624 used=12", "EMPTY"]}
+{"A": 2, "B": 15, "C": 47, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 2, "B": 17, "C": 49, "status": "unresolved", "quotients": ["survive r=2 t=O M=1728 |S|=248832 used=14", "survive r=2 t=(0, 0) M=576 |S|=82944 used=10", "survive r=1 t=(0, 0) M=16632000 |S|=152064 used=36"]}
+{"A": 2, "B": 19, "C": 51, "status": "closed", "quotients": ["survive r=1 t=O M=3024000 |S|=46080 used=32", "EMPTY"]}
+{"A": 2, "B": 19, "C": 67, "status": "unresolved", "quotients": ["survive r=1 t=O M=604800 |S|=60480 used=30", "survive r=2 t=(0, 0) M=864 |S|=62208 used=14", "survive r=2 t=O M=1728 |S|=188928 used=13"]}
+{"A": 2, "B": 21, "C": 53, "status": "unresolved", "quotients": ["survive r=2 t=(0, 0) M=864 |S|=31104 used=12", "survive r=1 t=(0, 0) M=6652800 |S|=177408 used=35", "survive r=2 t=(0, 0) M=864 |S|=62208 used=10"]}
+{"A": 2, "B": 23, "C": 55, "status": "unresolved", "quotients": ["survive r=1 t=O M=16632000 |S|=57024 used=35", "survive r=2 t=(0, 0) M=1728 |S|=248832 used=12", "survive r=2 t=(0, 0) M=1728 |S|=207360 used=12"]}
+{"A": 2, "B": 25, "C": 57, "status": "closed", "quotients": ["survive r=2 t=O M=384 |S|=36864 used=9", "EMPTY"]}
+{"A": 2, "B": 27, "C": 59, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 2, "B": 29, "C": 61, "status": "unresolved", "quotients": ["survive r=2 t=O M=576 |S|=46080 used=12", "survive r=1 t=(0, 0) M=16632000 |S|=144144 used=37", "survive r=2 t=(0, 0) M=864 |S|=47232 used=14"]}
+{"A": 2, "B": 31, "C": 63, "status": "closed", "quotients": ["survive r=3 t=O M=96 |S|=29184 used=9", "EMPTY"]}
+{"A": 2, "B": 33, "C": 65, "status": "closed", "quotients": ["survive r=2 t=O M=1728 |S|=20736 used=14", "EMPTY"]}
+{"A": 2, "B": 35, "C": 67, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 2, "B": 37, "C": 69, "status": "closed", "quotients": ["survive r=2 t=O M=864 |S|=31104 used=13", "EMPTY"]}
+{"A": 2, "B": 39, "C": 71, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 2, "B": 41, "C": 73, "status": "unresolved", "quotients": ["survive r=2 t=O M=864 |S|=93312 used=12", "survive r=1 t=(0, 0) M=16632000 |S|=95040 used=43", "survive r=2 t=O M=864 |S|=93312 used=13"]}
+{"A": 2, "B": 43, "C": 75, "status": "unresolved", "quotients": ["survive r=1 t=O M=16632000 |S|=133056 used=35", "survive r=2 t=(0, 0) M=864 |S|=62208 used=11", "survive r=2 t=(0, 0) M=1728 |S|=248832 used=11"]}
+{"A": 2, "B": 45, "C": 77, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 2, "B": 47, "C": 79, "status": "unresolved", "quotients": ["survive r=3 t=O M=72 |S|=46656 used=9", "survive r=2 t=(0, 0) M=576 |S|=41472 used=11", "survive r=2 t=(0, 0) M=1728 |S|=186624 used=13"]}
+{"A": 2, "B": 49, "C": 1, "status": "unresolved", "quotients": ["survive r=1 t=O M=27935107200 |S|=240768 used=52", "survive r=1 t=O M=1512000 |S|=120960 used=32", "survive r=1 t=O M=43243200 |S|=57024 used=45"]}
+{"A": 2, "B": 51, "C": 83, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 2, "B": 53, "C": 85, "status": "closed", "quotients": ["survive r=2 t=O M=576 |S|=55296 used=13", "EMPTY"]}
+{"A": 2, "B": 55, "C": 7, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 2, "B": 55, "C": 87, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 2, "B": 57, "C": 89, "status": "unresolved", "quotients": ["survive r=2 t=O M=1728 |S|=248832 used=15", "survive r=1 t=(0, 0) M=3024000 |S|=55296 used=34", "survive r=2 t=(0, 0) M=1728 |S|=62208 used=12"]}
+{"A": 2, "B": 59, "C": 11, "status": "unresolved", "quotients": ["survive r=1 t=(0, 0) M=16632000 |S|=168960 used=38", "survive r=2 t=(0, 0) M=1728 |S|=96768 used=14", "survive r=2 t=O M=1152 |S|=184320 used=12"]}
+{"A": 2, "B": 59, "C": 91, "status": "unresolved", "quotients": ["survive r=1 t=O M=16632000 |S|=31680 used=39", "survive r=2 t=(0, 0) M=1152 |S|=55296 used=14", "survive r=2 t=(0, 0) M=576 |S|=82944 used=10"]}
+{"A": 2, "B": 61, "C": 93, "status": "closed", "quotients": ["survive r=2 t=O M=864 |S|=20736 used=13", "EMPTY"]}
+{"A": 2, "B": 63, "C": 95, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 2, "B": 65, "C": 97, "status": "unresolved", "quotients": ["survive r=2 t=O M=432 |S|=46656 used=10", "survive r=3 t=(0, 0) M=96 |S|=221184 used=9", "survive r=2 t=(0, 0) M=576 |S|=41472 used=11"]}
+{"A": 2, "B": 67, "C": 99, "status": "closed", "quotients": ["survive r=1 t=O M=1512000 |S|=76032 used=34", "EMPTY"]}
+{"A": 3, "B": 4, "C": 19, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 3, "B": 4, "C": 67, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 3, "B": 5, "C": 53, "status": "unresolved", "quotients": ["survive r=2 t=O M=1728 |S|=82944 used=12", "survive r=3 t=(0, 0) M=144 |S|=256608 used=9", "survive r=3 t=(0, 0) M=96 |S|=122880 used=7"]}
+{"A": 3, "B": 5, "C": 83, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 3, "B": 7, "C": 55, "status": "unresolved", "quotients": ["survive r=2 t=O M=3456 |S|=165888 used=14", "survive r=2 t=(0, 0) M=1728 |S|=248832 used=9", "survive r=2 t=(0, 0) M=2880 |S|=73728 used=16"]}
+{"A": 3, "B": 11, "C": 59, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 3, "B": 13, "C": 1, "status": "unresolved", "quotients": ["survive r=2 t=O M=1728 |S|=248832 used=13", "survive r=2 t=O M=864 |S|=62208 used=10", "survive r=2 t=O M=1728 |S|=103680 used=13"]}
+{"A": 3, "B": 13, "C": 61, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 3, "B": 17, "C": 65, "status": "unresolved", "quotients": ["survive r=3 t=O M=96 |S|=55296 used=8", "survive r=2 t=O M=1728 |S|=248832 used=13", "survive r=2 t=(0, 0) M=864 |S|=93312 used=12"]}
+{"A": 3, "B": 19, "C": 67, "status": "closed", "quotients": ["survive r=3 t=O M=96 |S|=49152 used=10", "EMPTY"]}
+{"A": 3, "B": 23, "C": 71, "status": "unresolved", "quotients": ["survive r=2 t=O M=384 |S|=15360 used=10", "survive r=2 t=(0, 0) M=3456 |S|=207360 used=14", "survive r=2 t=(0, 0) M=384 |S|=18432 used=9"]}
+{"A": 3, "B": 25, "C": 73, "status": "unresolved", "quotients": ["survive r=2 t=O M=1728 |S|=82944 used=13", "survive r=2 t=O M=1728 |S|=124416 used=11", "survive r=2 t=(0, 0) M=1728 |S|=103680 used=14"]}
+{"A": 3, "B": 29, "C": 2, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 3, "B": 29, "C": 17, "status": "unresolved", "quotients": ["survive r=2 t=O M=864 |S|=46656 used=12", "survive r=2 t=O M=864 |S|=24192 used=13", "survive r=2 t=O M=1728 |S|=248832 used=12"]}
+{"A": 3, "B": 29, "C": 77, "status": "unresolved", "quotients": ["survive r=3 t=O M=72 |S|=15552 used=6", "survive r=3 t=(0, 0) M=108 |S|=93312 used=8", "survive r=3 t=(0, 0) M=80 |S|=49152 used=7"]}
+{"A": 3, "B": 31, "C": 79, "status": "closed", "quotients": ["survive r=2 t=O M=1728 |S|=248832 used=11", "EMPTY"]}
+{"A": 3, "B": 35, "C": 83, "status": "closed", "quotients": ["survive r=3 t=O M=192 |S|=294912 used=11", "EMPTY"]}
+{"A": 3, "B": 37, "C": 85, "status": "closed", "quotients": ["survive r=2 t=O M=1728 |S|=124416 used=12", "EMPTY"]}
+{"A": 3, "B": 41, "C": 89, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 3, "B": 43, "C": 19, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 3, "B": 43, "C": 91, "status": "closed", "quotients": ["survive r=3 t=O M=96 |S|=73728 used=8", "survive r=2 t=(0, 0) M=1728 |S|=110592 used=12", "EMPTY"]}
+{"A": 3, "B": 47, "C": 95, "status": "closed", "quotients": ["survive r=2 t=O M=1728 |S|=82944 used=13", "EMPTY"]}
+{"A": 3, "B": 49, "C": 97, "status": "unresolved", "quotients": ["survive r=2 t=O M=1728 |S|=82944 used=11", "survive r=2 t=(0, 0) M=1728 |S|=29952 used=16", "survive r=1 t=(0, 0) M=6652800 |S|=25344 used=36"]}
+{"A": 3, "B": 53, "C": 83, "status": "closed", "quotients": ["survive r=1 t=(0, 0) M=6652800 |S|=88704 used=35", "EMPTY"]}
+{"A": 3, "B": 61, "C": 4, "status": "unresolved", "quotients": ["survive r=2 t=O M=1728 |S|=110592 used=13", "survive r=2 t=O M=864 |S|=62208 used=12", "survive r=2 t=O M=1728 |S|=62208 used=16"]}
+{"A": 3, "B": 61, "C": 19, "status": "unresolved", "quotients": ["survive r=2 t=O M=1728 |S|=248832 used=13", "survive r=2 t=O M=3456 |S|=165888 used=14", "survive r=2 t=O M=576 |S|=73728 used=11"]}
+{"A": 3, "B": 61, "C": 46, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 3, "B": 62, "C": 83, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 3, "B": 77, "C": 5, "status": "closed", "quotients": ["survive r=3 t=O M=192 |S|=258048 used=8", "EMPTY"]}
+{"A": 3, "B": 77, "C": 20, "status": "unresolved", "quotients": ["survive r=3 t=O M=192 |S|=286720 used=8", "survive r=2 t=O M=1728 |S|=124416 used=11", "survive r=3 t=(0, 0) M=216 |S|=186624 used=9"]}
+{"A": 3, "B": 77, "C": 89, "status": "unresolved", "quotients": ["survive r=2 t=O M=1728 |S|=248832 used=9", "survive r=2 t=(0, 0) M=1728 |S|=138240 used=11", "survive r=3 t=(0, 0) M=144 |S|=103680 used=8"]}
+{"A": 3, "B": 89, "C": 83, "status": "closed", "quotients": ["survive r=2 t=O M=864 |S|=124416 used=10", "EMPTY"]}
+{"A": 4, "B": 5, "C": 69, "status": "closed", "quotients": ["survive r=2 t=O M=1728 |S|=103680 used=13", "EMPTY"]}
+{"A": 4, "B": 7, "C": 71, "status": "unresolved", "quotients": ["survive r=2 t=O M=8640 |S|=82944 used=25", "survive r=1 t=(0, 0) M=16632000 |S|=88704 used=36", "survive r=2 t=(0, 0) M=384 |S|=12288 used=12"]}
+{"A": 4, "B": 9, "C": 73, "status": "unresolved", "quotients": ["survive r=2 t=O M=3456 |S|=82944 used=16", "survive r=2 t=(0, 0) M=1728 |S|=259200 used=13", "survive r=1 t=(0, 0) M=16632000 |S|=88704 used=40"]}
+{"A": 4, "B": 11, "C": 59, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 4, "B": 11, "C": 75, "status": "closed", "quotients": ["survive r=1 t=O M=139675536000 |S|=268128 used=50", "EMPTY"]}
+{"A": 4, "B": 13, "C": 77, "status": "closed", "quotients": ["survive r=1 t=O M=6652800 |S|=133056 used=34", "survive r=1 t=(0, 0) M=139675536000 |S|=87552 used=53", "EMPTY"]}
+{"A": 4, "B": 15, "C": 79, "status": "unresolved", "quotients": ["survive r=2 t=O M=1728 |S|=103680 used=14", "survive r=2 t=(0, 0) M=864 |S|=93312 used=11", "survive r=2 t=(0, 0) M=1728 |S|=165888 used=13"]}
+{"A": 4, "B": 17, "C": 1, "status": "unresolved", "quotients": ["survive r=2 t=O M=1728 |S|=230400 used=13", "survive r=2 t=(-34, 0) M=1728 |S|=248832 used=15", "survive r=2 t=O M=576 |S|=51200 used=12"]}
+{"A": 4, "B": 19, "C": 83, "status": "unresolved", "quotients": ["survive r=1 t=O M=86486400 |S|=57024 used=43", "survive r=1 t=(0, 0) M=3024000 |S|=32256 used=33", "survive r=1 t=(0, 0) M=3024000 |S|=38880 used=33"]}
+{"A": 4, "B": 21, "C": 85, "status": "closed", "quotients": ["survive r=2 t=(0, 0) M=3456 |S|=82944 used=15", "EMPTY"]}
+{"A": 4, "B": 23, "C": 87, "status": "closed", "quotients": ["survive r=2 t=O M=432 |S|=46656 used=9", "EMPTY"]}
+{"A": 4, "B": 25, "C": 89, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 4, "B": 27, "C": 91, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 4, "B": 29, "C": 13, "status": "unresolved", "quotients": ["survive r=3 t=O M=96 |S|=110592 used=10", "survive r=3 t=O M=64 |S|=16384 used=7", "survive r=3 t=O M=48 |S|=20736 used=8"]}
+{"A": 4, "B": 29, "C": 93, "status": "unresolved", "quotients": ["survive r=1 t=O M=16632000 |S|=76032 used=36", "survive r=1 t=(0, 0) M=33264000 |S|=221760 used=38", "survive r=1 t=(0, 0) M=216216000 |S|=36960 used=46"]}
+{"A": 4, "B": 31, "C": 95, "status": "unresolved", "quotients": ["survive r=2 t=O M=864 |S|=103680 used=11", "survive r=2 t=(0, 0) M=1728 |S|=103680 used=14", "survive r=2 t=(0, 0) M=864 |S|=139968 used=11"]}
+{"A": 4, "B": 33, "C": 97, "status": "unresolved", "quotients": ["survive r=2 t=O M=1728 |S|=82944 used=14", "survive r=2 t=(0, 0) M=864 |S|=82944 used=10", "survive r=2 t=(0, 0) M=1728 |S|=248832 used=13"]}
+{"A": 4, "B": 35, "C": 99, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 4, "B": 41, "C": 25, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 4, "B": 43, "C": 11, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 4, "B": 51, "C": 67, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 4, "B": 67, "C": 19, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 4, "B": 67, "C": 83, "status": "closed", "quotients": ["nomodel", "EMPTY"]}
+{"A": 4, "B": 83, "C": 3, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 4, "B": 91, "C": 43, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 4, "B": 97, "C": 1, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 5, "B": 7, "C": 87, "status": "unresolved", "quotients": ["survive r=2 t=O M=864 |S|=186624 used=9", "survive r=1 t=(0, 0) M=3024000 |S|=36288 used=33", "survive r=1 t=(0, 0) M=7351344000 |S|=44352 used=51"]}
+{"A": 5, "B": 9, "C": 89, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 5, "B": 11, "C": 1, "status": "closed", "quotients": ["survive r=2 t=O M=576 |S|=82944 used=10", "EMPTY"]}
+{"A": 5, "B": 11, "C": 26, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 5, "B": 11, "C": 56, "status": "closed", "quotients": ["survive r=2 t=(0, 0) M=576 |S|=82944 used=8", "EMPTY"]}
+{"A": 5, "B": 11, "C": 91, "status": "unresolved", "quotients": ["survive r=2 t=O M=576 |S|=165888 used=8", "survive r=2 t=(0, 0) M=1728 |S|=193536 used=12", "survive r=2 t=(0, 0) M=864 |S|=124416 used=10"]}
+{"A": 5, "B": 13, "C": 93, "status": "closed", "quotients": ["survive r=2 t=O M=432 |S|=51840 used=8", "EMPTY"]}
+{"A": 5, "B": 17, "C": 97, "status": "unresolved", "quotients": ["rank_unproved", "survive r=3 t=(0, 0) M=96 |S|=221184 used=8", "survive r=3 t=(0, 0) M=72 |S|=51840 used=8"]}
+{"A": 5, "B": 19, "C": 99, "status": "closed", "quotients": ["survive r=3 t=O M=64 |S|=32768 used=5", "EMPTY"]}
+{"A": 5, "B": 27, "C": 2, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 5, "B": 27, "C": 47, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 5, "B": 27, "C": 92, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 5, "B": 43, "C": 3, "status": "unresolved", "quotients": ["survive r=2 t=O M=1728 |S|=82944 used=12", "survive r=2 t=O M=576 |S|=36864 used=11", "survive r=1 t=O M=16632000 |S|=110880 used=40"]}
+{"A": 5, "B": 43, "C": 8, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 5, "B": 43, "C": 28, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 5, "B": 43, "C": 88, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 5, "B": 43, "C": 98, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 5, "B": 59, "C": 4, "status": "unresolved", "quotients": ["survive r=2 t=O M=216 |S|=23328 used=8", "survive r=2 t=O M=864 |S|=186624 used=12", "survive r=1 t=O M=3024000 |S|=137088 used=33"]}
+{"A": 5, "B": 59, "C": 29, "status": "unresolved", "quotients": ["survive r=3 t=O M=192 |S|=147456 used=11", "survive r=2 t=(0, 0) M=864 |S|=248832 used=10", "survive r=3 t=O M=96 |S|=65536 used=9"]}
+{"A": 5, "B": 73, "C": 53, "status": "unresolved", "quotients": ["survive r=3 t=O M=96 |S|=221184 used=8", "survive r=3 t=O M=96 |S|=55296 used=8", "survive r=3 t=O M=96 |S|=110592 used=9"]}
+{"A": 5, "B": 91, "C": 6, "status": "unresolved", "quotients": ["survive r=2 t=O M=3456 |S|=288000 used=13", "survive r=2 t=(0, 0) M=1728 |S|=64512 used=13", "survive r=3 t=O M=144 |S|=82944 used=10"]}
+{"A": 5, "B": 91, "C": 31, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 5, "B": 91, "C": 41, "status": "unresolved", "quotients": ["survive r=2 t=O M=17280 |S|=221184 used=27", "survive r=2 t=(0, 0) M=8640 |S|=165888 used=22", "survive r=2 t=O M=864 |S|=279936 used=12"]}
+{"A": 5, "B": 92, "C": 37, "status": "closed", "quotients": ["survive r=2 t=O M=432 |S|=41472 used=10", "EMPTY"]}
+{"A": 5, "B": 97, "C": 17, "status": "unresolved", "quotients": ["survive r=3 t=O M=72 |S|=18432 used=11", "survive r=3 t=O M=96 |S|=24576 used=10", "survive r=3 t=O M=72 |S|=41472 used=8"]}
+{"A": 7, "B": 9, "C": 1, "status": "closed", "quotients": ["survive r=2 t=O M=1728 |S|=165888 used=12", "EMPTY"]}
+{"A": 7, "B": 9, "C": 22, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 7, "B": 9, "C": 46, "status": "unresolved", "quotients": ["survive r=1 t=(0, 0) M=735134400 |S|=152064 used=45", "survive r=3 t=(0, 0) M=108 |S|=157464 used=6", "survive r=3 t=(0, 0) M=96 |S|=12288 used=11"]}
+{"A": 7, "B": 9, "C": 79, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 7, "B": 25, "C": 2, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 7, "B": 25, "C": 37, "status": "closed", "quotients": ["survive r=2 t=O M=1728 |S|=207360 used=12", "survive r=2 t=(0, 0) M=864 |S|=62208 used=12", "EMPTY"]}
+{"A": 7, "B": 25, "C": 67, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 7, "B": 41, "C": 3, "status": "closed", "quotients": ["survive r=1 t=O M=3675672000 |S|=66528 used=53", "EMPTY"]}
+{"A": 7, "B": 41, "C": 12, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 7, "B": 41, "C": 13, "status": "unresolved", "quotients": ["survive r=2 t=O M=1728 |S|=207360 used=12", "survive r=2 t=O M=384 |S|=36864 used=9", "survive r=2 t=O M=576 |S|=82944 used=11"]}
+{"A": 7, "B": 41, "C": 38, "status": "closed", "quotients": ["survive r=2 t=(0, 0) M=8640 |S|=207360 used=24", "EMPTY"]}
+{"A": 7, "B": 41, "C": 52, "status": "unresolved", "quotients": ["survive r=2 t=O M=1728 |S|=207360 used=12", "survive r=2 t=(0, 0) M=1152 |S|=163840 used=12", "survive r=2 t=O M=1728 |S|=184320 used=14"]}
+{"A": 7, "B": 41, "C": 89, "status": "closed", "quotients": ["nomodel", "nomodel", "EMPTY"]}
+{"A": 7, "B": 57, "C": 4, "status": "unresolved", "quotients": ["survive r=3 t=O M=48 |S|=11520 used=8", "survive r=2 t=O M=2160 |S|=22032 used=23", "survive r=3 t=O M=192 |S|=49152 used=12"]}
+{"A": 7, "B": 71, "C": 23, "status": "unresolved", "quotients": ["survive r=3 t=O M=96 |S|=122880 used=7", "survive r=3 t=(0, 0) M=96 |S|=116736 used=8", "survive r=3 t=(0, 0) M=180 |S|=51192 used=14"]}
+{"A": 7, "B": 71, "C": 39, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 7, "B": 73, "C": 5, "status": "closed", "quotients": ["survive r=2 t=O M=432 |S|=62208 used=9", "survive r=2 t=O M=432 |S|=23328 used=10", "EMPTY"]}
+{"A": 7, "B": 73, "C": 10, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 7, "B": 73, "C": 20, "status": "unresolved", "quotients": ["survive r=2 t=O M=432 |S|=62208 used=9", "survive r=1 t=(0, 0) M=216216000 |S|=50688 used=43", "survive r=2 t=(0, 0) M=864 |S|=186624 used=11"]}
+{"A": 7, "B": 73, "C": 40, "status": "closed", "quotients": ["survive r=1 t=O M=3675672000 |S|=47520 used=47", "survive r=2 t=(0, 0) M=1728 |S|=248832 used=15", "EMPTY"]}
+{"A": 7, "B": 73, "C": 83, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 7, "B": 83, "C": 3, "status": "closed", "quotients": ["survive r=2 t=O M=432 |S|=20736 used=9", "EMPTY"]}
+{"A": 7, "B": 86, "C": 71, "status": "unresolved", "quotients": ["survive r=3 t=O M=96 |S|=61440 used=10", "survive r=3 t=O M=96 |S|=18432 used=9", "survive r=2 t=O M=17280 |S|=248832 used=27"]}
+{"A": 7, "B": 89, "C": 3, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 7, "B": 89, "C": 6, "status": "unresolved", "quotients": ["survive r=2 t=O M=432 |S|=25920 used=9", "survive r=1 t=O M=16632000 |S|=57024 used=37", "survive r=2 t=O M=1728 |S|=124416 used=13"]}
+{"A": 7, "B": 89, "C": 12, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 7, "B": 89, "C": 41, "status": "unresolved", "quotients": ["survive r=3 t=O M=48 |S|=27648 used=6", "survive r=3 t=O M=96 |S|=55296 used=9", "survive r=3 t=O M=96 |S|=221184 used=8"]}
+{"A": 7, "B": 89, "C": 61, "status": "closed", "quotients": ["survive r=2 t=O M=432 |S|=46656 used=9", "survive r=2 t=O M=864 |S|=41472 used=11", "EMPTY"]}
+{"A": 7, "B": 89, "C": 66, "status": "closed", "quotients": ["survive r=1 t=(0, 0) M=33264000 |S|=209088 used=36", "survive r=3 t=O M=108 |S|=23328 used=7", "EMPTY"]}
+{"A": 7, "B": 89, "C": 83, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 8, "B": 17, "C": 49, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 8, "B": 37, "C": 5, "status": "unresolved", "quotients": ["survive r=3 t=O M=96 |S|=73728 used=10", "survive r=2 t=O M=864 |S|=124416 used=13", "survive r=2 t=O M=384 |S|=36864 used=9"]}
+{"A": 8, "B": 41, "C": 73, "status": "closed", "quotients": ["nomodel", "survive r=2 t=(0, 0) M=576 |S|=82944 used=13", "EMPTY"]}
+{"A": 8, "B": 67, "C": 3, "status": "closed", "quotients": ["survive r=2 t=O M=1728 |S|=239616 used=15", "EMPTY"]}
+{"A": 8, "B": 91, "C": 11, "status": "closed", "quotients": ["survive r=2 t=O M=2880 |S|=55296 used=22", "EMPTY"]}
+{"A": 8, "B": 97, "C": 49, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 8, "B": 97, "C": 65, "status": "unresolved", "quotients": ["survive r=3 t=O M=108 |S|=157464 used=8", "survive r=2 t=O M=864 |S|=186624 used=11", "survive r=2 t=O M=576 |S|=41472 used=11"]}
+{"A": 9, "B": 11, "C": 59, "status": "unresolved", "quotients": ["survive r=2 t=(0, 0) M=864 |S|=62208 used=11", "survive r=2 t=(0, 0) M=3456 |S|=124416 used=14", "survive r=1 t=O M=604800 |S|=80640 used=26"]}
+{"A": 9, "B": 20, "C": 89, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 9, "B": 23, "C": 2, "status": "closed", "quotients": ["survive r=2 t=O M=1728 |S|=248832 used=10", "EMPTY"]}
+{"A": 9, "B": 23, "C": 29, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 9, "B": 23, "C": 47, "status": "unresolved", "quotients": ["survive r=1 t=O M=3326400 |S|=33264 used=37", "survive r=1 t=(0, 0) M=3326400 |S|=50688 used=35", "survive r=1 t=O M=33264000 |S|=28512 used=38"]}
+{"A": 9, "B": 23, "C": 59, "status": "unresolved", "quotients": ["survive r=2 t=O M=1728 |S|=138240 used=12", "survive r=2 t=(0, 0) M=864 |S|=46656 used=11", "survive r=2 t=(0, 0) M=1728 |S|=248832 used=14"]}
+{"A": 9, "B": 31, "C": 25, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 9, "B": 47, "C": 89, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 9, "B": 55, "C": 4, "status": "unresolved", "quotients": ["survive r=2 t=O M=576 |S|=55296 used=9", "survive r=2 t=(-330, 0) M=1728 |S|=20736 used=15", "survive r=2 t=O M=864 |S|=186624 used=9"]}
+{"A": 9, "B": 55, "C": 49, "status": "closed", "quotients": ["survive r=2 t=O M=576 |S|=55296 used=8", "survive r=2 t=O M=1728 |S|=41472 used=14", "EMPTY"]}
+{"A": 9, "B": 61, "C": 25, "status": "unresolved", "quotients": ["survive r=2 t=(0, 0) M=864 |S|=51840 used=14", "survive r=2 t=(-915, 0) M=1728 |S|=124416 used=13", "survive r=3 t=O M=64 |S|=19968 used=6"]}
+{"A": 9, "B": 67, "C": 19, "status": "unresolved", "quotients": ["survive r=3 t=O M=192 |S|=65536 used=12", "survive r=2 t=O M=1728 |S|=46080 used=15", "survive r=1 t=O M=3024000 |S|=72576 used=29"]}
+{"A": 9, "B": 71, "C": 2, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 9, "B": 71, "C": 5, "status": "closed", "quotients": ["survive r=1 t=O M=3024000 |S|=32256 used=31", "EMPTY"]}
+{"A": 9, "B": 71, "C": 20, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 9, "B": 71, "C": 50, "status": "closed", "quotients": ["survive r=2 t=O M=5760 |S|=147456 used=22", "EMPTY"]}
+{"A": 9, "B": 76, "C": 25, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 9, "B": 97, "C": 1, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 10, "B": 83, "C": 3, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 10, "B": 89, "C": 9, "status": "closed", "quotients": ["survive r=2 t=O M=864 |S|=62208 used=12", "EMPTY"]}
+{"A": 11, "B": 19, "C": 35, "status": "closed", "quotients": ["survive r=3 t=O M=240 |S|=36864 used=15", "survive r=2 t=(0, 0) M=1728 |S|=211968 used=11", "EMPTY"]}
+{"A": 11, "B": 19, "C": 43, "status": "closed", "quotients": ["survive r=1 t=O M=4050590544000 |S|=40320 used=53", "EMPTY"]}
+{"A": 11, "B": 21, "C": 2, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 11, "B": 26, "C": 59, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 11, "B": 27, "C": 59, "status": "closed", "quotients": ["rank_unproved", "EMPTY"]}
+{"A": 11, "B": 29, "C": 43, "status": "unresolved", "quotients": ["survive r=1 t=(0, 0) M=69837768000 |S|=153216 used=54", "survive r=2 t=(0, 0) M=432 |S|=20736 used=11", "survive r=2 t=(0, 0) M=432 |S|=25920 used=11"]}
+{"A": 11, "B": 31, "C": 91, "status": "unresolved", "quotients": ["survive r=2 t=O M=2160 |S|=198288 used=18", "survive r=2 t=O M=864 |S|=47232 used=11", "survive r=3 t=O M=96 |S|=42240 used=9"]}
+{"A": 11, "B": 34, "C": 27, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 11, "B": 37, "C": 3, "status": "closed", "quotients": ["survive r=2 t=O M=864 |S|=248832 used=9", "EMPTY"]}
+{"A": 11, "B": 37, "C": 27, "status": "closed", "quotients": ["survive r=2 t=O M=864 |S|=248832 used=9", "EMPTY"]}
+{"A": 11, "B": 37, "C": 58, "status": "unresolved", "quotients": ["survive r=1 t=O M=86486400 |S|=55296 used=42", "survive r=1 t=(0, 0) M=1470268800 |S|=157248 used=49", "survive r=2 t=O M=864 |S|=46080 used=13"]}
+{"A": 11, "B": 46, "C": 43, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 11, "B": 47, "C": 31, "status": "unresolved", "quotients": ["survive r=2 t=O M=5400 |S|=103680 used=22", "survive r=2 t=O M=1728 |S|=184320 used=12", "survive r=2 t=(0, 0) M=4320 |S|=248832 used=21"]}
+{"A": 11, "B": 53, "C": 4, "status": "unresolved", "quotients": ["survive r=2 t=O M=864 |S|=165888 used=9", "survive r=1 t=O M=3675672000 |S|=80640 used=50", "survive r=2 t=O M=1152 |S|=83968 used=15"]}
+{"A": 11, "B": 53, "C": 37, "status": "closed", "quotients": ["nomodel", "nomodel", "EMPTY"]}
+{"A": 11, "B": 53, "C": 59, "status": "unresolved", "quotients": ["survive r=2 t=O M=1728 |S|=290304 used=13", "survive r=2 t=O M=1152 |S|=165888 used=12", "survive r=2 t=O M=864 |S|=186624 used=9"]}
+{"A": 11, "B": 53, "C": 82, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 11, "B": 67, "C": 3, "status": "unresolved", "quotients": ["survive r=3 t=O M=96 |S|=147456 used=8", "survive r=2 t=O M=1728 |S|=248832 used=12", "survive r=1 t=O M=3326400 |S|=44352 used=34"]}
+{"A": 11, "B": 69, "C": 5, "status": "closed", "quotients": ["survive r=3 t=O M=96 |S|=32768 used=8", "EMPTY"]}
+{"A": 11, "B": 69, "C": 56, "status": "closed", "quotients": ["survive r=2 t=O M=3456 |S|=82944 used=12", "EMPTY"]}
+{"A": 11, "B": 71, "C": 23, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 11, "B": 73, "C": 43, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 11, "B": 85, "C": 6, "status": "unresolved", "quotients": ["survive r=2 t=O M=1728 |S|=103680 used=13", "survive r=3 t=O M=144 |S|=69120 used=9", "survive r=2 t=O M=1728 |S|=124416 used=12"]}
+{"A": 11, "B": 85, "C": 41, "status": "unresolved", "quotients": ["survive r=2 t=O M=576 |S|=46080 used=10", "survive r=2 t=O M=576 |S|=41984 used=11", "survive r=2 t=O M=864 |S|=186624 used=8"]}
+{"A": 11, "B": 85, "C": 61, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 12, "B": 53, "C": 5, "status": "unresolved", "quotients": ["survive r=3 t=O M=108 |S|=52488 used=8", "survive r=2 t=O M=1728 |S|=82944 used=14", "survive r=3 t=O M=96 |S|=122880 used=7"]}
+{"A": 12, "B": 65, "C": 17, "status": "unresolved", "quotients": ["survive r=2 t=O M=1728 |S|=82944 used=13", "survive r=3 t=O M=96 |S|=18432 used=10", "survive r=2 t=O M=864 |S|=139968 used=12"]}
+{"A": 12, "B": 73, "C": 25, "status": "unresolved", "quotients": ["survive r=2 t=O M=1728 |S|=248832 used=13", "survive r=2 t=O M=864 |S|=62208 used=13", "survive r=2 t=O M=1728 |S|=103680 used=14"]}
+{"A": 12, "B": 89, "C": 41, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 13, "B": 19, "C": 2, "status": "unresolved", "quotients": ["survive r=1 t=O M=6652800 |S|=133056 used=35", "survive r=2 t=O M=1728 |S|=41472 used=17", "survive r=1 t=O M=1512000 |S|=103680 used=33"]}
+{"A": 13, "B": 19, "C": 31, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 13, "B": 19, "C": 67, "status": "unresolved", "quotients": ["survive r=2 t=O M=288 |S|=41472 used=9", "survive r=2 t=(0, 0) M=864 |S|=186624 used=13", "survive r=2 t=O M=432 |S|=34992 used=11"]}
+{"A": 13, "B": 19, "C": 71, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 13, "B": 19, "C": 97, "status": "unresolved", "quotients": ["survive r=2 t=O M=3456 |S|=147456 used=15", "survive r=2 t=O M=864 |S|=93312 used=12", "survive r=2 t=(0, 0) M=432 |S|=25920 used=12"]}
+{"A": 13, "B": 27, "C": 61, "status": "unresolved", "quotients": ["survive r=2 t=(0, 0) M=1728 |S|=124416 used=13", "survive r=3 t=(0, 0) M=48 |S|=27648 used=6", "survive r=1 t=(0, 0) M=3024000 |S|=32256 used=30"]}
+{"A": 13, "B": 35, "C": 3, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 13, "B": 35, "C": 68, "status": "unresolved", "quotients": ["survive r=2 t=O M=864 |S|=55296 used=11", "survive r=2 t=O M=1728 |S|=165888 used=13", "survive r=2 t=O M=1728 |S|=51840 used=16"]}
+{"A": 13, "B": 41, "C": 93, "status": "closed", "quotients": ["nomodel", "EMPTY"]}
+{"A": 13, "B": 51, "C": 4, "status": "unresolved", "quotients": ["survive r=2 t=O M=1728 |S|=124416 used=13", "survive r=2 t=O M=1728 |S|=248832 used=13", "survive r=2 t=O M=864 |S|=62208 used=12"]}
+{"A": 13, "B": 67, "C": 2, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 13, "B": 67, "C": 5, "status": "unresolved", "quotients": ["survive r=1 t=O M=16632000 |S|=44352 used=39", "survive r=2 t=O M=864 |S|=62208 used=12", "survive r=3 t=O M=96 |S|=221184 used=9"]}
+{"A": 13, "B": 67, "C": 31, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 13, "B": 67, "C": 44, "status": "closed", "quotients": ["survive r=2 t=O M=432 |S|=93312 used=9", "EMPTY"]}
+{"A": 13, "B": 67, "C": 70, "status": "unresolved", "quotients": ["survive r=4 t=O M=12 |S|=1944 used=5", "survive r=2 t=(0, 0) M=864 |S|=186624 used=11", "survive r=3 t=O M=144 |S|=75816 used=10"]}
+{"A": 13, "B": 67, "C": 97, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 13, "B": 75, "C": 43, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 13, "B": 83, "C": 2, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 13, "B": 83, "C": 6, "status": "closed", "quotients": ["survive r=2 t=O M=1728 |S|=124416 used=14", "survive r=2 t=O M=3456 |S|=239616 used=15", "EMPTY"]}
+{"A": 13, "B": 83, "C": 18, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 13, "B": 83, "C": 19, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 13, "B": 83, "C": 54, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 13, "B": 83, "C": 57, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 13, "B": 83, "C": 58, "status": "unresolved", "quotients": ["survive r=1 t=O M=1512000 |S|=66528 used=29", "survive r=2 t=O M=1728 |S|=105984 used=15", "survive r=1 t=(0, 0) M=216216000 |S|=33264 used=44"]}
+{"A": 13, "B": 83, "C": 71, "status": "unresolved", "quotients": ["survive r=1 t=O M=3326400 |S|=88704 used=36", "survive r=1 t=(0, 0) M=16632000 |S|=33792 used=34", "survive r=2 t=O M=384 |S|=40960 used=10"]}
+{"A": 13, "B": 99, "C": 7, "status": "unresolved", "quotients": ["survive r=2 t=O M=864 |S|=31104 used=9", "survive r=1 t=O M=6652800 |S|=57024 used=34", "survive r=3 t=O M=108 |S|=34992 used=7"]}
+{"A": 13, "B": 99, "C": 73, "status": "closed", "quotients": ["survive r=3 t=O M=288 |S|=82944 used=12", "EMPTY"]}
+{"A": 14, "B": 19, "C": 3, "status": "unresolved", "quotients": ["survive r=1 t=O M=216216000 |S|=19008 used=47", "survive r=2 t=(0, 0) M=1728 |S|=62208 used=13", "survive r=3 t=O M=384 |S|=122880 used=12"]}
+{"A": 14, "B": 61, "C": 45, "status": "unresolved", "quotients": ["survive r=2 t=O M=1728 |S|=165888 used=14", "survive r=2 t=O M=1728 |S|=165888 used=13", "survive r=2 t=O M=3456 |S|=165888 used=15"]}
+{"A": 15, "B": 17, "C": 2, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 15, "B": 17, "C": 77, "status": "closed", "quotients": ["survive r=2 t=O M=1728 |S|=110592 used=11", "EMPTY"]}
+{"A": 15, "B": 49, "C": 4, "status": "closed", "quotients": ["survive r=2 t=O M=1728 |S|=186624 used=13", "EMPTY"]}
+{"A": 15, "B": 49, "C": 79, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 15, "B": 97, "C": 7, "status": "closed", "quotients": ["survive r=2 t=O M=1728 |S|=124416 used=14", "EMPTY"]}
+{"A": 15, "B": 97, "C": 37, "status": "unresolved", "quotients": ["survive r=2 t=O M=1728 |S|=248832 used=11", "survive r=2 t=O M=1728 |S|=248832 used=11", "survive r=2 t=O M=864 |S|=186624 used=8"]}
+{"A": 15, "B": 97, "C": 82, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 17, "B": 20, "C": 97, "status": "unresolved", "quotients": ["survive r=3 t=O M=144 |S|=165888 used=11", "survive r=3 t=(0, 0) M=72 |S|=41472 used=8", "survive r=3 t=(0, 0) M=144 |S|=98304 used=13"]}
+{"A": 17, "B": 23, "C": 7, "status": "unresolved", "quotients": ["survive r=1 t=O M=1512000 |S|=32256 used=30", "survive r=2 t=O M=864 |S|=82944 used=10", "survive r=2 t=O M=864 |S|=124416 used=10"]}
+{"A": 17, "B": 27, "C": 11, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 17, "B": 31, "C": 3, "status": "closed", "quotients": ["survive r=1 t=O M=3024000 |S|=56448 used=32", "survive r=1 t=O M=6652800 |S|=63360 used=35", "EMPTY"]}
+{"A": 17, "B": 31, "C": 22, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 17, "B": 31, "C": 88, "status": "closed", "quotients": ["survive r=2 t=(0, 0) M=864 |S|=41472 used=10", "EMPTY"]}
+{"A": 17, "B": 38, "C": 1, "status": "unresolved", "quotients": ["survive r=2 t=(0, 0) M=864 |S|=62208 used=15", "survive r=1 t=O M=16632000 |S|=202752 used=36", "survive r=3 t=O M=144 |S|=207360 used=10"]}
+{"A": 17, "B": 43, "C": 49, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 17, "B": 47, "C": 4, "status": "unresolved", "quotients": ["survive r=1 t=O M=33264000 |S|=221760 used=40", "survive r=1 t=O M=16632000 |S|=50688 used=38", "survive r=3 t=O M=144 |S|=103680 used=10"]}
+{"A": 17, "B": 47, "C": 89, "status": "unresolved", "quotients": ["survive r=3 t=O M=96 |S|=46080 used=10", "survive r=2 t=(0, 0) M=1728 |S|=279936 used=11", "survive r=3 t=(0, 0) M=72 |S|=93312 used=6"]}
+{"A": 17, "B": 63, "C": 5, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 17, "B": 63, "C": 20, "status": "closed", "quotients": ["survive r=3 t=O M=192 |S|=294912 used=9", "EMPTY"]}
+{"A": 17, "B": 79, "C": 6, "status": "unresolved", "quotients": ["survive r=2 t=O M=3456 |S|=248832 used=14", "survive r=2 t=O M=864 |S|=31104 used=14", "survive r=1 t=O M=6652800 |S|=88704 used=37"]}
+{"A": 17, "B": 79, "C": 27, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 17, "B": 79, "C": 61, "status": "closed", "quotients": ["survive r=2 t=O M=1152 |S|=147456 used=13", "EMPTY"]}
+{"A": 17, "B": 79, "C": 91, "status": "closed", "quotients": ["survive r=1 t=(0, 0) M=33264000 |S|=133056 used=38", "survive r=1 t=O M=33264000 |S|=25344 used=36", "EMPTY"]}
+{"A": 17, "B": 95, "C": 7, "status": "unresolved", "quotients": ["survive r=2 t=O M=432 |S|=93312 used=9", "survive r=2 t=O M=864 |S|=82944 used=10", "survive r=3 t=O M=192 |S|=172032 used=12"]}
+{"A": 17, "B": 95, "C": 92, "status": "unresolved", "quotients": ["survive r=2 t=O M=576 |S|=62208 used=11", "survive r=3 t=(0, 0) M=96 |S|=41472 used=9", "survive r=2 t=(0, 0) M=1728 |S|=186624 used=13"]}
+{"A": 19, "B": 20, "C": 99, "status": "closed", "quotients": ["survive r=2 t=(0, 0) M=1728 |S|=41472 used=14", "survive r=3 t=(0, 0) M=72 |S|=31104 used=6", "EMPTY"]}
+{"A": 19, "B": 26, "C": 83, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 19, "B": 29, "C": 3, "status": "unresolved", "quotients": ["survive r=2 t=O M=432 |S|=51840 used=10", "survive r=2 t=O M=1152 |S|=53248 used=12", "survive r=2 t=O M=1728 |S|=186624 used=13"]}
+{"A": 19, "B": 29, "C": 14, "status": "unresolved", "quotients": ["survive r=2 t=(0, 0) M=2160 |S|=209952 used=18", "survive r=3 t=O M=96 |S|=14336 used=12", "survive r=2 t=(0, 0) M=576 |S|=41472 used=11"]}
+{"A": 19, "B": 29, "C": 31, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 19, "B": 29, "C": 79, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 19, "B": 29, "C": 98, "status": "unresolved", "quotients": ["survive r=1 t=O M=43243200 |S|=22176 used=45", "survive r=2 t=(0, 0) M=432 |S|=25920 used=12", "survive r=3 t=(0, 0) M=108 |S|=104976 used=8"]}
+{"A": 19, "B": 41, "C": 67, "status": "closed", "quotients": ["survive r=2 t=(0, 0) M=1152 |S|=110592 used=13", "nomodel", "EMPTY"]}
+{"A": 19, "B": 45, "C": 4, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 19, "B": 46, "C": 67, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 19, "B": 56, "C": 3, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 19, "B": 59, "C": 3, "status": "closed", "quotients": ["survive r=3 t=O M=64 |S|=28672 used=6", "EMPTY"]}
+{"A": 19, "B": 61, "C": 5, "status": "closed", "quotients": ["survive r=1 t=O M=3024000 |S|=31104 used=33", "EMPTY"]}
+{"A": 19, "B": 61, "C": 100, "status": "unresolved", "quotients": ["survive r=2 t=O M=432 |S|=62208 used=10", "survive r=3 t=O M=144 |S|=109056 used=11", "survive r=2 t=O M=864 |S|=93312 used=11"]}
+{"A": 19, "B": 77, "C": 6, "status": "unresolved", "quotients": ["survive r=2 t=O M=8640 |S|=186624 used=20", "survive r=3 t=O M=384 |S|=122880 used=13", "survive r=2 t=O M=1728 |S|=62208 used=12"]}
+{"A": 19, "B": 77, "C": 24, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 19, "B": 77, "C": 61, "status": "unresolved", "quotients": ["survive r=3 t=O M=96 |S|=98304 used=7", "survive r=1 t=(0, 0) M=1512000 |S|=40320 used=31", "survive r=1 t=(0, 0) M=3024000 |S|=27648 used=28"]}
+{"A": 19, "B": 93, "C": 7, "status": "unresolved", "quotients": ["survive r=3 t=O M=108 |S|=52488 used=6", "survive r=2 t=O M=864 |S|=116640 used=8", "survive r=3 t=O M=96 |S|=64512 used=8"]}
+{"A": 19, "B": 97, "C": 67, "status": "closed", "quotients": ["nomodel", "EMPTY"]}
+{"A": 21, "B": 43, "C": 4, "status": "unresolved", "quotients": ["survive r=2 t=O M=1728 |S|=82944 used=13", "survive r=2 t=O M=1728 |S|=124416 used=16", "survive r=3 t=O M=96 |S|=55296 used=7"]}
+{"A": 21, "B": 43, "C": 79, "status": "closed", "quotients": ["nomodel", "nomodel", "EMPTY"]}
+{"A": 21, "B": 59, "C": 5, "status": "closed", "quotients": ["survive r=3 t=O M=192 |S|=196608 used=11", "EMPTY"]}
+{"A": 21, "B": 89, "C": 5, "status": "unresolved", "quotients": ["survive r=3 t=O M=192 |S|=147456 used=10", "survive r=3 t=O M=192 |S|=212992 used=8", "survive r=3 t=O M=108 |S|=79704 used=6"]}
+{"A": 22, "B": 49, "C": 1, "status": "unresolved", "quotients": ["survive r=1 t=O M=432432000 |S|=20736 used=46", "survive r=1 t=O M=216216000 |S|=36288 used=49", "survive r=2 t=(-154, 0) M=1728 |S|=103680 used=14"]}
+{"A": 22, "B": 53, "C": 5, "status": "closed", "quotients": ["survive r=2 t=O M=1728 |S|=186624 used=14", "survive r=3 t=O M=216 |S|=279936 used=11", "EMPTY"]}
+{"A": 22, "B": 97, "C": 1, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 23, "B": 25, "C": 3, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 23, "B": 25, "C": 8, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 23, "B": 25, "C": 73, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 23, "B": 34, "C": 7, "status": "unresolved", "quotients": ["survive r=3 t=(0, 0) M=72 |S|=51840 used=7", "survive r=2 t=(0, 0) M=864 |S|=186624 used=8", "survive r=2 t=O M=864 |S|=103680 used=9"]}
+{"A": 23, "B": 37, "C": 5, "status": "unresolved", "quotients": ["survive r=2 t=O M=864 |S|=165888 used=11", "survive r=2 t=O M=864 |S|=82944 used=10", "survive r=2 t=O M=1152 |S|=248832 used=12"]}
+{"A": 23, "B": 38, "C": 7, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 23, "B": 41, "C": 1, "status": "unresolved", "quotients": ["survive r=3 t=O M=96 |S|=196608 used=8", "nomodel", "survive r=2 t=(0, 0) M=1728 |S|=82944 used=14"]}
+{"A": 23, "B": 41, "C": 4, "status": "unresolved", "quotients": ["survive r=3 t=O M=96 |S|=245760 used=8", "survive r=2 t=O M=864 |S|=186624 used=10", "survive r=1 t=O M=3326400 |S|=66528 used=35"]}
+{"A": 23, "B": 49, "C": 1, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 23, "B": 57, "C": 5, "status": "unresolved", "quotients": ["survive r=2 t=O M=864 |S|=46656 used=12", "survive r=2 t=O M=1728 |S|=105984 used=12", "survive r=3 t=O M=216 |S|=279936 used=9"]}
+{"A": 23, "B": 57, "C": 11, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 23, "B": 57, "C": 17, "status": "closed", "quotients": ["survive r=3 t=O M=96 |S|=61440 used=9", "EMPTY"]}
+{"A": 23, "B": 61, "C": 7, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 23, "B": 67, "C": 19, "status": "closed", "quotients": ["rank_unproved", "EMPTY"]}
+{"A": 23, "B": 68, "C": 7, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 23, "B": 73, "C": 6, "status": "closed", "quotients": ["survive r=2 t=O M=576 |S|=36864 used=11", "EMPTY"]}
+{"A": 23, "B": 77, "C": 71, "status": "unresolved", "quotients": ["nomodel", "survive r=3 t=O M=192 |S|=147456 used=7", "nomodel"]}
+{"A": 23, "B": 89, "C": 7, "status": "unresolved", "quotients": ["survive r=2 t=O M=864 |S|=41472 used=12", "survive r=2 t=O M=432 |S|=93312 used=8", "survive r=2 t=O M=216 |S|=23328 used=6"]}
+{"A": 23, "B": 89, "C": 43, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 23, "B": 89, "C": 61, "status": "closed", "quotients": ["rank_unproved", "rank_unproved", "EMPTY"]}
+{"A": 23, "B": 89, "C": 83, "status": "closed", "quotients": ["nomodel", "EMPTY"]}
+{"A": 23, "B": 91, "C": 43, "status": "unresolved", "quotients": ["rank_unproved", "survive r=2 t=(0, 0) M=1728 |S|=188928 used=12", "survive r=2 t=(0, 0) M=432 |S|=25920 used=9"]}
+{"A": 23, "B": 93, "C": 29, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 25, "B": 31, "C": 41, "status": "unresolved", "quotients": ["survive r=2 t=O M=864 |S|=141696 used=11", "survive r=3 t=(0, 0) M=144 |S|=114048 used=11", "survive r=3 t=O M=96 |S|=138240 used=9"]}
+{"A": 25, "B": 38, "C": 73, "status": "closed", "quotients": ["rank_unproved", "EMPTY"]}
+{"A": 25, "B": 39, "C": 4, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 25, "B": 44, "C": 9, "status": "closed", "quotients": ["survive r=2 t=O M=864 |S|=103680 used=11", "EMPTY"]}
+{"A": 25, "B": 59, "C": 9, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 25, "B": 71, "C": 6, "status": "unresolved", "quotients": ["survive r=2 t=O M=384 |S|=20480 used=9", "survive r=2 t=O M=864 |S|=20736 used=12", "survive r=1 t=O M=33264000 |S|=55440 used=37"]}
+{"A": 25, "B": 83, "C": 3, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 25, "B": 87, "C": 7, "status": "unresolved", "quotients": ["survive r=2 t=O M=864 |S|=31104 used=11", "survive r=2 t=O M=432 |S|=25344 used=9", "survive r=2 t=O M=864 |S|=32256 used=11"]}
+{"A": 25, "B": 87, "C": 52, "status": "unresolved", "quotients": ["survive r=2 t=(0, 0) M=3456 |S|=165888 used=15", "survive r=2 t=(0, 0) M=576 |S|=36864 used=13", "survive r=2 t=O M=1728 |S|=41472 used=14"]}
+{"A": 26, "B": 49, "C": 17, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 26, "B": 67, "C": 19, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 26, "B": 67, "C": 83, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 27, "B": 37, "C": 4, "status": "unresolved", "quotients": ["survive r=2 t=O M=1728 |S|=82944 used=14", "survive r=1 t=O M=3024000 |S|=64512 used=30", "survive r=2 t=O M=864 |S|=82944 used=10"]}
+{"A": 27, "B": 43, "C": 91, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 27, "B": 53, "C": 5, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 27, "B": 53, "C": 23, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 27, "B": 53, "C": 71, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 27, "B": 53, "C": 86, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 27, "B": 68, "C": 11, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 27, "B": 74, "C": 11, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 27, "B": 77, "C": 59, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 27, "B": 83, "C": 11, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 27, "B": 85, "C": 7, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 27, "B": 89, "C": 59, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 28, "B": 41, "C": 89, "status": "unresolved", "quotients": ["survive r=3 t=(0, 0) M=480 |S|=264192 used=21", "survive r=3 t=O M=72 |S|=23328 used=7", "survive r=3 t=(0, 0) M=96 |S|=221184 used=8"]}
+{"A": 28, "B": 83, "C": 3, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 29, "B": 31, "C": 79, "status": "closed", "quotients": ["survive r=2 t=O M=432 |S|=23328 used=12", "EMPTY"]}
+{"A": 29, "B": 35, "C": 4, "status": "unresolved", "quotients": ["survive r=2 t=O M=1728 |S|=124416 used=14", "survive r=2 t=O M=864 |S|=186624 used=9", "survive r=2 t=O M=432 |S|=29160 used=10"]}
+{"A": 29, "B": 51, "C": 5, "status": "closed", "quotients": ["survive r=3 t=O M=96 |S|=32768 used=9", "survive r=2 t=O M=1728 |S|=165888 used=13", "EMPTY"]}
+{"A": 29, "B": 51, "C": 71, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 29, "B": 67, "C": 4, "status": "closed", "quotients": ["survive r=2 t=O M=864 |S|=62208 used=12", "EMPTY"]}
+{"A": 29, "B": 67, "C": 6, "status": "unresolved", "quotients": ["survive r=2 t=O M=864 |S|=32400 used=12", "survive r=2 t=O M=1728 |S|=124416 used=16", "survive r=1 t=O M=16632000 |S|=77616 used=37"]}
+{"A": 29, "B": 67, "C": 92, "status": "unresolved", "quotients": ["nomodel", "survive r=2 t=(0, 0) M=1728 |S|=44928 used=16", "nomodel"]}
+{"A": 29, "B": 67, "C": 93, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 29, "B": 79, "C": 61, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 29, "B": 83, "C": 7, "status": "unresolved", "quotients": ["survive r=3 t=O M=72 |S|=41472 used=7", "survive r=3 t=O M=96 |S|=49152 used=10", "survive r=2 t=O M=576 |S|=46080 used=13"]}
+{"A": 29, "B": 83, "C": 59, "status": "closed", "quotients": ["rank_unproved", "EMPTY"]}
+{"A": 29, "B": 99, "C": 8, "status": "unresolved", "quotients": ["survive r=2 t=O M=1728 |S|=31104 used=13", "survive r=1 t=O M=6652800 |S|=236544 used=33", "survive r=3 t=(0, 0) M=192 |S|=147456 used=10"]}
+{"A": 31, "B": 33, "C": 1, "status": "closed", "quotients": ["survive r=3 t=O M=48 |S|=18432 used=5", "survive r=1 t=O M=3326400 |S|=81312 used=34", "EMPTY"]}
+{"A": 31, "B": 33, "C": 4, "status": "unresolved", "quotients": ["survive r=3 t=O M=48 |S|=18432 used=5", "survive r=3 t=O M=144 |S|=25920 used=11", "survive r=1 t=O M=432432000 |S|=18432 used=48"]}
+{"A": 31, "B": 49, "C": 5, "status": "closed", "quotients": ["survive r=1 t=O M=33264000 |S|=139392 used=32", "survive r=2 t=O M=5400 |S|=14400 used=23", "EMPTY"]}
+{"A": 31, "B": 49, "C": 10, "status": "closed", "quotients": ["survive r=2 t=(0, 0) M=864 |S|=51840 used=10", "EMPTY"]}
+{"A": 31, "B": 49, "C": 20, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 31, "B": 53, "C": 79, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 31, "B": 58, "C": 79, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 31, "B": 65, "C": 6, "status": "unresolved", "quotients": ["survive r=2 t=O M=1728 |S|=184320 used=12", "survive r=3 t=O M=144 |S|=248832 used=8", "survive r=2 t=O M=1728 |S|=165888 used=12"]}
+{"A": 31, "B": 71, "C": 7, "status": "unresolved", "quotients": ["survive r=3 t=O M=240 |S|=121856 used=16", "survive r=2 t=O M=4320 |S|=139968 used=20", "survive r=3 t=(0, 0) M=96 |S|=61440 used=8"]}
+{"A": 31, "B": 74, "C": 15, "status": "unresolved", "quotients": ["survive r=3 t=(0, 0) M=72 |S|=12960 used=10", "survive r=2 t=O M=1728 |S|=62208 used=13", "survive r=2 t=O M=1728 |S|=248832 used=11"]}
+{"A": 31, "B": 83, "C": 99, "status": "unresolved", "quotients": ["survive r=2 t=O M=216 |S|=23328 used=6", "survive r=3 t=(0, 0) M=216 |S|=212544 used=9", "survive r=3 t=(0, 0) M=96 |S|=20736 used=7"]}
+{"A": 31, "B": 97, "C": 8, "status": "unresolved", "quotients": ["survive r=3 t=O M=72 |S|=93312 used=7", "survive r=2 t=O M=1728 |S|=103680 used=14", "survive r=3 t=(0, 0) M=96 |S|=124416 used=10"]}
+{"A": 33, "B": 35, "C": 83, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 33, "B": 37, "C": 1, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 33, "B": 47, "C": 5, "status": "unresolved", "quotients": ["survive r=2 t=O M=1728 |S|=155520 used=11", "survive r=2 t=O M=1728 |S|=248832 used=10", "survive r=2 t=(0, 0) M=1728 |S|=124416 used=10"]}
+{"A": 33, "B": 79, "C": 7, "status": "unresolved", "quotients": ["survive r=2 t=O M=1728 |S|=248832 used=10", "survive r=2 t=O M=1728 |S|=165888 used=12", "survive r=3 t=(0, 0) M=72 |S|=12960 used=6"]}
+{"A": 33, "B": 95, "C": 8, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 33, "B": 97, "C": 1, "status": "unresolved", "quotients": ["survive r=2 t=O M=864 |S|=27648 used=12", "survive r=2 t=O M=3456 |S|=165888 used=13", "survive r=2 t=O M=864 |S|=92160 used=11"]}
+{"A": 35, "B": 59, "C": 19, "status": "closed", "quotients": ["nomodel", "EMPTY"]}
+{"A": 35, "B": 61, "C": 6, "status": "closed", "quotients": ["survive r=2 t=O M=432 |S|=23328 used=9", "survive r=3 t=O M=192 |S|=65536 used=10", "EMPTY"]}
+{"A": 35, "B": 61, "C": 31, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 35, "B": 73, "C": 3, "status": "closed", "quotients": ["survive r=2 t=O M=432 |S|=19440 used=9", "EMPTY"]}
+{"A": 35, "B": 89, "C": 19, "status": "closed", "quotients": ["survive r=2 t=O M=1728 |S|=248832 used=14", "EMPTY"]}
+{"A": 35, "B": 93, "C": 8, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 35, "B": 94, "C": 19, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 36, "B": 49, "C": 1, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 36, "B": 79, "C": 31, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 37, "B": 43, "C": 5, "status": "unresolved", "quotients": ["survive r=3 t=O M=64 |S|=45056 used=7", "survive r=1 t=O M=33264000 |S|=177408 used=35", "survive r=3 t=O M=64 |S|=18432 used=8"]}
+{"A": 37, "B": 46, "C": 53, "status": "unresolved", "quotients": ["survive r=2 t=(0, 0) M=576 |S|=41472 used=13", "survive r=3 t=(0, 0) M=288 |S|=110592 used=13", "survive r=3 t=(0, 0) M=108 |S|=72576 used=9"]}
+{"A": 37, "B": 59, "C": 6, "status": "closed", "quotients": ["survive r=2 t=(0, 0) M=1728 |S|=186624 used=11", "survive r=2 t=O M=3456 |S|=165888 used=16", "EMPTY"]}
+{"A": 37, "B": 59, "C": 23, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 37, "B": 59, "C": 97, "status": "unresolved", "quotients": ["survive r=2 t=O M=864 |S|=124416 used=12", "survive r=1 t=(0, 0) M=6652800 |S|=50688 used=36", "survive r=2 t=(0, 0) M=576 |S|=83968 used=11"]}
+{"A": 37, "B": 75, "C": 7, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 37, "B": 91, "C": 8, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 37, "B": 93, "C": 13, "status": "unresolved", "quotients": ["survive r=2 t=O M=2160 |S|=20736 used=20", "survive r=1 t=O M=16632000 |S|=205920 used=35", "survive r=2 t=O M=17280 |S|=276480 used=22"]}
+{"A": 39, "B": 41, "C": 2, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 39, "B": 41, "C": 5, "status": "closed", "quotients": ["survive r=2 t=O M=576 |S|=41472 used=11", "EMPTY"]}
+{"A": 39, "B": 56, "C": 23, "status": "closed", "quotients": ["survive r=2 t=O M=864 |S|=31104 used=12", "survive r=3 t=O M=192 |S|=40960 used=10", "EMPTY"]}
+{"A": 39, "B": 73, "C": 7, "status": "unresolved", "quotients": ["survive r=2 t=O M=1728 |S|=248832 used=11", "survive r=2 t=O M=1728 |S|=55296 used=12", "survive r=2 t=O M=864 |S|=184320 used=10"]}
+{"A": 39, "B": 73, "C": 34, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 39, "B": 76, "C": 7, "status": "unresolved", "quotients": ["survive r=2 t=(0, 0) M=1728 |S|=124416 used=13", "survive r=2 t=O M=1728 |S|=248832 used=12", "survive r=2 t=O M=864 |S|=58320 used=11"]}
+{"A": 39, "B": 89, "C": 8, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 40, "B": 83, "C": 3, "status": "closed", "quotients": ["survive r=2 t=O M=864 |S|=116640 used=11", "EMPTY"]}
+{"A": 40, "B": 89, "C": 9, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 40, "B": 99, "C": 19, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 41, "B": 43, "C": 9, "status": "unresolved", "quotients": ["survive r=3 t=(0, 0) M=108 |S|=279936 used=7", "survive r=1 t=O M=3326400 |S|=59136 used=36", "survive r=1 t=O M=3024000 |S|=80640 used=30"]}
+{"A": 41, "B": 49, "C": 33, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 41, "B": 55, "C": 6, "status": "closed", "quotients": ["survive r=2 t=(0, 0) M=1728 |S|=139968 used=12", "survive r=2 t=O M=1152 |S|=110592 used=10", "EMPTY"]}
+{"A": 41, "B": 55, "C": 76, "status": "unresolved", "quotients": ["survive r=3 t=(0, 0) M=144 |S|=85536 used=10", "survive r=3 t=(0, 0) M=192 |S|=294912 used=11", "survive r=3 t=O M=96 |S|=14336 used=12"]}
+{"A": 41, "B": 71, "C": 7, "status": "unresolved", "quotients": ["survive r=2 t=O M=384 |S|=27648 used=10", "survive r=2 t=O M=384 |S|=36864 used=11", "survive r=2 t=O M=384 |S|=24576 used=9"]}
+{"A": 41, "B": 71, "C": 11, "status": "unresolved", "quotients": ["survive r=1 t=O M=3024000 |S|=46080 used=31", "survive r=1 t=O M=735134400 |S|=21504 used=49", "survive r=2 t=O M=8640 |S|=31104 used=23"]}
+{"A": 41, "B": 71, "C": 53, "status": "closed", "quotients": ["nomodel", "nomodel", "EMPTY"]}
+{"A": 41, "B": 71, "C": 94, "status": "closed", "quotients": ["rank_unproved", "EMPTY"]}
+{"A": 41, "B": 73, "C": 9, "status": "unresolved", "quotients": ["survive r=2 t=O M=1728 |S|=248832 used=12", "survive r=1 t=O M=3326400 |S|=42240 used=35", "survive r=3 t=O M=192 |S|=32768 used=13"]}
+{"A": 41, "B": 75, "C": 11, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 41, "B": 87, "C": 8, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 43, "B": 51, "C": 19, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 43, "B": 53, "C": 6, "status": "closed", "quotients": ["survive r=2 t=O M=864 |S|=93312 used=11", "EMPTY"]}
+{"A": 43, "B": 53, "C": 9, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 43, "B": 53, "C": 11, "status": "unresolved", "quotients": ["survive r=2 t=(0, 0) M=864 |S|=34560 used=13", "survive r=2 t=O M=432 |S|=25920 used=10", "survive r=2 t=O M=864 |S|=92160 used=11"]}
+{"A": 43, "B": 57, "C": 25, "status": "unresolved", "quotients": ["survive r=3 t=O M=96 |S|=40960 used=10", "survive r=2 t=O M=864 |S|=186624 used=9", "survive r=2 t=(0, 0) M=3456 |S|=138240 used=15"]}
+{"A": 43, "B": 69, "C": 7, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 43, "B": 69, "C": 22, "status": "unresolved", "quotients": ["survive r=2 t=(0, 0) M=1728 |S|=31104 used=13", "survive r=1 t=(0, 0) M=3024000 |S|=145152 used=30", "survive r=2 t=O M=1728 |S|=124416 used=12"]}
+{"A": 43, "B": 69, "C": 88, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 43, "B": 74, "C": 59, "status": "unresolved", "quotients": ["survive r=1 t=O M=16632000 |S|=88704 used=36", "survive r=2 t=(0, 0) M=576 |S|=34560 used=12", "survive r=2 t=(0, 0) M=1152 |S|=138240 used=14"]}
+{"A": 43, "B": 85, "C": 8, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 44, "B": 71, "C": 23, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 44, "B": 97, "C": 49, "status": "unresolved", "quotients": ["survive r=2 t=O M=576 |S|=41472 used=12", "survive r=1 t=O M=69837768000 |S|=229824 used=54", "survive r=1 t=O M=3024000 |S|=40320 used=31"]}
+{"A": 45, "B": 67, "C": 7, "status": "unresolved", "quotients": ["survive r=2 t=O M=1152 |S|=55296 used=10", "survive r=2 t=O M=1728 |S|=92160 used=12", "survive r=2 t=O M=1728 |S|=82944 used=12"]}
+{"A": 45, "B": 67, "C": 97, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 45, "B": 83, "C": 8, "status": "unresolved", "quotients": ["survive r=2 t=O M=864 |S|=31104 used=12", "survive r=2 t=O M=864 |S|=62208 used=12", "survive r=2 t=O M=864 |S|=186624 used=9"]}
+{"A": 46, "B": 99, "C": 19, "status": "unresolved", "quotients": ["survive r=2 t=(0, 0) M=1728 |S|=124416 used=13", "survive r=2 t=(0, 0) M=1152 |S|=165888 used=10", "survive r=2 t=O M=1728 |S|=124416 used=10"]}
+{"A": 47, "B": 49, "C": 6, "status": "closed", "quotients": ["survive r=3 t=(0, 0) M=216 |S|=134784 used=8", "EMPTY"]}
+{"A": 47, "B": 49, "C": 54, "status": "closed", "quotients": ["survive r=3 t=(0, 0) M=216 |S|=134784 used=8", "EMPTY"]}
+{"A": 47, "B": 49, "C": 89, "status": "closed", "quotients": ["survive r=2 t=(0, 0) M=216 |S|=23328 used=8", "EMPTY"]}
+{"A": 47, "B": 53, "C": 95, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 47, "B": 65, "C": 7, "status": "unresolved", "quotients": ["survive r=2 t=O M=1728 |S|=62208 used=13", "survive r=1 t=O M=33264000 |S|=152064 used=37", "survive r=2 t=O M=864 |S|=116640 used=10"]}
+{"A": 47, "B": 65, "C": 37, "status": "unresolved", "quotients": ["survive r=2 t=O M=1728 |S|=101376 used=13", "survive r=2 t=O M=1728 |S|=184320 used=12", "survive r=2 t=(0, 0) M=432 |S|=46656 used=8"]}
+{"A": 47, "B": 73, "C": 15, "status": "unresolved", "quotients": ["survive r=1 t=(0, 0) M=1470268800 |S|=22176 used=49", "survive r=2 t=O M=1728 |S|=248832 used=12", "survive r=2 t=O M=1728 |S|=248832 used=12"]}
+{"A": 47, "B": 97, "C": 9, "status": "unresolved", "quotients": ["survive r=3 t=O M=64 |S|=65536 used=6", "survive r=2 t=O M=1728 |S|=41472 used=15", "survive r=1 t=O M=33264000 |S|=110880 used=38"]}
+{"A": 49, "B": 53, "C": 1, "status": "closed", "quotients": ["rank_unproved", "EMPTY"]}
+{"A": 49, "B": 57, "C": 1, "status": "closed", "quotients": ["survive r=3 t=O M=192 |S|=188416 used=12", "survive r=1 t=(399, 0) M=735134400 |S|=50688 used=51", "EMPTY"]}
+{"A": 49, "B": 58, "C": 1, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 49, "B": 59, "C": 27, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 49, "B": 72, "C": 1, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 49, "B": 74, "C": 1, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 49, "B": 76, "C": 17, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 49, "B": 79, "C": 2, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 49, "B": 79, "C": 8, "status": "unresolved", "quotients": ["survive r=2 t=O M=432 |S|=58320 used=10", "survive r=2 t=O M=576 |S|=46080 used=11", "survive r=2 t=O M=1728 |S|=165888 used=13"]}
+{"A": 49, "B": 83, "C": 17, "status": "closed", "quotients": ["survive r=2 t=(0, 0) M=1728 |S|=221184 used=13", "EMPTY"]}
+{"A": 49, "B": 86, "C": 1, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 49, "B": 95, "C": 4, "status": "closed", "quotients": ["survive r=2 t=O M=576 |S|=67584 used=11", "EMPTY"]}
+{"A": 49, "B": 95, "C": 9, "status": "unresolved", "quotients": ["survive r=2 t=O M=576 |S|=49152 used=10", "survive r=2 t=(1995, 0) M=1728 |S|=46656 used=12", "survive r=2 t=O M=3456 |S|=73728 used=14"]}
+{"A": 49, "B": 99, "C": 1, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 50, "B": 91, "C": 11, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 51, "B": 61, "C": 7, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 51, "B": 61, "C": 79, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 51, "B": 61, "C": 91, "status": "closed", "quotients": ["survive r=2 t=O M=1728 |S|=248832 used=13", "EMPTY"]}
+{"A": 51, "B": 77, "C": 8, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 52, "B": 59, "C": 11, "status": "unresolved", "quotients": ["survive r=2 t=O M=432 |S|=23328 used=12", "survive r=1 t=O M=1512000 |S|=80640 used=31", "survive r=2 t=O M=384 |S|=73728 used=9"]}
+{"A": 52, "B": 83, "C": 19, "status": "unresolved", "quotients": ["survive r=2 t=O M=1728 |S|=124416 used=16", "survive r=2 t=(0, 0) M=1728 |S|=64512 used=15", "survive r=2 t=O M=864 |S|=93312 used=13"]}
+{"A": 53, "B": 59, "C": 7, "status": "unresolved", "quotients": ["survive r=1 t=O M=3024000 |S|=41472 used=31", "survive r=3 t=O M=72 |S|=12960 used=10", "survive r=3 t=O M=48 |S|=13824 used=6"]}
+{"A": 53, "B": 59, "C": 17, "status": "unresolved", "quotients": ["survive r=4 t=O M=48 |S|=155648 used=9", "survive r=1 t=O M=3024000 |S|=92160 used=31", "survive r=4 t=O M=96 |S|=294912 used=13"]}
+{"A": 53, "B": 71, "C": 23, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 53, "B": 75, "C": 8, "status": "unresolved", "quotients": ["survive r=3 t=O M=108 |S|=52488 used=7", "survive r=1 t=O M=6652800 |S|=44352 used=37", "survive r=2 t=O M=864 |S|=62208 used=12"]}
+{"A": 53, "B": 87, "C": 23, "status": "closed", "quotients": ["survive r=2 t=(0, 0) M=1728 |S|=62208 used=13", "survive r=1 t=O M=16632000 |S|=288288 used=34", "EMPTY"]}
+{"A": 53, "B": 91, "C": 9, "status": "closed", "quotients": ["survive r=2 t=O M=5760 |S|=294912 used=21", "EMPTY"]}
+{"A": 53, "B": 91, "C": 29, "status": "unresolved", "quotients": ["survive r=1 t=O M=33264000 |S|=38016 used=38", "survive r=4 t=(0, 0) M=40 |S|=83200 used=7", "nomodel"]}
+{"A": 53, "B": 97, "C": 49, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 55, "B": 57, "C": 7, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 55, "B": 72, "C": 7, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 55, "B": 73, "C": 8, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 55, "B": 89, "C": 9, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 55, "B": 89, "C": 34, "status": "unresolved", "quotients": ["survive r=3 t=O M=96 |S|=138240 used=7", "survive r=3 t=O M=144 |S|=108864 used=11", "survive r=4 t=O M=48 |S|=186624 used=10"]}
+{"A": 57, "B": 71, "C": 8, "status": "unresolved", "quotients": ["survive r=3 t=O M=192 |S|=147456 used=10", "survive r=1 t=O M=6652800 |S|=66528 used=38", "survive r=2 t=(0, 0) M=960 |S|=34816 used=17"]}
+{"A": 58, "B": 61, "C": 77, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 59, "B": 69, "C": 2, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 59, "B": 69, "C": 8, "status": "unresolved", "quotients": ["survive r=3 t=(0, 0) M=72 |S|=17280 used=8", "survive r=2 t=O M=864 |S|=25920 used=13", "survive r=3 t=(0, 0) M=192 |S|=40960 used=12"]}
+{"A": 59, "B": 85, "C": 9, "status": "closed", "quotients": ["survive r=2 t=O M=432 |S|=46656 used=9", "survive r=3 t=O M=288 |S|=221184 used=11", "EMPTY"]}
+{"A": 59, "B": 85, "C": 19, "status": "unresolved", "quotients": ["survive r=2 t=(0, 0) M=432 |S|=44928 used=10", "survive r=3 t=O M=144 |S|=207360 used=9", "survive r=2 t=(0, 0) M=1152 |S|=165888 used=12"]}
+{"A": 61, "B": 62, "C": 13, "status": "unresolved", "quotients": ["survive r=2 t=(0, 0) M=432 |S|=20664 used=12", "survive r=1 t=O M=16632000 |S|=177408 used=35", "survive r=3 t=O M=144 |S|=279936 used=11"]}
+{"A": 61, "B": 67, "C": 8, "status": "unresolved", "quotients": ["survive r=1 t=O M=3675672000 |S|=16896 used=49", "survive r=1 t=O M=16632000 |S|=177408 used=41", "survive r=2 t=O M=864 |S|=46080 used=16"]}
+{"A": 61, "B": 67, "C": 31, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 61, "B": 77, "C": 13, "status": "unresolved", "quotients": ["survive r=4 t=O M=40 |S|=39296 used=9", "survive r=2 t=O M=2160 |S|=44352 used=21", "survive r=2 t=O M=864 |S|=48384 used=12"]}
+{"A": 61, "B": 83, "C": 9, "status": "unresolved", "quotients": ["survive r=2 t=O M=576 |S|=165888 used=9", "survive r=2 t=O M=1728 |S|=16128 used=15", "survive r=3 t=O M=216 |S|=72576 used=11"]}
+{"A": 61, "B": 99, "C": 10, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 63, "B": 65, "C": 8, "status": "closed", "quotients": ["survive r=2 t=O M=3456 |S|=46080 used=14", "survive r=3 t=O M=144 |S|=41472 used=10", "EMPTY"]}
+{"A": 63, "B": 71, "C": 23, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 63, "B": 97, "C": 10, "status": "unresolved", "quotients": ["survive r=2 t=O M=864 |S|=23328 used=12", "survive r=2 t=O M=1728 |S|=51840 used=15", "survive r=2 t=O M=576 |S|=82944 used=11"]}
+{"A": 65, "B": 79, "C": 9, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 65, "B": 82, "C": 17, "status": "unresolved", "quotients": ["survive r=2 t=(0, 0) M=576 |S|=82944 used=12", "survive r=2 t=(0, 0) M=864 |S|=92160 used=12", "survive r=3 t=O M=96 |S|=122880 used=9"]}
+{"A": 67, "B": 68, "C": 35, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 67, "B": 73, "C": 35, "status": "closed", "quotients": ["survive r=2 t=O M=864 |S|=186624 used=10", "EMPTY"]}
+{"A": 67, "B": 74, "C": 99, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 67, "B": 77, "C": 9, "status": "closed", "quotients": ["survive r=2 t=O M=432 |S|=20736 used=9", "EMPTY"]}
+{"A": 67, "B": 82, "C": 19, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 67, "B": 83, "C": 19, "status": "closed", "quotients": ["nomodel", "EMPTY"]}
+{"A": 67, "B": 92, "C": 19, "status": "unresolved", "quotients": ["survive r=1 t=(0, 0) M=33264000 |S|=133056 used=41", "survive r=2 t=(0, 0) M=432 |S|=25920 used=10", "survive r=2 t=(0, 0) M=864 |S|=186624 used=9"]}
+{"A": 67, "B": 93, "C": 10, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 68, "B": 91, "C": 27, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 69, "B": 91, "C": 10, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 71, "B": 73, "C": 9, "status": "unresolved", "quotients": ["survive r=3 t=O M=48 |S|=27648 used=7", "survive r=2 t=O M=2880 |S|=156672 used=21", "survive r=2 t=O M=2880 |S|=46080 used=19"]}
+{"A": 71, "B": 73, "C": 91, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 71, "B": 79, "C": 15, "status": "unresolved", "quotients": ["survive r=3 t=O M=96 |S|=53760 used=11", "survive r=2 t=O M=2880 |S|=82944 used=16", "survive r=3 t=O M=96 |S|=110592 used=9"]}
+{"A": 71, "B": 89, "C": 10, "status": "closed", "quotients": ["survive r=3 t=O M=48 |S|=11232 used=8", "EMPTY"]}
+{"A": 71, "B": 94, "C": 55, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 71, "B": 97, "C": 7, "status": "unresolved", "quotients": ["survive r=1 t=(0, 0) M=16632000 |S|=44352 used=38", "survive r=2 t=O M=384 |S|=32768 used=12", "survive r=2 t=O M=720 |S|=34560 used=18"]}
+{"A": 73, "B": 77, "C": 41, "status": "unresolved", "quotients": ["nomodel", "survive r=1 t=O M=1512000 |S|=40320 used=29", "nomodel"]}
+{"A": 73, "B": 87, "C": 10, "status": "closed", "quotients": ["survive r=3 t=O M=144 |S|=145152 used=10", "survive r=2 t=O M=1728 |S|=165888 used=13", "EMPTY"]}
+{"A": 73, "B": 91, "C": 89, "status": "unresolved", "quotients": ["survive r=3 t=(0, 0) M=72 |S|=46080 used=7", "survive r=2 t=O M=864 |S|=24192 used=12", "survive r=2 t=(0, 0) M=576 |S|=36864 used=12"]}
+{"A": 77, "B": 83, "C": 10, "status": "closed", "quotients": ["survive r=3 t=O M=96 |S|=40960 used=9", "survive r=2 t=O M=1728 |S|=207360 used=12", "EMPTY"]}
+{"A": 77, "B": 94, "C": 13, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 79, "B": 97, "C": 11, "status": "unresolved", "quotients": ["survive r=3 t=O M=48 |S|=12288 used=7", "survive r=3 t=O M=144 |S|=55296 used=13", "survive r=1 t=O M=6652800 |S|=24192 used=35"]}
+{"A": 79, "B": 97, "C": 31, "status": "unresolved", "quotients": ["survive r=4 t=O M=48 |S|=81920 used=9", "survive r=4 t=O M=48 |S|=196608 used=9", "nomodel"]}
+{"A": 79, "B": 99, "C": 19, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 83, "B": 91, "C": 19, "status": "unresolved", "quotients": ["survive r=3 t=(0, 0) M=96 |S|=57024 used=9", "survive r=1 t=(0, 0) M=33264000 |S|=31680 used=35", "survive r=2 t=O M=864 |S|=103680 used=11"]}
+{"A": 83, "B": 93, "C": 11, "status": "unresolved", "quotients": ["survive r=2 t=(0, 0) M=8640 |S|=82944 used=23", "survive r=3 t=O M=96 |S|=55296 used=6", "survive r=2 t=O M=3456 |S|=110592 used=11"]}
+{"A": 83, "B": 93, "C": 29, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 83, "B": 97, "C": 19, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 83, "B": 97, "C": 67, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 85, "B": 91, "C": 11, "status": "unresolved", "quotients": ["survive r=2 t=O M=432 |S|=93312 used=6", "survive r=2 t=O M=1728 |S|=202752 used=10", "survive r=2 t=O M=864 |S|=69120 used=10"]}
+{"A": 87, "B": 89, "C": 2, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 87, "B": 89, "C": 11, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 87, "B": 95, "C": 47, "status": "closed", "quotients": ["survive r=3 t=(0, 0) M=72 |S|=30720 used=7", "survive r=2 t=(0, 0) M=1728 |S|=82944 used=13", "EMPTY"]}
+{"A": 89, "B": 91, "C": 73, "status": "unresolved", "quotients": ["survive r=3 t=(0, 0) M=72 |S|=59616 used=9", "survive r=2 t=(0, 0) M=864 |S|=22464 used=12", "rank_unproved"]}
+{"A": 89, "B": 94, "C": 9, "status": "unresolved", "quotients": ["survive r=2 t=(0, 0) M=1728 |S|=207360 used=13", "survive r=2 t=O M=1728 |S|=124416 used=10", "survive r=2 t=O M=1728 |S|=248832 used=13"]}
+{"A": 93, "B": 97, "C": 1, "status": "closed", "quotients": ["nomodel", "survive r=2 t=O M=1728 |S|=124416 used=10", "EMPTY"]}
+{"A": 95, "B": 97, "C": 2, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 95, "B": 97, "C": 12, "status": "closed", "quotients": ["EMPTY"]}
+{"A": 95, "B": 97, "C": 27, "status": "closed", "quotients": ["EMPTY"]}

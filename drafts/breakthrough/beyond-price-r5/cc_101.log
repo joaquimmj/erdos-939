@@ -1,0 +1,8 @@
+Z/2 x Z/2  p=101: 99 parameter values with that rational torsion; dependent subsets: 0
+Z/2 x Z/4  p=101: 49 parameter values with that rational torsion; dependent subsets: 0
+Z/2 x Z/6  p=101: 48 parameter values with that rational torsion; dependent subsets: 0
+Z/2 x Z/8  p=101: 48 parameter values with that rational torsion; dependent subsets: 0
+
+real	0m5.740s
+user	0m3.223s
+sys	0m0.014s

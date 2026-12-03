@@ -1,0 +1,9 @@
+dim 0 vdim 120
+PRIME [2*iy^5 + 1, 2*iy^4 + y, x - 1] vdim 5
+PRIME [2*iy^5 + 1, 2*iy^4 + y, x^4 + x^3 + x^2 + x + 1] vdim 20
+PRIME [iy + 1, y + 1, x] vdim 1
+PRIME [iy^4 - iy^3 + iy^2 - iy + 1, iy^3 - iy^2 + y + iy - 1, x] vdim 4
+PRIME [iy^5 + 2, iy^4 + 2*y, iy^4 + 2*x] vdim 5
+PRIME [iy^5 + 2, iy^4 + 2*y, -x^3*iy^4 - x^2*iy^3 + 2*x^4 - x*iy^2 - iy] vdim 20
+PRIME [iy - 1, y - 1, x^5 + 2] vdim 5
+PRIME [iy^4 + iy^3 + iy^2 + iy + 1, iy^3 + iy^2 + y + iy + 1, x^5 + 2] vdim 20

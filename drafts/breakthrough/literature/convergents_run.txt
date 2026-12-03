@@ -1,0 +1,8 @@
+relaxed-radical pipeline control (C,D<40): 8 hits, e.g. 2,11:(32,729,33614,34375) - valid sums, radical conditions off
+K=250 M=1e+13 QMAX=1e+100 |5-powerful<=M|=3402 |fifth-power-free<=K|=242
+C=50 pairs=11809 t=64s hits=0
+C=100 pairs=23377 t=103s hits=0
+C=150 pairs=35186 t=136s hits=0
+C=200 pairs=46754 t=163s hits=0
+C=250 pairs=58322 t=187s hits=0
+DONE pairs=58322 hits=0 t=187s

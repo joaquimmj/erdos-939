@@ -1,0 +1,16 @@
+rank of Galois-invariant sublattice: 10
+Gram: [-3, 1, 1, 1, -2, 4, -2, -1, 6, -3, 1, -3, 1, 1, -2, 4, -2, 7, -2, -3, 1, 1, 5, 1, -6, 12, -6, 7, 2, -11, 1, 1, 1, -15, -6, 4, -6, 3, -10, -7, -2, -2, -6, -6, -8, -12, 12, -2, -20, 14, 4, 4, 12, 4, -12, 24, -12, 16, 4, -24, -2, -2, -6, -6, 12, -12, -8, -2, 0, 14, -1, 7, 7, 3, -2, 16, -2, -23, 30, -17, 6, -2, 2, -10, -20, 4, 0, 30, -56, -10, -3, -3, -11, -7, 14, -24, 14, -17, -10, 5]  h: [1, 1, 5, 1, -6, 12, -6, 7, 2, -11]
+extra exact curve classes: 165
+n 1 vectors 6 Galois-fixed candidates (pa, D2, conic test): []
+n 2 vectors 16 Galois-fixed candidates (pa, D2, conic test): [((0, -4, 'ok'), 1)]
+   SURVIVOR pa 0 D2 -4 w (0, 1, 0, 1, 0, 1, 0, 0, 0, 1, 0, 0, 2, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0, 1, 0, 0, 1, 0, 1, 0, 1, 0, 0, 0, 1, 0, 0, 2, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0, 1, 0, 0, 1, 0, 1, 0, 1, 0, 0, 0, 1, 0, 0, 2, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0, 1, 0)
+n 3 vectors 36 Galois-fixed candidates (pa, D2, conic test): []
+n 4 vectors 60 Galois-fixed candidates (pa, D2, conic test): [((3, 0, 'ok'), 3)]
+n 5 vectors 212 Galois-fixed candidates (pa, D2, conic test): [((6, 5, 'ok'), 1)]
+n 6 vectors 1024 Galois-fixed candidates (pa, D2, conic test): [((0, -8, 'negQ'), 6), ((2, -4, 'negQ'), 3)]
+n 7 vectors 3672 Galois-fixed candidates (pa, D2, conic test): [((7, 5, 'negQ'), 1)]
+n 8 vectors 12084 Galois-fixed candidates (pa, D2, conic test): [((1, -8, 'negE'), 6), ((3, -4, 'negQ'), 6), ((3, -4, 'ok'), 12), ((5, 0, 'ok'), 3), ((9, 8, 'ok'), 4)]
+n 9 vectors 33294 Galois-fixed candidates (pa, D2, conic test): [((0, -11, 'negQ'), 42), ((2, -7, 'negQ'), 18), ((4, -3, 'negE'), 6), ((4, -3, 'negQ'), 4), ((6, 1, 'ok'), 6), ((12, 13, 'ok'), 3)]
+n 10 vectors 79892 Galois-fixed candidates (pa, D2, conic test): [((0, -12, 'negQ'), 3), ((2, -8, 'negQ'), 24), ((4, -4, 'negQ'), 15), ((4, -4, 'ok'), 12), ((6, 0, 'ok'), 18), ((8, 4, 'negQ'), 3), ((8, 4, 'ok'), 6), ((16, 20, 'ok'), 1)]
+n 11 vectors 166562 Galois-fixed candidates (pa, D2, conic test): [((1, -11, 'negQ'), 72), ((3, -7, 'negQ'), 8), ((5, -3, 'negQ'), 9), ((7, 1, 'ok'), 12), ((9, 5, 'ok'), 12), ((11, 9, 'ok'), 6), ((13, 13, 'negQ'), 3)]
+n 12 vectors 388904 Galois-fixed candidates (pa, D2, conic test): [((1, -12, 'negQ'), 144), ((3, -8, 'negQ'), 111), ((3, -8, 'ok'), 72), ((5, -4, 'negQ'), 96), ((5, -4, 'ok'), 18), ((7, 0, 'negE'), 6), ((7, 0, 'negQ'), 42), ((7, 0, 'ok'), 57), ((9, 4, 'ok'), 72), ((11, 8, 'ok'), 60), ((13, 12, 'ok'), 30), ((15, 16, 'ok'), 6), ((19, 24, 'ok'), 4)]

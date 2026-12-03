@@ -1,0 +1,8 @@
+contact >= 5 : rank 5
+contact >= 6 : rank 5
+contact >= 7 : rank 6
+contact >= 8 : rank 6
+kernel dim 1
+conic: X^2 + (-2*a^4)*X*Y + (14/5*a^3)*Y^2 - 22/5*X*Z + (-2*a^4)*Y*Z + Z^2
+smooth: True
+intersection pattern (multiplicities of X . C): [4, 6] [(1, 6), (4, 1)]

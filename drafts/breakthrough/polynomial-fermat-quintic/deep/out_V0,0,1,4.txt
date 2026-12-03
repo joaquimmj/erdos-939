@@ -1,0 +1,8 @@
+group: sigma_3 + [(0, 0, 1, 4)]  invariant rank 2  gcd(D.H) = 5
+n 5 leaves 1 candidates 1 [((6, 5, 'ok'), 1)]
+n 10 leaves 3 candidates 1 [((16, 20, 'ok'), 1)]
+n 15 leaves 3 candidates 1 [((31, 45, 'ok'), 1)]
+n 20 leaves 5 candidates 3 [((41, 60, 'ok'), 2), ((51, 80, 'ok'), 1)]
+n 25 leaves 5 candidates 3 [((66, 105, 'ok'), 2), ((76, 125, 'ok'), 1)]
+n 30 leaves 7 candidates 3 [((96, 160, 'ok'), 2), ((106, 180, 'ok'), 1)]
+survivors (ok) by (n, pa, D2): [((5, 6, 5), 1), ((10, 16, 20), 1), ((15, 31, 45), 1), ((20, 41, 60), 2), ((20, 51, 80), 1), ((25, 66, 105), 2), ((25, 76, 125), 1), ((30, 96, 160), 2), ((30, 106, 180), 1)]
