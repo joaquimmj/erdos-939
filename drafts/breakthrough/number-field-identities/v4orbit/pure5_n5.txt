@@ -1,0 +1,5 @@
+NONEMPTY n=5 grp=((5, 5),) b=1 chi=(-1,1) d=26 neq=7 dim=1
+NONEMPTY n=5 grp=((5, 5),) b=1 chi=(-1,-1) d=26 neq=6 dim=2
+NONEMPTY n=5 grp=((5, 5),) b=3 chi=(-1,1) d=28 neq=7 dim=1
+NONEMPTY n=5 grp=((5, 5),) b=3 chi=(-1,-1) d=28 neq=7 dim=1
+NONEMPTY n=5 grp=((5, 5),) b=5 chi=(-1,-1) d=30 neq=7 dim=1

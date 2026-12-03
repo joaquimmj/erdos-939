@@ -1,0 +1,209 @@
+NONEMPTY n=5 grp=((5, 5),) b=1 chi=(-1,1) d=26 neq=7 dim=1
+NONEMPTY n=5 grp=((5, 5),) b=1 chi=(-1,-1) d=26 neq=6 dim=2
+NONEMPTY n=5 grp=((5, 5),) b=3 chi=(-1,1) d=28 neq=7 dim=1
+NONEMPTY n=5 grp=((5, 5),) b=3 chi=(-1,-1) d=28 neq=7 dim=1
+TIMEOUT n=5 grp=((5, 4), (6, 1)) b=0 chi=(1,1)
+// ** redefining # (parameter def i_par; parameter list #;  ) standard.lib::groebner:830
+// ** redefining P (  def P=basering;) standard.lib::groebner:871
+// ** redefining i (ideal i=i_par; ) standard.lib::groebner:872
+// ** redefining method (  string method;                //all given methods as a coma separated string) standard.lib::groebner:883
+// ** redefining k (  int k;) standard.lib::groebner:884
+// ** redefining @Minpoly (  string @Minpoly = string(minpoly);      //minimal polynomial) standard.lib::groebner:894
+// ** redefining was_minpoly (  int was_minpoly;             //remembers if there was a minpoly in P) standard.lib::groebner:895
+// ** redefining Qideal (  ideal Qideal = ideal(P);      //defining the quotient ideal if P is a qring) standard.lib::groebner:901
+// ** redefining was_qring (  int was_qring;                //remembers if basering was a qring) standard.lib::groebner:902
+// ** redefining BRlist (  list BRlist = ring_list(P);     //ringlist of basering) standard.lib::groebner:909
+// ** redefining ord_P (  list ord_P = BRlist[3];       //should be available in all rings) standard.lib::groebner:912
+// ** redefining ordstr_P (  string ordstr_P = ordstr(P);) standard.lib::groebner:913
+// ** redefining nvars_P (  int nvars_P = nvars(P);) standard.lib::groebner:914
+// ** redefining npars_P (  int npars_P = npars(P);) standard.lib::groebner:915
+// ** redefining w (  intvec w;                     //for ringweights of basering P) standard.lib::groebner:916
+// ** redefining neg (  int neg=1-attrib (P,"global");) standard.lib::groebner:921
+// ** redefining opt (  intvec opt=option(get);) standard.lib::groebner:924
+// ** redefining s_opt (  string s_opt = option();) standard.lib::groebner:925
+// ** redefining p_opt (  int p_opt;) standard.lib::groebner:926
+// ** redefining algorithm (  string algorithm;       //possibilities: std, slimgb, stdorslimgb, mathicgb) standard.lib::groebner:947
+// ** redefining conversion (  string conversion;      //possibilities: hilb, fglm, hilborfglm, no) standard.lib::groebner:948
+// ** redefining partovar (  string partovar;        //possibilities: yes, no) standard.lib::groebner:949
+// ** redefining order (  string order;           //possibilities: simple, !simple) standard.lib::groebner:950
+// ** redefining direct (  string direct;          //possibilities: yes, no) standard.lib::groebner:951
+TIMEOUT n=5 grp=((5, 4), (6, 1)) b=0 chi=(1,-1)
+// ** redefining # (parameter def i_par; parameter list #;  ) standard.lib::groebner:830
+// ** redefining P (  def P=basering;) standard.lib::groebner:871
+// ** redefining i (ideal i=i_par; ) standard.lib::groebner:872
+// ** redefining method (  string method;                //all given methods as a coma separated string) standard.lib::groebner:883
+// ** redefining k (  int k;) standard.lib::groebner:884
+// ** redefining @Minpoly (  string @Minpoly = string(minpoly);      //minimal polynomial) standard.lib::groebner:894
+// ** redefining was_minpoly (  int was_minpoly;             //remembers if there was a minpoly in P) standard.lib::groebner:895
+// ** redefining Qideal (  ideal Qideal = ideal(P);      //defining the quotient ideal if P is a qring) standard.lib::groebner:901
+// ** redefining was_qring (  int was_qring;                //remembers if basering was a qring) standard.lib::groebner:902
+// ** redefining BRlist (  list BRlist = ring_list(P);     //ringlist of basering) standard.lib::groebner:909
+// ** redefining ord_P (  list ord_P = BRlist[3];       //should be available in all rings) standard.lib::groebner:912
+// ** redefining ordstr_P (  string ordstr_P = ordstr(P);) standard.lib::groebner:913
+// ** redefining nvars_P (  int nvars_P = nvars(P);) standard.lib::groebner:914
+// ** redefining npars_P (  int npars_P = npars(P);) standard.lib::groebner:915
+// ** redefining w (  intvec w;                     //for ringweights of basering P) standard.lib::groebner:916
+// ** redefining neg (  int neg=1-attrib (P,"global");) standard.lib::groebner:921
+// ** redefining opt (  intvec opt=option(get);) standard.lib::groebner:924
+// ** redefining s_opt (  string s_opt = option();) standard.lib::groebner:925
+// ** redefining p_opt (  int p_opt;) standard.lib::groebner:926
+// ** redefining algorithm (  string algorithm;       //possibilities: std, slimgb, stdorslimgb, mathicgb) standard.lib::groebner:947
+// ** redefining conversion (  string conversion;      //possibilities: hilb, fglm, hilborfglm, no) standard.lib::groebner:948
+// ** redefining partovar (  string partovar;        //possibilities: yes, no) standard.lib::groebner:949
+// ** redefining order (  string order;           //possibilities: simple, !simple) standard.lib::groebner:950
+// ** redefining direct (  string direct;          //possibilities: yes, no) standard.lib::groebner:951
+TIMEOUT n=5 grp=((5, 4), (6, 1)) b=0 chi=(-1,1)
+// ** redefining # (parameter def i_par; parameter list #;  ) standard.lib::groebner:830
+// ** redefining P (  def P=basering;) standard.lib::groebner:871
+// ** redefining i (ideal i=i_par; ) standard.lib::groebner:872
+// ** redefining method (  string method;                //all given methods as a coma separated string) standard.lib::groebner:883
+// ** redefining k (  int k;) standard.lib::groebner:884
+// ** redefining @Minpoly (  string @Minpoly = string(minpoly);      //minimal polynomial) standard.lib::groebner:894
+// ** redefining was_minpoly (  int was_minpoly;             //remembers if there was a minpoly in P) standard.lib::groebner:895
+// ** redefining Qideal (  ideal Qideal = ideal(P);      //defining the quotient ideal if P is a qring) standard.lib::groebner:901
+// ** redefining was_qring (  int was_qring;                //remembers if basering was a qring) standard.lib::groebner:902
+// ** redefining BRlist (  list BRlist = ring_list(P);     //ringlist of basering) standard.lib::groebner:909
+// ** redefining ord_P (  list ord_P = BRlist[3];       //should be available in all rings) standard.lib::groebner:912
+// ** redefining ordstr_P (  string ordstr_P = ordstr(P);) standard.lib::groebner:913
+// ** redefining nvars_P (  int nvars_P = nvars(P);) standard.lib::groebner:914
+// ** redefining npars_P (  int npars_P = npars(P);) standard.lib::groebner:915
+// ** redefining w (  intvec w;                     //for ringweights of basering P) standard.lib::groebner:916
+// ** redefining neg (  int neg=1-attrib (P,"global");) standard.lib::groebner:921
+// ** redefining opt (  intvec opt=option(get);) standard.lib::groebner:924
+// ** redefining s_opt (  string s_opt = option();) standard.lib::groebner:925
+// ** redefining p_opt (  int p_opt;) standard.lib::groebner:926
+// ** redefining algorithm (  string algorithm;       //possibilities: std, slimgb, stdorslimgb, mathicgb) standard.lib::groebner:947
+// ** redefining conversion (  string conversion;      //possibilities: hilb, fglm, hilborfglm, no) standard.lib::groebner:948
+// ** redefining partovar (  string partovar;        //possibilities: yes, no) standard.lib::groebner:949
+// ** redefining order (  string order;           //possibilities: simple, !simple) standard.lib::groebner:950
+// ** redefining direct (  string direct;          //possibilities: yes, no) standard.lib::groebner:951
+TIMEOUT n=5 grp=((5, 4), (6, 1)) b=0 chi=(-1,-1)
+// ** redefining # (parameter def i_par; parameter list #;  ) standard.lib::groebner:830
+// ** redefining P (  def P=basering;) standard.lib::groebner:871
+// ** redefining i (ideal i=i_par; ) standard.lib::groebner:872
+// ** redefining method (  string method;                //all given methods as a coma separated string) standard.lib::groebner:883
+// ** redefining k (  int k;) standard.lib::groebner:884
+// ** redefining @Minpoly (  string @Minpoly = string(minpoly);      //minimal polynomial) standard.lib::groebner:894
+// ** redefining was_minpoly (  int was_minpoly;             //remembers if there was a minpoly in P) standard.lib::groebner:895
+// ** redefining Qideal (  ideal Qideal = ideal(P);      //defining the quotient ideal if P is a qring) standard.lib::groebner:901
+// ** redefining was_qring (  int was_qring;                //remembers if basering was a qring) standard.lib::groebner:902
+// ** redefining BRlist (  list BRlist = ring_list(P);     //ringlist of basering) standard.lib::groebner:909
+// ** redefining ord_P (  list ord_P = BRlist[3];       //should be available in all rings) standard.lib::groebner:912
+// ** redefining ordstr_P (  string ordstr_P = ordstr(P);) standard.lib::groebner:913
+// ** redefining nvars_P (  int nvars_P = nvars(P);) standard.lib::groebner:914
+// ** redefining npars_P (  int npars_P = npars(P);) standard.lib::groebner:915
+// ** redefining w (  intvec w;                     //for ringweights of basering P) standard.lib::groebner:916
+// ** redefining neg (  int neg=1-attrib (P,"global");) standard.lib::groebner:921
+// ** redefining opt (  intvec opt=option(get);) standard.lib::groebner:924
+// ** redefining s_opt (  string s_opt = option();) standard.lib::groebner:925
+// ** redefining p_opt (  int p_opt;) standard.lib::groebner:926
+// ** redefining algorithm (  string algorithm;       //possibilities: std, slimgb, stdorslimgb, mathicgb) standard.lib::groebner:947
+// ** redefining conversion (  string conversion;      //possibilities: hilb, fglm, hilborfglm, no) standard.lib::groebner:948
+// ** redefining partovar (  string partovar;        //possibilities: yes, no) standard.lib::groebner:949
+// ** redefining order (  string order;           //possibilities: simple, !simple) standard.lib::groebner:950
+// ** redefining direct (  string direct;          //possibilities: yes, no) standard.lib::groebner:951
+NONEMPTY n=5 grp=((5, 4), (6, 1)) b=2 chi=(-1,1) d=28 neq=7 dim=1
+NONEMPTY n=5 grp=((5, 4), (6, 1)) b=2 chi=(-1,-1) d=28 neq=7 dim=1
+TIMEOUT n=5 grp=((5, 3), (6, 2)) b=1 chi=(-1,1)
+// ** redefining # (parameter def i_par; parameter list #;  ) standard.lib::groebner:830
+// ** redefining P (  def P=basering;) standard.lib::groebner:871
+// ** redefining i (ideal i=i_par; ) standard.lib::groebner:872
+// ** redefining method (  string method;                //all given methods as a coma separated string) standard.lib::groebner:883
+// ** redefining k (  int k;) standard.lib::groebner:884
+// ** redefining @Minpoly (  string @Minpoly = string(minpoly);      //minimal polynomial) standard.lib::groebner:894
+// ** redefining was_minpoly (  int was_minpoly;             //remembers if there was a minpoly in P) standard.lib::groebner:895
+// ** redefining Qideal (  ideal Qideal = ideal(P);      //defining the quotient ideal if P is a qring) standard.lib::groebner:901
+// ** redefining was_qring (  int was_qring;                //remembers if basering was a qring) standard.lib::groebner:902
+// ** redefining BRlist (  list BRlist = ring_list(P);     //ringlist of basering) standard.lib::groebner:909
+// ** redefining ord_P (  list ord_P = BRlist[3];       //should be available in all rings) standard.lib::groebner:912
+// ** redefining ordstr_P (  string ordstr_P = ordstr(P);) standard.lib::groebner:913
+// ** redefining nvars_P (  int nvars_P = nvars(P);) standard.lib::groebner:914
+// ** redefining npars_P (  int npars_P = npars(P);) standard.lib::groebner:915
+// ** redefining w (  intvec w;                     //for ringweights of basering P) standard.lib::groebner:916
+// ** redefining neg (  int neg=1-attrib (P,"global");) standard.lib::groebner:921
+// ** redefining opt (  intvec opt=option(get);) standard.lib::groebner:924
+// ** redefining s_opt (  string s_opt = option();) standard.lib::groebner:925
+// ** redefining p_opt (  int p_opt;) standard.lib::groebner:926
+// ** redefining algorithm (  string algorithm;       //possibilities: std, slimgb, stdorslimgb, mathicgb) standard.lib::groebner:947
+// ** redefining conversion (  string conversion;      //possibilities: hilb, fglm, hilborfglm, no) standard.lib::groebner:948
+// ** redefining partovar (  string partovar;        //possibilities: yes, no) standard.lib::groebner:949
+// ** redefining order (  string order;           //possibilities: simple, !simple) standard.lib::groebner:950
+// ** redefining direct (  string direct;          //possibilities: yes, no) standard.lib::groebner:951
+TIMEOUT n=5 grp=((5, 3), (6, 2)) b=1 chi=(-1,-1)
+// ** redefining # (parameter def i_par; parameter list #;  ) standard.lib::groebner:830
+// ** redefining P (  def P=basering;) standard.lib::groebner:871
+// ** redefining i (ideal i=i_par; ) standard.lib::groebner:872
+// ** redefining method (  string method;                //all given methods as a coma separated string) standard.lib::groebner:883
+// ** redefining k (  int k;) standard.lib::groebner:884
+// ** redefining @Minpoly (  string @Minpoly = string(minpoly);      //minimal polynomial) standard.lib::groebner:894
+// ** redefining was_minpoly (  int was_minpoly;             //remembers if there was a minpoly in P) standard.lib::groebner:895
+// ** redefining Qideal (  ideal Qideal = ideal(P);      //defining the quotient ideal if P is a qring) standard.lib::groebner:901
+// ** redefining was_qring (  int was_qring;                //remembers if basering was a qring) standard.lib::groebner:902
+// ** redefining BRlist (  list BRlist = ring_list(P);     //ringlist of basering) standard.lib::groebner:909
+// ** redefining ord_P (  list ord_P = BRlist[3];       //should be available in all rings) standard.lib::groebner:912
+// ** redefining ordstr_P (  string ordstr_P = ordstr(P);) standard.lib::groebner:913
+// ** redefining nvars_P (  int nvars_P = nvars(P);) standard.lib::groebner:914
+// ** redefining npars_P (  int npars_P = npars(P);) standard.lib::groebner:915
+// ** redefining w (  intvec w;                     //for ringweights of basering P) standard.lib::groebner:916
+// ** redefining neg (  int neg=1-attrib (P,"global");) standard.lib::groebner:921
+// ** redefining opt (  intvec opt=option(get);) standard.lib::groebner:924
+// ** redefining s_opt (  string s_opt = option();) standard.lib::groebner:925
+// ** redefining p_opt (  int p_opt;) standard.lib::groebner:926
+// ** redefining algorithm (  string algorithm;       //possibilities: std, slimgb, stdorslimgb, mathicgb) standard.lib::groebner:947
+// ** redefining conversion (  string conversion;      //possibilities: hilb, fglm, hilborfglm, no) standard.lib::groebner:948
+// ** redefining partovar (  string partovar;        //possibilities: yes, no) standard.lib::groebner:949
+// ** redefining order (  string order;           //possibilities: simple, !simple) standard.lib::groebner:950
+// ** redefining direct (  string direct;          //possibilities: yes, no) standard.lib::groebner:951
+NONEMPTY n=5 grp=((5, 3), (6, 2)) b=3 chi=(-1,-1) d=30 neq=7 dim=1
+TIMEOUT n=5 grp=((5, 2), (6, 3)) b=0 chi=(1,1)
+// ** redefining # (parameter def i_par; parameter list #;  ) standard.lib::groebner:830
+// ** redefining P (  def P=basering;) standard.lib::groebner:871
+// ** redefining i (ideal i=i_par; ) standard.lib::groebner:872
+// ** redefining method (  string method;                //all given methods as a coma separated string) standard.lib::groebner:883
+// ** redefining k (  int k;) standard.lib::groebner:884
+// ** redefining @Minpoly (  string @Minpoly = string(minpoly);      //minimal polynomial) standard.lib::groebner:894
+// ** redefining was_minpoly (  int was_minpoly;             //remembers if there was a minpoly in P) standard.lib::groebner:895
+// ** redefining Qideal (  ideal Qideal = ideal(P);      //defining the quotient ideal if P is a qring) standard.lib::groebner:901
+// ** redefining was_qring (  int was_qring;                //remembers if basering was a qring) standard.lib::groebner:902
+// ** redefining BRlist (  list BRlist = ring_list(P);     //ringlist of basering) standard.lib::groebner:909
+// ** redefining ord_P (  list ord_P = BRlist[3];       //should be available in all rings) standard.lib::groebner:912
+// ** redefining ordstr_P (  string ordstr_P = ordstr(P);) standard.lib::groebner:913
+// ** redefining nvars_P (  int nvars_P = nvars(P);) standard.lib::groebner:914
+// ** redefining npars_P (  int npars_P = npars(P);) standard.lib::groebner:915
+// ** redefining w (  intvec w;                     //for ringweights of basering P) standard.lib::groebner:916
+// ** redefining neg (  int neg=1-attrib (P,"global");) standard.lib::groebner:921
+// ** redefining opt (  intvec opt=option(get);) standard.lib::groebner:924
+// ** redefining s_opt (  string s_opt = option();) standard.lib::groebner:925
+// ** redefining p_opt (  int p_opt;) standard.lib::groebner:926
+// ** redefining algorithm (  string algorithm;       //possibilities: std, slimgb, stdorslimgb, mathicgb) standard.lib::groebner:947
+// ** redefining conversion (  string conversion;      //possibilities: hilb, fglm, hilborfglm, no) standard.lib::groebner:948
+// ** redefining partovar (  string partovar;        //possibilities: yes, no) standard.lib::groebner:949
+// ** redefining order (  string order;           //possibilities: simple, !simple) standard.lib::groebner:950
+// ** redefining direct (  string direct;          //possibilities: yes, no) standard.lib::groebner:951
+TIMEOUT n=5 grp=((5, 2), (6, 3)) b=0 chi=(1,-1)
+// ** redefining # (parameter def i_par; parameter list #;  ) standard.lib::groebner:830
+// ** redefining P (  def P=basering;) standard.lib::groebner:871
+// ** redefining i (ideal i=i_par; ) standard.lib::groebner:872
+// ** redefining method (  string method;                //all given methods as a coma separated string) standard.lib::groebner:883
+// ** redefining k (  int k;) standard.lib::groebner:884
+// ** redefining @Minpoly (  string @Minpoly = string(minpoly);      //minimal polynomial) standard.lib::groebner:894
+// ** redefining was_minpoly (  int was_minpoly;             //remembers if there was a minpoly in P) standard.lib::groebner:895
+// ** redefining Qideal (  ideal Qideal = ideal(P);      //defining the quotient ideal if P is a qring) standard.lib::groebner:901
+// ** redefining was_qring (  int was_qring;                //remembers if basering was a qring) standard.lib::groebner:902
+// ** redefining BRlist (  list BRlist = ring_list(P);     //ringlist of basering) standard.lib::groebner:909
+// ** redefining ord_P (  list ord_P = BRlist[3];       //should be available in all rings) standard.lib::groebner:912
+// ** redefining ordstr_P (  string ordstr_P = ordstr(P);) standard.lib::groebner:913
+// ** redefining nvars_P (  int nvars_P = nvars(P);) standard.lib::groebner:914
+// ** redefining npars_P (  int npars_P = npars(P);) standard.lib::groebner:915
+// ** redefining w (  intvec w;                     //for ringweights of basering P) standard.lib::groebner:916
+// ** redefining neg (  int neg=1-attrib (P,"global");) standard.lib::groebner:921
+// ** redefining opt (  intvec opt=option(get);) standard.lib::groebner:924
+// ** redefining s_opt (  string s_opt = option();) standard.lib::groebner:925
+// ** redefining p_opt (  int p_opt;) standard.lib::groebner:926
+// ** redefining algorithm (  string algorithm;       //possibilities: std, slimgb, stdorslimgb, mathicgb) standard.lib::groebner:947
+// ** redefining conversion (  string conversion;      //possibilities: hilb, fglm, hilborfglm, no) standard.lib::groebner:948
+// ** redefining partovar (  string partovar;        //possibilities: yes, no) standard.lib::groebner:949
+// ** redefining order (  string order;           //possibilities: simple, !simple) standard.lib::groebner:950
+// ** redefining direct (  string direct;          //possibilities: yes, no) standard.lib::groebner:951
+
+halt 14

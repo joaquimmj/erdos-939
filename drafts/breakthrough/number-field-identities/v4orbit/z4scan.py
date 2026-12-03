@@ -38,6 +38,14 @@ def run(minn, maxn, maxe, p):
                     for a in range(len(Ps)):
                         for b in range(a + 1, len(Ps)):
                             if Q.reduce(Ps[a].resultant(Ps[b])) == 0: bad.append('shared')
+                    if not others and p % 4 == 1:   # root common to all four terms G(i^j t)?
+                        I0 = K(-1).sqrt()
+                        W = PolynomialRing(K, list(S.variable_names()) + ['r']); r = W.gens()[-1]
+                        ev = lambda P, x: sum(W(str(cf)) * x**ii for ii, cf in enumerate(list(P)))
+                        QW = [W(str(g)) for g in Q.gens()]
+                        c4 = any(1 not in W.ideal(QW + [ev(Pa, r), ev(Pb, I0*r), ev(Pc, -r), ev(Pd, -I0*r)]).groebner_basis()
+                                 for Pa in Ps for Pb in Ps for Pc in Ps for Pd in Ps)
+                        if c4: bad.append('COMMON4')
                     tag = 'DEGEN%s' % others if others else ('MERGED ' + ','.join(bad) if bad else 'GENUINE')
                     print(tag, 'n=%d grp=%s k=%d L=%d neq=%d' % (n, grp, k, L, len(eqs)), 'prime:', Q.gens(), flush=True)
 

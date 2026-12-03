@@ -33,11 +33,12 @@ static void full_check(void){
   }
   if (rank == 4) return;
   G.nhit++;
-  if (COLL && rank < 3) return;   /* collision mode: print only rank-3 relations */
+  if (COLL && rank < 3) return;   /* collision mode: print only rank-3 relations (minimal ones, below) */
   int lam[4] = {0,0,0,0}, fc = -1;
   for (int c = 0; c < 4; c++) if (piv[c] < 0){ fc = c; break; }
   lam[fc] = 1; for (int c = 0; c < 4; c++) if (piv[c] >= 0) lam[c] = md(-(ll)R[piv[c]][fc]);
   int minimal = (rank == 3); for (int c = 0; c < 4; c++) if (!lam[c]) minimal = 0;
+  if (COLL && !minimal) return;   /* non-minimal rank-3 collisions flood the output (3.4 GB for K8 ex2) */
   printf("%s %d rank=%d roots", minimal ? "HIT" : "DEGEN", G.id, rank);
   for (int i = 0; i < G.L; i++) printf(" %d", G.val[i]);
   printf(" lam"); for (int c = 0; c < 4; c++) printf(" %d", lam[c]); printf("\n");

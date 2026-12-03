@@ -147,3 +147,46 @@ exactly the sqrt 5 hits (configs 2, 4, 5, 8, 9, 11, 12 lines); conic config at p
   survival of a random rational root set mod 13), strong against identities over number fields with a degree-1 prime above 13
   and small-height roots, and against positive-dimensional families (those have F_p-points for all large p, and p = 13 is
   only marginal: Lang-Weil not quantified here).
+
+## Session 5 (03/12/2026, container restarted; chain6 had died)
+### Clean-up
+- `modp/K8_ex2_p13_coll.txt` had grown to 3.4 GB of DEGEN lines (non-minimal rank-3 collisions); its HIT/DONE lines are kept
+  in `modp/K8_ex2_p13_coll_hits.txt` (74 of 110 configs done, 0 HIT) and the file deleted. `modp3.c` now prints, in COLL mode,
+  only minimal relations (all four lambdas nonzero).
+- `modp/K7_ex4_small_p13_coll.txt` (COLL=1, 2831 configs, finished): 760 HIT lines, **all COMMON** (degenerate), no DISTINCT,
+  no MERGED (`classify_coll.py`).
+### Whole iota-symmetric K = 7 slice, every excess, exhaustive mod p (`isym/isymp.py`, `isym/chain.sh`)
+- Configs: `symenum.py 5 7 99` -> `isym/K7_all.txt`, 213 965 configurations (70 structures; by excess 0..8:
+  2, 38, 530, 3256, 14125, 39706, 78649, 58455, 19204; 1-3 pair unknowns z, d = 10..20). Fixed labels +-1, pairs (z, 1/z),
+  z over all of F_p^* (collisions allowed and classified DISTINCT / COMMON / MERGED). Lambda symmetry not imposed (superset).
+- Calibration (numpy code, independent of the C code of session 3): K = 4 iota excess <= 1 at p = 19: 24 DISTINCT hits
+  (sqrt 5 identity), p = 13: none (5 non-residue). K = 6 iota excess <= 1 (conic identity): p = 19 hits configs
+  14 15 16 17 18 19 26 31 (roots in Q(sqrt-2, sqrt-3)), p = 37 hits configs 44 49 62 67 (roots in Q(zeta_12)), p = 23 none.
+  The union (12 configs) contains the 11 found numerically in session 1 (config 31 was a numerical miss).
+- **p = 23: 0 HIT lines over all 213 965 configs** (`isym/K7_all_p23.txt`, ~23 min).
+- **p = 31: 0 HIT lines over all 213 965 configs** (`isym/K7_all_p31.txt`; the chain died once at config 176 241, for an
+  unknown external reason, and was resumed).
+- Meaning (exact mod p, collision-allowed): no iota-symmetric K = 7 Price-type identity (any excess) whose roots and
+  normalisation constant split mod 23 or mod 31, except for bad primes. A rational iota-symmetric identity (t -> c/t)
+  normalised to c = 1 lives over Q(sqrt c); it is missed only if, for both p = 23 and 31, sqrt c or one of its roots
+  does not lie in F_p, or p is bad (a root with p in numerator/denominator, a lambda = 0 mod p, a collision producing a
+  common root). Not a proof; strong evidence that the whole iota slice at K = 7 is empty (over Q and over small fields).
+### K = 8 general configurations of excess <= 3 (`modp/K8_ex3.txt` = gcfg_K8_ex3, 7425 configs, distinct roots, modp3)
+- p = 13: **0 HIT, 0 DEGEN** (`modp/K8_ex3_p13.txt`).
+- Caveat found while calibrating: the tetrahedral (rot4) identity, whose config (#110) is in this list and whose roots
+  {i^k, i^k(sqrt3 - 2)} all lie in F_13, is **not** seen at p = 13, even with COLL=1 (it is seen at p = 37, 16 hits).
+  Reason: P^1(F_13) has only 14 points; with three labels normalised to 1, -1, 2, every one of the 16 normalised solutions
+  puts one of the 8 roots at infinity (not representable). So small primes are bad for identities with many roots
+  (L close to p + 1), and the p = 13 negatives of K = 8 (here and K8 ex2) are weak. Second prime: p = 17 (running/below).
+- p = 17: stopped after the first 387 of 7425 configs (rate ~40 configs/min under load, full run ~3 h): 0 HIT, 0 DEGEN so
+  far (`modp/K8_ex3_p17.txt`, resumable with `modp/chain8.sh`). p = 17 does not contain zeta_12 either, so it cannot
+  recalibrate on the tetrahedral identity; p = 37 (which does) costs ~37^5 tuples per config: out of budget here.
+
+### Summary of session 5
+No new identity. The only four-term r = 5 Price-type identities ever found in this angle remain the three non-rational
+ones (sqrt 5 at K = 4; the tetrahedral / conic identity at K = 6, 7, 8). New negative slices: whole iota-symmetric K = 7
+(213 965 configs, all excesses) at p = 23 and 31; K = 7 excess-4 small-d collision run (only degenerate hits);
+K = 8 excess <= 3 at p = 13 (weak, see caveat). Lesson: for L ~ 8 roots, primes p <= ~17 can be bad for a genuine
+identity purely through the normalisation (roots forced to infinity); exhaustive F_p tests need p >~ 2L at least,
+which makes p^u enumeration infeasible beyond u ~ 4 in Python/C at this load.
+- The two big COLL outputs of session 4 are now gzipped (modp/K7_ex23_p13_coll.txt.gz, K7_ex4_small_p13_coll.txt.gz; classify_coll.py needs them unzipped).

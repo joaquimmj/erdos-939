@@ -101,3 +101,54 @@ Search (v4orbit/v4scan.py, v4exact.py; z4scan.py): F = Y^b prod_e P_e^e, terms F
 rank <= 3 iff one character projection vanishes: f_i + e2 f_(d-i) = 0 for all i of parity e1 (d even; for d odd the
 lift is D4 and the span has dimension 4 or <= 2). Unknowns = coefficients of the P_e (n roots), equations ~ d/4: the
 excess is ~ n/4, far smaller than in the general K = 4n search, so large K is cheap.
+Results (mod p = 1000003 Groebner + minimal primes; a nonempty ideal is classified per component as DEGEN (another
+character also vanishes: two terms proportional), MERGED (repeated/shared roots; COMMON4 = a root common to all four
+terms, i.e. a smaller relation times a common factor), GENUINE):
+- V4, n <= 2 (exponents 5..7, b <= 6): GENUINE = the sqrt5 identity (n = 1, b = 1; C-model root rho^4 = 1/5) and the
+  rot4/tetrahedral identity (n = 2, P = t^2 + c1 t + c0, c1^2 + 2c1 + 2 = 0, roots (1-i)(1+-sqrt3)/2). Calibration OK.
+- V4, n = 3 (exponents 5..7, b <= 8): GENUINE = only sqrt5 o (t -> t^3) (P = t^3 + c0, c0^4 = 1/5). Rest DEGEN/COMMON4.
+- V4, n = 4 (exponents 5..6, b <= 6): **no GENUINE**; 52 DEGEN components, 20 MERGED, all COMMON4.
+- Z4 (C-model t -> it, pure), n = 2..6 (exponents 5..6), p = 1000003 and p = 1000033 (= 1 mod 4, which also allows the
+  COMMON4 test, z4_p1mod4.txt): GENUINE = rot4 (n = 2) and rot4 o (t -> t^3) (n = 6) only. Everything else is DEGEN or
+  COMMON4 (e.g. P = (t^4 + a) Q: the rotation-invariant factor is common to all four terms). Example of such a fake
+  hit at n = 4, checked by hand (z4id.py, exact over Q(zeta8): G = (t^4+1)^5 (t-z^3)(t-z^5), all four terms share (t^4+1)^5,
+  the quotient relation has exponents 1: not a Price identity).
+So no rational symmetric (Z4 / V4 / D4-orbit) identity in these ranges; every identity found is one of the two known
+non-rational ones or a composition of them. (mod one prime: an identity over Qbar could only be missed if 1000003 is
+bad for it.)
+
+## 6. A NEW non-rational identity: K = 20, degree 26, over Q(w), w^4 = -125/3 (exact)
+Found by the V4 scan at n = 5 (mod p), coefficients reconstructed, then verified EXACTLY (`v4orbit/k20_verify.py`,
+Sage over the number field K = Q(w), 3w^4 + 125 = 0; the sum expands to 0):
+    P(X, Y) = X^5 + w X^4 Y - (6/5) w^2 X^3 Y^2 + (18/25) w^3 X^2 Y^3 - 3 X Y^4 + (w/5) Y^5,
+    Y P(X, Y)^5 - Y P(-X, Y)^5 - X P(Y, X)^5 - X P(Y, -X)^5 = 0      [F - F(-X,Y) - F(Y,X) + F(Y,-X), F = Y P^5]
+P is irreducible over K (and squarefree), the four terms share no root, rank exactly 3 (relation (1, -1, -1, 1)).
+So: four terms, each = free factor X or Y times the fifth power of an irreducible quintic: K = 20 non-free root
+incidences (20 distinct roots), s = 0, d = 26. Not a pull-back (26 = k d' with d' >= 6 impossible), so it is a
+genuinely new member of the family, far beyond the K <= 8 range of the general searches. Subfields of K: Q(sqrt-15) only.
+**Not rational (proved):** 0 and oo are the only free points and have unique incidence lists, so any Q-model fixes
+them: t = lambda tau. Rationality of the terms Y P(lambda X, Y)^5 and X P(Y, lambda X)^5 (coefficient ratios of
+P(lambda X, Y) and of P(Y, lambda X)) forces w/lambda in Q and w lambda in Q, so w^2 in Q; but w^2 = +-sqrt(-125/3).
+(Equivalently the V4 must be <t -> -t, t -> c/t> with c rational, Lemma of section 5.)
+Meaning: with X = x^5, Y = y^5 it is a degree-26 rational curve on the diagonal quintic surface
+A^5 - B^5 - C^5 - D^5 = 0 (A = y P(x^5, y^5), ..., D = x P(y^5, -x^5)) over Q(w) -- a parametric solution of
+A^5 = B^5 + C^5 + D^5 over a quartic field (r = 5, 3 + 1 terms, even with pure fifth powers), but not over Q.
+Shape: the sqrt5 identity is the n = 1 member (F = Y (X + rho Y)^5, rho^4 = 1/5); this one is n = 5, b = 1, same
+character (-1, -1). Sporadic rational points of this identity: finitely many (Bezout), not computed.
+Coverage of the V4 n = 5 pass: P^5 alone (grp ((5,5))), b = 0..5, all characters: complete; GENUINE = the K = 20
+identity above and sqrt5 o (t -> t^5) (b = 5) only. Mixed exponents (5,4)(6,1), (5,3)(6,2), (5,2)(6,3), ...: partial
+(several 40-60 s TIMEOUTs, then Singular died with "halt 14" under the memory cap). n >= 6: not done (the alarm-based
+timeouts corrupt Singular's state; a per-system subprocess driver is needed). Rational V4 test for any future hit:
+in the C-model (c = 1) the coefficients must satisfy f_i/f_j * lambda^(i-j) in Q for one lambda with lambda^2 in Q.
+
+## 7. Summary of this angle (both sessions)
+- Descent of non-rational identities to Q: impossible by substitution/composition (any field), by twisted forms, and
+  sporadically (exact for sqrt5 and, by Kummer theory, for the conic/tetrahedral identity). Proved.
+- Symmetry lemma: a rational identity's symmetry group lies in PGL2(Q) (when it acts faithfully on the terms): no
+  A4/S4/A5-orbit identities over Q; the transitive rational types are Z4, V4, D4 only.
+- Z4/V4 orbit searches (rational-capable types) up to K = 16-24: nothing rational; they recover sqrt5, rot4 and their
+  compositions, and found one NEW non-rational identity (K = 20, d = 26, over Q((-125/3)^(1/4)), section 6).
+- Galois-pair gap of the F_p enumerations closed at p = 13 for K7 ex<=3, K7 ex4 small, K8 ex2 (section 3).
+No new r = 5 solution, no rational family, nothing for r = 4.
+Files (session 2): kummer/kummer_check.py; v4orbit/{v4scan.py, v4exact.py, z4scan.py, z4id.py, z4one.py, k20_verify.py,
+v4pure5.py, chain.sh, chain5.sh} and outputs scan_n*.txt, exactp_n*.txt, exact_n2.txt, z4_*.txt, pure5*.txt.
