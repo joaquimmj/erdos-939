@@ -70,3 +70,37 @@ the GL2-invariants of the four forms are J_jk^2/(D_j D_k) = 1/9 for all j != k a
 is definite (Gershgorin). If some Moebius change of variables (any change, 0 and infinity play no role since a = b = 0)
 made the four forms real, their Gram matrix would be a real form of the polar of 4ac - b^2, which has signature (1, 2):
 impossible. So no real, a fortiori no rational, model exists.
+
+## Session 3 (03/12/2026): exhaustive F_p search per configuration (`modp/modp2.c`, `modp/drive.py`)
+Why: the LM solver's hit rate on a known isolated solution is only ~0.3 % per random start (re-measured: 6/2000 on the
+conic config for sigma 0.2-1.0 and 200-600 iterations; variable projection 0/2000), so numerical negatives are weak.
+Method (exact over F_p, per configuration): first dimG labels fixed to 1, -1, 2 (as in setup_general), the other
+u = L - dimG labels run over all of F_p^* (pairwise distinct). Filter by two 4x4 determinants (term values at 4 points),
+then exact rank of the (d+1) x 4 evaluation matrix (p > d). HIT = rank 3 with all four lambdas nonzero (minimal relation).
+- Any identity over Q (a fortiori a rational Price-type identity) reduces to an F_p-point of its configuration for every
+  p outside a finite set (denominators, coalescing roots, lambdas vanishing mod p, normalisation hitting 0/inf). So two
+  primes make missing a rational identity very unlikely; one prime already detects it unless p is one of those bad primes.
+- An identity over a number field F is seen at p iff p has a degree-1 prime in F (e.g. half the primes for a quadratic F).
+- Spurious F_p hits: expected ~ p^(-excess) per configuration (rank <= 3 is codim d - 2 in u = d - 2 - excess unknowns).
+Calibration (all three known non-rational identities found, nothing else):
+- K = 4 excess 1 (14 configs), p = 19 (5 is a square mod 19): sqrt(5) identity in exactly the 6 configs where the numerical
+  run found it (configs 2, 4, 5, 8, 9, 11), no other hit.
+- K = 6 conic config, p = 19 (= 1 mod 3): 16 hits (the solution orbit); p = 23 (= 2 mod 3): 0 hits, as it must.
+- K = 8 rot4 config (all a = b = 0, d = 10), p = 37 (= 1 mod 12): 16 hits.
+Speed: ~3.6e6 root tuples/s on an idle core (19^6 tuples in 0.7 s); ~6x slower here under nice -n 19 (cores saturated).
+
+### K = 7, general configurations of excess <= 3, p = 19 (exact over F_19; `modp/K7_ex23_p19.txt`)
+All 1382 configurations of `gcfg_K7_ex2.txt` + `gcfg_K7_only3.txt` (10 of excess 2, 1372 of excess 3; u = 5-6 free
+roots), 1.21e10 root tuples in total. **Only one configuration has F_19-points: config 30**
+`(3, ((0,1),(2,3),(4,5),(6,)), 10, ((0,(5,5)),(0,(5,5)),(0,(5,5)),(0,(5,))))` (16 hits, two 8-point orbits).
+Explained exactly: (i) mod 19 the four quadratic forms of each hit (fourth one Y(X - rho6 Y)) have all normalised
+pairwise invariants J^2/(D D') = 1/9, i.e. it is the tetrahedral (conic = rot4) identity with one of its 8 roots sent to
+infinity; (ii) `modp/lift.py` over Q: the ideal of config 30 is 0-dimensional of degree 16, every root lies in Q(sqrt -3)
+(r6 = +-1/3, the other roots are roots of x^2 + 1/3, x^2 -+ 2x + 7/3; l2, l3 primitive cube roots of 1, l4 = +-32).
+Remark (exact): the K = 6 conic identity and the K = 8 rot4 identity are the same identity up to Moebius: for the conic
+placement the four forms are the lines x, y, z, x+y+z restricted to the conic q = x^2+y^2+z^2+xy+yz+zx, and with the dual
+quadric q^-1 = (1/2)[[3,-1,-1],[-1,3,-1],[-1,-1,3]] their normalised Gram entries are all -1/3 or 1/3: the regular
+tetrahedron of the rot4 invariants. K = 6, 7, 8 = how many of its 8 roots sit at 0 / infinity.
+**Consequence (exact mod 19 + spurious-free):** no K = 7 Price-type identity of excess <= 3 over any number field in
+which 19 has a degree-1 prime, except the tetrahedral one; in particular none over Q unless 19 is a bad prime for it
+(second prime: see below).

@@ -1,0 +1,638 @@
+PARI stack size set to 600000000 bytes, maximum size set to 600002560
+PARI stack size set to 600000000 bytes, maximum size set to 1073741824
+1 1 17 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 88, 'max_digits_xy': 9, 'F_points': [(1, 2, 1, False), (2, 1, 1, False)]}
+1 1 97 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 40, 'max_digits_xy': 7, 'F_points': [(2, 3, 1, False), (3, 2, 1, False)]}
+1 2 33 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 160, 'max_digits_xy': 8, 'F_points': [(1, 2, 1, False)]}
+1 3 19 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 16, 'max_digits_xy': 4, 'F_points': [(2, 1, 1, False)]}
+1 3 49 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 32, 'max_digits_xy': 7, 'F_points': [(1, 2, 1, False)]}
+1 3 67 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 4, 'max_digits_xy': 3, 'F_points': []}
+1 4 65 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 168, 'max_digits_xy': 9, 'F_points': [(1, 2, 1, False)]}
+1 5 1 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 16, 'max_digits_xy': 8, 'F_points': [(1, 2, 3, False)]}
+1 5 21 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 16, 'max_digits_xy': 4, 'F_points': [(2, 1, 1, False)]}
+1 6 97 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 44, 'max_digits_xy': 5, 'F_points': [(1, 2, 1, False)]}
+1 7 23 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 16, 'max_digits_xy': 4, 'F_points': [(2, 1, 1, False)]}
+1 8 33 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 12, 'max_digits_xy': 8, 'F_points': [(5, 4, 3, False)]}
+1 9 25 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 16, 'max_digits_xy': 7, 'F_points': [(2, 1, 1, False)]}
+1 11 27 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 188, 'max_digits_xy': 9, 'F_points': [(2, 1, 1, False)]}
+1 13 29 {'rank': (3, 3), 'r': 3, 'saturated': True, 'nE': 304, 'max_digits_xy': 9, 'F_points': [(2, 1, 1, False), (44, 7, 19, False)]}
+1 14 1 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 148, 'max_digits_xy': 9, 'F_points': []}
+1 15 1 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 20, 'max_digits_xy': 7, 'F_points': [(1, 1, 2, False)]}
+1 15 31 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 76, 'max_digits_xy': 9, 'F_points': [(2, 1, 1, False), (13, 9, 8, False)]}
+1 15 46 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 100, 'max_digits_xy': 9, 'F_points': [(7, 5, 4, False)]}
+1 15 76 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 12, 'max_digits_xy': 7, 'F_points': [(1, 3, 2, False)]}
+1 17 33 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 96, 'max_digits_xy': 9, 'F_points': [(2, 1, 1, False), (7, 2, 3, False)]}
+1 19 35 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 16, 'max_digits_xy': 4, 'F_points': [(2, 1, 1, False)]}
+1 19 49 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 16, 'max_digits_xy': 8, 'F_points': []}
+1 19 83 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 8, 'max_digits_xy': 2, 'F_points': []}
+1 20 1 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 20, 'max_digits_xy': 7, 'F_points': []}
+1 21 1 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 12, 'max_digits_xy': 7, 'F_points': []}
+1 21 37 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 16, 'max_digits_xy': 4, 'F_points': [(2, 1, 1, False)]}
+1 23 39 {'rank': (3, 3), 'r': 3, 'saturated': True, 'nE': 660, 'max_digits_xy': 9, 'F_points': [(2, 1, 1, False)]}
+1 25 41 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 60, 'max_digits_xy': 9, 'F_points': [(2, 1, 1, False)]}
+1 27 43 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 72, 'max_digits_xy': 8, 'F_points': [(2, 1, 1, False)]}
+1 29 45 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 16, 'max_digits_xy': 5, 'F_points': [(2, 1, 1, False)]}
+1 31 1 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 12, 'max_digits_xy': 8, 'F_points': []}
+1 31 2 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 20, 'max_digits_xy': 8, 'F_points': [(1, 1, 2, False)]}
+1 31 4 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 12, 'max_digits_xy': 8, 'F_points': []}
+1 31 7 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 96, 'max_digits_xy': 9, 'F_points': [(3, 1, 2, False)]}
+1 31 19 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 8, 'max_digits_xy': 1, 'F_points': []}
+1 31 41 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 12, 'max_digits_xy': 6, 'F_points': [(5, 1, 2, False)]}
+1 31 47 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 68, 'max_digits_xy': 8, 'F_points': [(2, 1, 1, False)]}
+1 31 59 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 8, 'max_digits_xy': 3, 'F_points': []}
+1 31 67 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 8, 'max_digits_xy': 2, 'F_points': [(11, 3, 4, False)]}
+1 31 76 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 8, 'max_digits_xy': 1, 'F_points': [(3, 5, 4, False)]}
+1 33 49 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 100, 'max_digits_xy': 8, 'F_points': [(2, 1, 1, False)]}
+1 34 1 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 100, 'max_digits_xy': 8, 'F_points': [(3, 2, 5, False)]}
+1 35 51 {'rank': (3, 3), 'r': 3, 'saturated': True, 'nE': 620, 'max_digits_xy': 9, 'F_points': [(2, 1, 1, False), (8, 1, 3, False), (44, 31, 29, False)]}
+1 37 1 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 4, 'max_digits_xy': 3, 'F_points': []}
+1 37 53 {'rank': (3, 3), 'r': 3, 'saturated': True, 'nE': 172, 'max_digits_xy': 8, 'F_points': [(2, 1, 1, False)]}
+1 39 1 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 140, 'max_digits_xy': 8, 'F_points': [(1, 2, 5, False)]}
+1 39 55 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 16, 'max_digits_xy': 5, 'F_points': [(2, 1, 1, False)]}
+1 41 57 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 72, 'max_digits_xy': 7, 'F_points': [(2, 1, 1, False)]}
+1 43 11 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 80, 'max_digits_xy': 9, 'F_points': []}
+1 43 59 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 68, 'max_digits_xy': 9, 'F_points': [(2, 1, 1, False)]}
+1 45 61 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 44, 'max_digits_xy': 7, 'F_points': [(2, 1, 1, False)]}
+1 46 1 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 76, 'max_digits_xy': 7, 'F_points': []}
+1 47 1 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 8, 'max_digits_xy': 5, 'F_points': []}
+1 47 3 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 16, 'max_digits_xy': 4, 'F_points': [(1, 1, 2, False)]}
+1 47 4 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 8, 'max_digits_xy': 5, 'F_points': []}
+1 47 8 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 16, 'max_digits_xy': 5, 'F_points': [(3, 1, 2, False)]}
+1 47 17 {'rank': (3, 3), 'r': 3, 'saturated': True, 'nE': 376, 'max_digits_xy': 9, 'F_points': [(5, 2, 3, False)]}
+1 47 27 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 16, 'max_digits_xy': 4, 'F_points': []}
+1 47 42 {'rank': (3, 3), 'r': 3, 'saturated': True, 'nE': 744, 'max_digits_xy': 9, 'F_points': [(5, 1, 2, False)]}
+1 47 51 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 8, 'max_digits_xy': 1, 'F_points': []}
+1 47 59 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 4, 'max_digits_xy': 5, 'F_points': []}
+1 47 63 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 92, 'max_digits_xy': 9, 'F_points': [(2, 1, 1, False)]}
+1 47 72 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 16, 'max_digits_xy': 5, 'F_points': []}
+1 47 83 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 4, 'max_digits_xy': 4, 'F_points': []}
+1 49 65 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 16, 'max_digits_xy': 5, 'F_points': [(2, 1, 1, False)]}
+1 51 67 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 16, 'max_digits_xy': 5, 'F_points': [(2, 1, 1, False)]}
+1 53 1 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 12, 'max_digits_xy': 8, 'F_points': []}
+1 53 69 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 16, 'max_digits_xy': 5, 'F_points': [(2, 1, 1, False)]}
+1 55 1 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 124, 'max_digits_xy': 9, 'F_points': []}
+1 55 71 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 16, 'max_digits_xy': 5, 'F_points': [(2, 1, 1, False)]}
+1 56 1 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 12, 'max_digits_xy': 8, 'F_points': []}
+1 57 73 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 76, 'max_digits_xy': 9, 'F_points': [(2, 1, 1, False)]}
+1 59 27 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 88, 'max_digits_xy': 8, 'F_points': []}
+1 59 75 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 88, 'max_digits_xy': 8, 'F_points': [(2, 1, 1, False)]}
+1 60 1 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 24, 'max_digits_xy': 7, 'F_points': []}
+1 61 77 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 16, 'max_digits_xy': 5, 'F_points': [(2, 1, 1, False)]}
+1 63 4 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 168, 'max_digits_xy': 9, 'F_points': [(1, 1, 2, False)]}
+1 63 43 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 44, 'max_digits_xy': 9, 'F_points': [(5, 1, 2, False)]}
+1 63 79 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 16, 'max_digits_xy': 5, 'F_points': [(2, 1, 1, False)]}
+1 63 88 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 12, 'max_digits_xy': 9, 'F_points': []}
+1 65 1 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 72, 'max_digits_xy': 9, 'F_points': [(2, 1, 3, False)]}
+1 67 19 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 4, 'max_digits_xy': 5, 'F_points': []}
+1 67 83 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 16, 'max_digits_xy': 5, 'F_points': [(2, 1, 1, False)]}
+1 69 1 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 8, 'max_digits_xy': 5, 'F_points': []}
+1 69 85 {'rank': (3, 3), 'r': 3, 'saturated': True, 'nE': 288, 'max_digits_xy': 9, 'F_points': [(2, 1, 1, False)]}
+1 71 87 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 16, 'max_digits_xy': 5, 'F_points': [(2, 1, 1, False)]}
+1 73 89 {'rank': (2, 2), 'r': 1, 'saturated': True, 'nE': 16, 'max_digits_xy': 5, 'F_points': [(2, 1, 1, False)]}
+1 75 91 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 88, 'max_digits_xy': 9, 'F_points': [(2, 1, 1, False)]}
+1 77 1 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 8, 'max_digits_xy': 9, 'F_points': []}
+1 77 93 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 16, 'max_digits_xy': 5, 'F_points': [(2, 1, 1, False)]}
+1 79 1 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 12, 'max_digits_xy': 8, 'F_points': []}
+1 79 2 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 8, 'max_digits_xy': 2, 'F_points': [(19, 7, 20, False)]}
+1 79 4 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 12, 'max_digits_xy': 8, 'F_points': []}
+1 79 5 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 72, 'max_digits_xy': 8, 'F_points': [(1, 1, 2, False)]}
+1 79 8 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 8, 'max_digits_xy': 2, 'F_points': []}
+1 79 10 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 16, 'max_digits_xy': 5, 'F_points': [(3, 1, 2, False)]}
+1 79 11 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 12, 'max_digits_xy': 6, 'F_points': []}
+1 79 19 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 4, 'max_digits_xy': 2, 'F_points': []}
+1 79 25 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 12, 'max_digits_xy': 8, 'F_points': [(1, 3, 4, False)]}
+1 79 31 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 40, 'max_digits_xy': 7, 'F_points': []}
+1 79 44 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 12, 'max_digits_xy': 6, 'F_points': [(5, 1, 2, False)]}
+1 79 83 {'rank': (1, 1), 'r': 0, 'saturated': True, 'nE': 0, 'max_digits_xy': 0, 'F_points': []}
+1 79 88 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 80, 'max_digits_xy': 9, 'F_points': []}
+1 79 95 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 64, 'max_digits_xy': 7, 'F_points': [(2, 1, 1, False)]}
+1 79 100 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 12, 'max_digits_xy': 8, 'F_points': []}
+1 83 3 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 8, 'max_digits_xy': 2, 'F_points': []}
+1 83 49 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 12, 'max_digits_xy': 8, 'F_points': []}
+1 83 99 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 16, 'max_digits_xy': 5, 'F_points': [(2, 1, 1, False)]}
+1 84 1 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 16, 'max_digits_xy': 6, 'F_points': [(17, 10, 31, False)]}
+1 85 1 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 8, 'max_digits_xy': 4, 'F_points': []}
+1 86 17 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 56, 'max_digits_xy': 7, 'F_points': [(1, 2, 3, False)]}
+1 89 73 {'rank': (0, 2), 'r': 0, 'saturated': True, 'nE': 0, 'max_digits_xy': 0, 'F_points': []}
+1 94 1 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 72, 'max_digits_xy': 8, 'F_points': []}
+1 94 49 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 72, 'max_digits_xy': 8, 'F_points': [(9, 4, 5, False)]}
+1 95 1 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 12, 'max_digits_xy': 7, 'F_points': []}
+1 95 6 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 152, 'max_digits_xy': 7, 'F_points': [(1, 1, 2, False)]}
+1 95 11 {'rank': (3, 3), 'r': 3, 'saturated': True, 'nE': 468, 'max_digits_xy': 9, 'F_points': [(1, 7, 12, False), (3, 1, 2, False)]}
+1 95 26 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 12, 'max_digits_xy': 8, 'F_points': [(9, 1, 4, False)]}
+2 3 35 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 16, 'max_digits_xy': 4, 'F_points': [(2, 1, 1, False)]}
+2 5 37 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 68, 'max_digits_xy': 9, 'F_points': [(2, 1, 1, False)]}
+2 7 39 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 16, 'max_digits_xy': 4, 'F_points': [(2, 1, 1, False)]}
+2 9 41 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 16, 'max_digits_xy': 4, 'F_points': [(2, 1, 1, False)]}
+2 11 43 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 16, 'max_digits_xy': 4, 'F_points': [(2, 1, 1, False)]}
+2 13 45 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 100, 'max_digits_xy': 8, 'F_points': [(2, 1, 1, False)]}
+2 13 93 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 68, 'max_digits_xy': 7, 'F_points': []}
+2 15 47 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 16, 'max_digits_xy': 4, 'F_points': [(2, 1, 1, False)]}
+2 17 49 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 100, 'max_digits_xy': 9, 'F_points': [(2, 1, 1, False)]}
+2 19 51 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 16, 'max_digits_xy': 4, 'F_points': [(2, 1, 1, False)]}
+2 19 67 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 4, 'max_digits_xy': 3, 'F_points': []}
+2 21 53 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 80, 'max_digits_xy': 8, 'F_points': [(2, 1, 1, False)]}
+2 23 55 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 16, 'max_digits_xy': 4, 'F_points': [(2, 1, 1, False)]}
+2 25 57 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 72, 'max_digits_xy': 8, 'F_points': [(2, 1, 1, False)]}
+2 27 59 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 16, 'max_digits_xy': 5, 'F_points': [(2, 1, 1, False)]}
+2 29 61 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 44, 'max_digits_xy': 6, 'F_points': [(2, 1, 1, False)]}
+2 31 63 {'rank': (3, 3), 'r': 3, 'saturated': True, 'nE': 524, 'max_digits_xy': 9, 'F_points': [(2, 1, 1, False)]}
+2 33 65 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 84, 'max_digits_xy': 9, 'F_points': [(2, 1, 1, False)]}
+2 35 67 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 16, 'max_digits_xy': 5, 'F_points': [(2, 1, 1, False)]}
+2 37 69 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 64, 'max_digits_xy': 8, 'F_points': [(2, 1, 1, False)]}
+2 39 71 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 16, 'max_digits_xy': 5, 'F_points': [(2, 1, 1, False)]}
+2 41 73 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 72, 'max_digits_xy': 8, 'F_points': [(2, 1, 1, False)]}
+2 43 75 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 16, 'max_digits_xy': 5, 'F_points': [(2, 1, 1, False)]}
+2 45 77 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 16, 'max_digits_xy': 5, 'F_points': [(2, 1, 1, False)]}
+2 47 79 {'rank': (3, 3), 'r': 3, 'saturated': True, 'nE': 156, 'max_digits_xy': 8, 'F_points': [(2, 1, 1, False)]}
+2 49 1 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 16, 'max_digits_xy': 9, 'F_points': [(2, 1, 3, False)]}
+2 51 83 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 16, 'max_digits_xy': 5, 'F_points': [(2, 1, 1, False)]}
+2 53 85 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 56, 'max_digits_xy': 8, 'F_points': [(2, 1, 1, False)]}
+2 55 7 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 12, 'max_digits_xy': 6, 'F_points': [(4, 1, 3, False)]}
+2 55 87 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 16, 'max_digits_xy': 5, 'F_points': [(2, 1, 1, False)]}
+2 57 89 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 40, 'max_digits_xy': 7, 'F_points': [(2, 1, 1, False)]}
+2 59 11 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 8, 'max_digits_xy': 2, 'F_points': [(26, 3, 17, False)]}
+2 59 91 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 16, 'max_digits_xy': 5, 'F_points': [(2, 1, 1, False)]}
+2 61 93 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 92, 'max_digits_xy': 5, 'F_points': [(2, 1, 1, False)]}
+2 63 95 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 124, 'max_digits_xy': 9, 'F_points': [(2, 1, 1, False)]}
+2 65 97 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 40, 'max_digits_xy': 6, 'F_points': [(2, 1, 1, False)]}
+2 67 99 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 16, 'max_digits_xy': 5, 'F_points': [(2, 1, 1, False)]}
+3 4 19 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 8, 'max_digits_xy': 1, 'F_points': []}
+3 4 67 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 16, 'max_digits_xy': 5, 'F_points': [(1, 2, 1, False)]}
+3 5 53 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 64, 'max_digits_xy': 9, 'F_points': [(2, 1, 1, False), (22, 41, 23, False)]}
+3 5 83 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 16, 'max_digits_xy': 5, 'F_points': [(1, 2, 1, False)]}
+3 7 55 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 76, 'max_digits_xy': 9, 'F_points': [(2, 1, 1, False)]}
+3 11 59 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 16, 'max_digits_xy': 4, 'F_points': [(2, 1, 1, False)]}
+3 13 1 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 140, 'max_digits_xy': 9, 'F_points': [(1, 1, 2, False), (3, 1, 4, False)]}
+3 13 61 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 16, 'max_digits_xy': 5, 'F_points': [(2, 1, 1, False)]}
+3 17 65 {'rank': (3, 3), 'r': 3, 'saturated': True, 'nE': 476, 'max_digits_xy': 9, 'F_points': [(2, 1, 1, False)]}
+3 19 67 {'rank': (3, 3), 'r': 3, 'saturated': True, 'nE': 192, 'max_digits_xy': 9, 'F_points': [(2, 1, 1, False)]}
+3 23 71 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 40, 'max_digits_xy': 7, 'F_points': [(2, 1, 1, False)]}
+3 25 73 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 52, 'max_digits_xy': 9, 'F_points': [(2, 1, 1, False)]}
+3 29 2 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 20, 'max_digits_xy': 8, 'F_points': [(1, 1, 2, False)]}
+3 29 17 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 76, 'max_digits_xy': 8, 'F_points': [(1, 7, 8, False), (3, 1, 2, False)]}
+3 29 77 {'rank': (3, 3), 'r': 3, 'saturated': True, 'nE': 472, 'max_digits_xy': 9, 'F_points': [(2, 1, 1, False), (9, 1, 4, False)]}
+3 31 79 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 24, 'max_digits_xy': 8, 'F_points': [(2, 1, 1, False)]}
+3 35 83 {'rank': (3, 3), 'r': 3, 'saturated': True, 'nE': 160, 'max_digits_xy': 9, 'F_points': [(2, 1, 1, False)]}
+3 37 85 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 64, 'max_digits_xy': 9, 'F_points': [(2, 1, 1, False)]}
+3 41 89 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 40, 'max_digits_xy': 7, 'F_points': [(2, 1, 1, False)]}
+3 43 19 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 12, 'max_digits_xy': 7, 'F_points': []}
+3 43 91 {'rank': (3, 3), 'r': 3, 'saturated': True, 'nE': 264, 'max_digits_xy': 9, 'F_points': [(2, 1, 1, False)]}
+3 47 95 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 48, 'max_digits_xy': 9, 'F_points': [(2, 1, 1, False)]}
+3 49 97 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 68, 'max_digits_xy': 8, 'F_points': [(2, 1, 1, False)]}
+3 53 83 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 4, 'max_digits_xy': 6, 'F_points': []}
+3 61 4 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 100, 'max_digits_xy': 8, 'F_points': [(1, 1, 2, False)]}
+3 61 19 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 44, 'max_digits_xy': 5, 'F_points': [(3, 1, 2, False)]}
+3 61 46 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 52, 'max_digits_xy': 5, 'F_points': []}
+3 62 83 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 4, 'max_digits_xy': 2, 'F_points': []}
+3 77 5 {'rank': (3, 3), 'r': 3, 'saturated': True, 'nE': 684, 'max_digits_xy': 9, 'F_points': [(1, 1, 2, False)]}
+3 77 20 {'rank': (3, 3), 'r': 3, 'saturated': True, 'nE': 684, 'max_digits_xy': 9, 'F_points': [(3, 1, 2, False)]}
+3 77 89 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 32, 'max_digits_xy': 8, 'F_points': [(43, 41, 40, False)]}
+3 89 83 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 36, 'max_digits_xy': 6, 'F_points': []}
+4 5 69 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 144, 'max_digits_xy': 6, 'F_points': [(2, 1, 1, False)]}
+4 7 71 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 100, 'max_digits_xy': 7, 'F_points': [(2, 1, 1, False)]}
+4 9 73 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 56, 'max_digits_xy': 9, 'F_points': [(2, 1, 1, False)]}
+4 11 59 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 8, 'max_digits_xy': 2, 'F_points': []}
+4 11 75 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 16, 'max_digits_xy': 5, 'F_points': [(2, 1, 1, False)]}
+4 13 77 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 16, 'max_digits_xy': 5, 'F_points': [(2, 1, 1, False)]}
+4 15 79 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 64, 'max_digits_xy': 7, 'F_points': [(2, 1, 1, False)]}
+4 17 1 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 184, 'max_digits_xy': 9, 'F_points': [(2, 1, 3, False), (4, 3, 7, False)]}
+4 19 83 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 16, 'max_digits_xy': 5, 'F_points': [(2, 1, 1, False)]}
+4 21 85 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 112, 'max_digits_xy': 8, 'F_points': [(2, 1, 1, False)]}
+4 23 87 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 92, 'max_digits_xy': 9, 'F_points': [(2, 1, 1, False)]}
+4 25 89 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 16, 'max_digits_xy': 6, 'F_points': [(2, 1, 1, False)]}
+4 27 91 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 16, 'max_digits_xy': 5, 'F_points': [(2, 1, 1, False)]}
+4 29 13 {'rank': (3, 3), 'r': 3, 'saturated': True, 'nE': 404, 'max_digits_xy': 9, 'F_points': [(2, 9, 11, False), (4, 1, 3, False)]}
+4 29 93 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 16, 'max_digits_xy': 5, 'F_points': [(2, 1, 1, False)]}
+4 31 95 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 72, 'max_digits_xy': 8, 'F_points': [(2, 1, 1, False)]}
+4 33 97 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 68, 'max_digits_xy': 9, 'F_points': [(2, 1, 1, False), (8, 9, 7, False)]}
+4 35 99 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 16, 'max_digits_xy': 5, 'F_points': [(2, 1, 1, False)]}
+4 41 25 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 12, 'max_digits_xy': 9, 'F_points': []}
+4 43 11 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 4, 'max_digits_xy': 4, 'F_points': []}
+4 51 67 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 4, 'max_digits_xy': 7, 'F_points': []}
+4 67 19 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 12, 'max_digits_xy': 9, 'F_points': []}
+4 67 83 {'rank': (1, 1), 'r': 0, 'saturated': True, 'nE': 0, 'max_digits_xy': 0, 'F_points': []}
+4 83 3 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 12, 'max_digits_xy': 5, 'F_points': []}
+4 91 43 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 4, 'max_digits_xy': 3, 'F_points': []}
+4 97 1 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 104, 'max_digits_xy': 9, 'F_points': []}
+5 7 87 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 96, 'max_digits_xy': 9, 'F_points': [(2, 1, 1, False)]}
+5 9 89 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 44, 'max_digits_xy': 9, 'F_points': [(2, 1, 1, False)]}
+5 11 1 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 124, 'max_digits_xy': 9, 'F_points': [(1, 1, 2, False)]}
+5 11 26 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 12, 'max_digits_xy': 6, 'F_points': [(3, 1, 2, False)]}
+5 11 56 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 116, 'max_digits_xy': 9, 'F_points': [(1, 3, 2, False)]}
+5 11 91 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 68, 'max_digits_xy': 9, 'F_points': [(2, 1, 1, False), (17, 23, 14, False)]}
+5 13 93 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 44, 'max_digits_xy': 8, 'F_points': [(2, 1, 1, False)]}
+5 17 97 {'rank': (1, 3), 'r': 1, 'saturated': True, 'nE': 16, 'max_digits_xy': 5, 'F_points': [(2, 1, 1, False)]}
+5 19 99 {'rank': (3, 3), 'r': 3, 'saturated': True, 'nE': 468, 'max_digits_xy': 9, 'F_points': [(2, 1, 1, False)]}
+5 27 2 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 20, 'max_digits_xy': 8, 'F_points': [(1, 1, 2, False)]}
+5 27 47 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 12, 'max_digits_xy': 9, 'F_points': [(7, 1, 4, False)]}
+5 27 92 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 8, 'max_digits_xy': 2, 'F_points': []}
+5 43 3 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 108, 'max_digits_xy': 9, 'F_points': [(1, 1, 2, False)]}
+5 43 8 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 8, 'max_digits_xy': 1, 'F_points': []}
+5 43 28 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 12, 'max_digits_xy': 6, 'F_points': [(3, 1, 2, False)]}
+5 43 88 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 80, 'max_digits_xy': 8, 'F_points': []}
+5 43 98 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 8, 'max_digits_xy': 1, 'F_points': []}
+5 59 4 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 72, 'max_digits_xy': 8, 'F_points': [(1, 1, 2, False)]}
+5 59 29 {'rank': (3, 3), 'r': 3, 'saturated': True, 'nE': 224, 'max_digits_xy': 9, 'F_points': [(3, 1, 2, False)]}
+5 73 53 {'rank': (3, 3), 'r': 3, 'saturated': True, 'nE': 120, 'max_digits_xy': 9, 'F_points': [(1, 12, 13, False), (5, 2, 3, False)]}
+5 91 6 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 120, 'max_digits_xy': 8, 'F_points': [(1, 1, 2, False)]}
+5 91 31 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 12, 'max_digits_xy': 6, 'F_points': [(3, 1, 2, False)]}
+5 91 41 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 44, 'max_digits_xy': 9, 'F_points': [(5, 3, 4, False)]}
+5 92 37 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 44, 'max_digits_xy': 8, 'F_points': []}
+5 97 17 {'rank': (3, 3), 'r': 3, 'saturated': True, 'nE': 140, 'max_digits_xy': 9, 'F_points': [(4, 1, 3, False)]}
+7 9 1 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 168, 'max_digits_xy': 9, 'F_points': [(1, 1, 2, False)]}
+7 9 22 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 12, 'max_digits_xy': 8, 'F_points': [(1, 5, 4, False)]}
+7 9 46 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 12, 'max_digits_xy': 6, 'F_points': [(1, 3, 2, False)]}
+7 9 79 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 16, 'max_digits_xy': 5, 'F_points': []}
+7 25 2 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 20, 'max_digits_xy': 9, 'F_points': [(1, 1, 2, False)]}
+7 25 37 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 44, 'max_digits_xy': 8, 'F_points': [(3, 1, 2, False)]}
+7 25 67 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 8, 'max_digits_xy': 2, 'F_points': []}
+7 41 3 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 16, 'max_digits_xy': 4, 'F_points': [(1, 1, 2, False)]}
+7 41 12 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 16, 'max_digits_xy': 4, 'F_points': []}
+7 41 13 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 68, 'max_digits_xy': 7, 'F_points': [(1, 3, 4, False), (7, 1, 6, False)]}
+7 41 38 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 104, 'max_digits_xy': 9, 'F_points': [(3, 1, 2, False)]}
+7 41 52 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 68, 'max_digits_xy': 7, 'F_points': []}
+7 41 89 {'rank': (1, 1), 'r': 0, 'saturated': True, 'nE': 0, 'max_digits_xy': 0, 'F_points': []}
+7 57 4 {'rank': (3, 3), 'r': 3, 'saturated': True, 'nE': 636, 'max_digits_xy': 9, 'F_points': [(1, 1, 2, False), (53, 27, 68, False)]}
+7 71 23 {'rank': (3, 3), 'r': 3, 'saturated': True, 'nE': 216, 'max_digits_xy': 9, 'F_points': [(4, 1, 3, False), (9, 8, 11, False)]}
+7 71 39 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 8, 'max_digits_xy': 1, 'F_points': []}
+7 73 5 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 76, 'max_digits_xy': 7, 'F_points': [(1, 1, 2, False)]}
+7 73 10 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 12, 'max_digits_xy': 6, 'F_points': []}
+7 73 20 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 76, 'max_digits_xy': 7, 'F_points': [(13, 1, 10, False)]}
+7 73 40 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 12, 'max_digits_xy': 6, 'F_points': [(3, 1, 2, False)]}
+7 73 83 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 4, 'max_digits_xy': 3, 'F_points': []}
+7 83 3 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 56, 'max_digits_xy': 9, 'F_points': [(4, 1, 5, False)]}
+7 86 71 {'rank': (3, 3), 'r': 3, 'saturated': True, 'nE': 108, 'max_digits_xy': 8, 'F_points': [(5, 2, 3, False)]}
+7 89 3 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 8, 'max_digits_xy': 2, 'F_points': []}
+7 89 6 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 96, 'max_digits_xy': 5, 'F_points': [(1, 1, 2, False)]}
+7 89 12 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 8, 'max_digits_xy': 2, 'F_points': []}
+7 89 41 {'rank': (3, 3), 'r': 3, 'saturated': True, 'nE': 248, 'max_digits_xy': 9, 'F_points': [(3, 1, 2, False), (14, 1, 9, False)]}
+7 89 61 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 44, 'max_digits_xy': 7, 'F_points': []}
+7 89 66 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 8, 'max_digits_xy': 1, 'F_points': [(7, 1, 4, False)]}
+7 89 83 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 4, 'max_digits_xy': 3, 'F_points': []}
+8 17 49 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 16, 'max_digits_xy': 4, 'F_points': []}
+8 37 5 {'rank': (3, 3), 'r': 3, 'saturated': True, 'nE': 416, 'max_digits_xy': 9, 'F_points': [(2, 3, 5, False), (8, 1, 9, False)]}
+8 41 73 {'rank': (1, 1), 'r': 0, 'saturated': True, 'nE': 0, 'max_digits_xy': 0, 'F_points': []}
+8 67 3 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 76, 'max_digits_xy': 9, 'F_points': [(4, 5, 11, False)]}
+8 91 11 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 68, 'max_digits_xy': 9, 'F_points': []}
+8 97 49 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 12, 'max_digits_xy': 6, 'F_points': []}
+8 97 65 {'rank': (3, 3), 'r': 3, 'saturated': True, 'nE': 204, 'max_digits_xy': 9, 'F_points': [(2, 19, 21, False), (8, 3, 5, False)]}
+9 11 59 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 64, 'max_digits_xy': 8, 'F_points': [(8, 1, 5, False)]}
+9 20 89 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 8, 'max_digits_xy': 2, 'F_points': [(11, 8, 7, False)]}
+9 23 2 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 188, 'max_digits_xy': 9, 'F_points': [(1, 1, 2, False)]}
+9 23 29 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 4, 'max_digits_xy': 3, 'F_points': []}
+9 23 47 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 12, 'max_digits_xy': 6, 'F_points': [(3, 1, 2, False)]}
+9 23 59 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 48, 'max_digits_xy': 7, 'F_points': [(3, 5, 4, False)]}
+9 31 25 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 12, 'max_digits_xy': 7, 'F_points': []}
+9 47 89 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 8, 'max_digits_xy': 2, 'F_points': []}
+9 55 4 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 104, 'max_digits_xy': 9, 'F_points': [(1, 1, 2, False)]}
+9 55 49 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 104, 'max_digits_xy': 9, 'F_points': [(3, 1, 2, False)]}
+9 61 25 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 60, 'max_digits_xy': 9, 'F_points': [(1, 4, 5, False), (9, 2, 7, False)]}
+9 67 19 {'rank': (3, 3), 'r': 3, 'saturated': True, 'nE': 280, 'max_digits_xy': 9, 'F_points': [(32, 25, 37, False)]}
+9 71 2 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 96, 'max_digits_xy': 9, 'F_points': []}
+9 71 5 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 16, 'max_digits_xy': 4, 'F_points': [(1, 1, 2, False)]}
+9 71 20 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 16, 'max_digits_xy': 4, 'F_points': []}
+9 71 50 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 96, 'max_digits_xy': 9, 'F_points': [(3, 1, 2, False)]}
+9 76 25 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 12, 'max_digits_xy': 7, 'F_points': []}
+9 97 1 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 12, 'max_digits_xy': 8, 'F_points': [(4, 1, 7, False)]}
+10 83 3 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 12, 'max_digits_xy': 6, 'F_points': [(2, 1, 3, False)]}
+10 89 9 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 44, 'max_digits_xy': 7, 'F_points': []}
+11 19 35 {'rank': (3, 3), 'r': 3, 'saturated': True, 'nE': 340, 'max_digits_xy': 9, 'F_points': [(4, 1, 3, False)]}
+11 19 43 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 8, 'max_digits_xy': 2, 'F_points': []}
+11 21 2 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 20, 'max_digits_xy': 9, 'F_points': [(1, 1, 2, False)]}
+11 26 59 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 4, 'max_digits_xy': 3, 'F_points': []}
+11 27 59 {'rank': (1, 3), 'r': 1, 'saturated': True, 'nE': 8, 'max_digits_xy': 1, 'F_points': []}
+11 29 43 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 8, 'max_digits_xy': 1, 'F_points': [(7, 2, 5, False)]}
+11 31 91 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 40, 'max_digits_xy': 8, 'F_points': [(5, 2, 3, False)]}
+11 34 27 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 8, 'max_digits_xy': 1, 'F_points': []}
+11 37 3 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 92, 'max_digits_xy': 8, 'F_points': [(1, 1, 2, False)]}
+11 37 27 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 92, 'max_digits_xy': 8, 'F_points': [(5, 1, 4, False)]}
+11 37 58 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 12, 'max_digits_xy': 6, 'F_points': [(3, 1, 2, False)]}
+11 46 43 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 4, 'max_digits_xy': 7, 'F_points': []}
+11 47 31 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 24, 'max_digits_xy': 5, 'F_points': [(8, 5, 7, False)]}
+11 53 4 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 84, 'max_digits_xy': 9, 'F_points': [(1, 1, 2, False)]}
+11 53 37 {'rank': (1, 1), 'r': 0, 'saturated': True, 'nE': 0, 'max_digits_xy': 0, 'F_points': []}
+11 53 59 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 36, 'max_digits_xy': 7, 'F_points': [(3, 1, 2, False)]}
+11 53 82 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 4, 'max_digits_xy': 6, 'F_points': []}
+11 67 3 {'rank': (3, 3), 'r': 3, 'saturated': True, 'nE': 356, 'max_digits_xy': 9, 'F_points': [(2, 1, 3, False)]}
+11 69 5 {'rank': (3, 3), 'r': 3, 'saturated': True, 'nE': 516, 'max_digits_xy': 9, 'F_points': [(1, 1, 2, False)]}
+11 69 56 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 104, 'max_digits_xy': 8, 'F_points': []}
+11 71 23 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 28, 'max_digits_xy': 7, 'F_points': []}
+11 73 43 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 4, 'max_digits_xy': 7, 'F_points': []}
+11 85 6 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 104, 'max_digits_xy': 9, 'F_points': [(1, 1, 2, False)]}
+11 85 41 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 60, 'max_digits_xy': 9, 'F_points': [(1, 5, 6, False), (11, 3, 8, False)]}
+11 85 61 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 12, 'max_digits_xy': 6, 'F_points': [(3, 1, 2, False)]}
+12 53 5 {'rank': (3, 3), 'r': 3, 'saturated': True, 'nE': 588, 'max_digits_xy': 9, 'F_points': [(4, 1, 5, False), (6, 7, 13, False)]}
+12 65 17 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 48, 'max_digits_xy': 8, 'F_points': [(2, 5, 7, False), (12, 1, 11, False)]}
+12 73 25 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 44, 'max_digits_xy': 6, 'F_points': [(4, 13, 17, False), (6, 1, 5, False)]}
+12 89 41 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 36, 'max_digits_xy': 7, 'F_points': []}
+13 19 2 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 20, 'max_digits_xy': 9, 'F_points': [(1, 1, 2, False)]}
+13 19 31 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 4, 'max_digits_xy': 6, 'F_points': []}
+13 19 67 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 44, 'max_digits_xy': 9, 'F_points': [(3, 1, 2, False)]}
+13 19 71 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 4, 'max_digits_xy': 7, 'F_points': []}
+13 19 97 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 36, 'max_digits_xy': 8, 'F_points': [(1, 3, 2, False)]}
+13 27 61 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 56, 'max_digits_xy': 6, 'F_points': [(7, 4, 5, False)]}
+13 35 3 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 108, 'max_digits_xy': 8, 'F_points': [(1, 1, 2, False), (2, 1, 3, False)]}
+13 35 68 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 60, 'max_digits_xy': 8, 'F_points': [(3, 1, 2, False)]}
+13 41 93 {'rank': (1, 1), 'r': 0, 'saturated': True, 'nE': 0, 'max_digits_xy': 0, 'F_points': []}
+13 51 4 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 80, 'max_digits_xy': 9, 'F_points': [(1, 1, 2, False)]}
+13 67 2 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 12, 'max_digits_xy': 8, 'F_points': [(5, 1, 8, False)]}
+13 67 5 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 16, 'max_digits_xy': 4, 'F_points': [(1, 1, 2, False)]}
+13 67 31 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 4, 'max_digits_xy': 5, 'F_points': []}
+13 67 44 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 48, 'max_digits_xy': 7, 'F_points': []}
+13 67 70 {'rank': (4, 4), 'r': 4, 'saturated': True, 'nE': 1536, 'max_digits_xy': 9, 'F_points': [(3, 1, 2, False)]}
+13 67 97 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 32, 'max_digits_xy': 7, 'F_points': []}
+13 75 43 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 12, 'max_digits_xy': 9, 'F_points': []}
+13 83 2 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 8, 'max_digits_xy': 2, 'F_points': []}
+13 83 6 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 120, 'max_digits_xy': 8, 'F_points': [(1, 1, 2, False)]}
+13 83 18 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 8, 'max_digits_xy': 2, 'F_points': []}
+13 83 19 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 44, 'max_digits_xy': 8, 'F_points': []}
+13 83 54 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 120, 'max_digits_xy': 8, 'F_points': []}
+13 83 57 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 40, 'max_digits_xy': 8, 'F_points': []}
+13 83 58 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 8, 'max_digits_xy': 1, 'F_points': [(5, 3, 4, False)]}
+13 83 71 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 12, 'max_digits_xy': 6, 'F_points': [(3, 1, 2, False)]}
+13 99 7 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 116, 'max_digits_xy': 8, 'F_points': [(1, 1, 2, False)]}
+13 99 73 {'rank': (3, 3), 'r': 3, 'saturated': True, 'nE': 228, 'max_digits_xy': 9, 'F_points': []}
+14 19 3 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 12, 'max_digits_xy': 6, 'F_points': [(2, 1, 3, False)]}
+14 61 45 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 56, 'max_digits_xy': 9, 'F_points': [(4, 1, 3, False)]}
+15 17 2 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 20, 'max_digits_xy': 9, 'F_points': [(1, 1, 2, False)]}
+15 17 77 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 84, 'max_digits_xy': 7, 'F_points': [(3, 1, 2, False)]}
+15 49 4 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 104, 'max_digits_xy': 9, 'F_points': [(1, 1, 2, False)]}
+15 49 79 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 12, 'max_digits_xy': 7, 'F_points': [(3, 1, 2, False)]}
+15 97 7 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 72, 'max_digits_xy': 7, 'F_points': [(1, 1, 2, False)]}
+15 97 37 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 52, 'max_digits_xy': 9, 'F_points': [(3, 11, 14, False), (5, 1, 4, False)]}
+15 97 82 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 12, 'max_digits_xy': 7, 'F_points': [(3, 1, 2, False)]}
+17 20 97 {'rank': (3, 3), 'r': 3, 'saturated': True, 'nE': 152, 'max_digits_xy': 8, 'F_points': [(17, 2, 11, False)]}
+17 23 7 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 12, 'max_digits_xy': 8, 'F_points': [(4, 1, 5, False)]}
+17 27 11 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 76, 'max_digits_xy': 7, 'F_points': []}
+17 31 3 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 16, 'max_digits_xy': 4, 'F_points': [(1, 1, 2, False)]}
+17 31 22 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 96, 'max_digits_xy': 8, 'F_points': []}
+17 31 88 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 96, 'max_digits_xy': 8, 'F_points': [(3, 1, 2, False)]}
+17 38 1 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 52, 'max_digits_xy': 8, 'F_points': [(1, 2, 5, False)]}
+17 43 49 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 56, 'max_digits_xy': 9, 'F_points': []}
+17 47 4 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 16, 'max_digits_xy': 4, 'F_points': [(1, 1, 2, False)]}
+17 47 89 {'rank': (3, 3), 'r': 3, 'saturated': True, 'nE': 272, 'max_digits_xy': 9, 'F_points': [(3, 1, 2, False)]}
+17 63 5 {'rank': (3, 3), 'r': 3, 'saturated': True, 'nE': 688, 'max_digits_xy': 9, 'F_points': [(1, 1, 2, False)]}
+17 63 20 {'rank': (3, 3), 'r': 3, 'saturated': True, 'nE': 688, 'max_digits_xy': 9, 'F_points': [(1, 3, 4, False), (127, 19, 122, False)]}
+17 79 6 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 112, 'max_digits_xy': 9, 'F_points': [(1, 1, 2, False)]}
+17 79 27 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 4, 'max_digits_xy': 3, 'F_points': []}
+17 79 61 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 20, 'max_digits_xy': 6, 'F_points': []}
+17 79 91 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 12, 'max_digits_xy': 7, 'F_points': [(3, 1, 2, False)]}
+17 95 7 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 60, 'max_digits_xy': 8, 'F_points': [(1, 1, 2, False)]}
+17 95 92 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 44, 'max_digits_xy': 8, 'F_points': [(3, 1, 2, False)]}
+19 20 99 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 84, 'max_digits_xy': 8, 'F_points': []}
+19 26 83 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 4, 'max_digits_xy': 7, 'F_points': []}
+19 29 3 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 80, 'max_digits_xy': 9, 'F_points': [(1, 1, 2, False), (17, 4, 27, False)]}
+19 29 14 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 56, 'max_digits_xy': 5, 'F_points': [(1, 5, 6, False)]}
+19 29 31 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 4, 'max_digits_xy': 3, 'F_points': []}
+19 29 79 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 4, 'max_digits_xy': 3, 'F_points': []}
+19 29 98 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 12, 'max_digits_xy': 7, 'F_points': [(3, 1, 2, False)]}
+19 41 67 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 24, 'max_digits_xy': 5, 'F_points': []}
+19 45 4 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 16, 'max_digits_xy': 4, 'F_points': [(1, 1, 2, False)]}
+19 46 67 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 4, 'max_digits_xy': 5, 'F_points': []}
+19 56 3 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 72, 'max_digits_xy': 8, 'F_points': []}
+19 59 3 {'rank': (3, 3), 'r': 3, 'saturated': True, 'nE': 256, 'max_digits_xy': 9, 'F_points': []}
+19 61 5 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 16, 'max_digits_xy': 4, 'F_points': [(1, 1, 2, False)]}
+19 61 100 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 56, 'max_digits_xy': 8, 'F_points': [(3, 1, 2, False)]}
+19 77 6 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 116, 'max_digits_xy': 8, 'F_points': [(1, 1, 2, False)]}
+19 77 24 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 116, 'max_digits_xy': 8, 'F_points': []}
+19 77 61 {'rank': (3, 3), 'r': 3, 'saturated': True, 'nE': 164, 'max_digits_xy': 9, 'F_points': [(4, 1, 3, False)]}
+19 93 7 {'rank': (3, 3), 'r': 3, 'saturated': True, 'nE': 432, 'max_digits_xy': 9, 'F_points': [(1, 1, 2, False)]}
+19 97 67 {'rank': (1, 1), 'r': 0, 'saturated': True, 'nE': 0, 'max_digits_xy': 0, 'F_points': []}
+21 43 4 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 76, 'max_digits_xy': 8, 'F_points': [(1, 1, 2, False)]}
+21 43 79 {'rank': (1, 1), 'r': 0, 'saturated': True, 'nE': 0, 'max_digits_xy': 0, 'F_points': []}
+21 59 5 {'rank': (3, 3), 'r': 3, 'saturated': True, 'nE': 360, 'max_digits_xy': 9, 'F_points': [(1, 1, 2, False)]}
+21 89 5 {'rank': (3, 3), 'r': 3, 'saturated': True, 'nE': 280, 'max_digits_xy': 9, 'F_points': [(3, 2, 5, False), (7, 4, 11, False)]}
+22 49 1 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 8, 'max_digits_xy': 5, 'F_points': [(6, 1, 13, False)]}
+22 53 5 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 52, 'max_digits_xy': 8, 'F_points': [(2, 1, 3, False)]}
+22 97 1 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 44, 'max_digits_xy': 7, 'F_points': []}
+23 25 3 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 16, 'max_digits_xy': 4, 'F_points': [(1, 1, 2, False)]}
+23 25 8 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 12, 'max_digits_xy': 7, 'F_points': [(1, 3, 4, False)]}
+23 25 73 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 12, 'max_digits_xy': 9, 'F_points': [(4, 1, 3, False)]}
+23 34 7 {'rank': (3, 3), 'r': 3, 'saturated': True, 'nE': 344, 'max_digits_xy': 9, 'F_points': [(1, 2, 3, False)]}
+23 37 5 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 60, 'max_digits_xy': 9, 'F_points': [(2, 1, 3, False)]}
+23 38 7 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 8, 'max_digits_xy': 2, 'F_points': []}
+23 41 1 {'rank': (3, 3), 'r': 3, 'saturated': True, 'nE': 388, 'max_digits_xy': 9, 'F_points': [(5, 11, 28, False)]}
+23 41 4 {'rank': (3, 3), 'r': 3, 'saturated': True, 'nE': 388, 'max_digits_xy': 9, 'F_points': [(1, 1, 2, False)]}
+23 49 1 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 8, 'max_digits_xy': 7, 'F_points': []}
+23 57 5 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 68, 'max_digits_xy': 7, 'F_points': [(1, 1, 2, False)]}
+23 57 11 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 8, 'max_digits_xy': 2, 'F_points': []}
+23 57 17 {'rank': (3, 3), 'r': 3, 'saturated': True, 'nE': 268, 'max_digits_xy': 9, 'F_points': []}
+23 61 7 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 4, 'max_digits_xy': 4, 'F_points': []}
+23 67 19 {'rank': (0, 2), 'r': 0, 'saturated': True, 'nE': 0, 'max_digits_xy': 0, 'F_points': []}
+23 68 7 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 64, 'max_digits_xy': 8, 'F_points': []}
+23 73 6 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 76, 'max_digits_xy': 9, 'F_points': [(1, 1, 2, False)]}
+23 77 71 {'rank': (1, 1), 'r': 0, 'saturated': True, 'nE': 0, 'max_digits_xy': 0, 'F_points': []}
+23 89 7 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 68, 'max_digits_xy': 8, 'F_points': [(1, 1, 2, False)]}
+23 89 43 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 4, 'max_digits_xy': 2, 'F_points': []}
+23 89 61 {'rank': (0, 2), 'r': 0, 'saturated': True, 'nE': 0, 'max_digits_xy': 0, 'F_points': []}
+23 89 83 {'rank': (1, 1), 'r': 0, 'saturated': True, 'nE': 0, 'max_digits_xy': 0, 'F_points': []}
+23 91 43 {'rank': (0, 2), 'r': 0, 'saturated': True, 'nE': 0, 'max_digits_xy': 0, 'F_points': []}
+23 93 29 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 16, 'max_digits_xy': 4, 'F_points': []}
+25 31 41 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 44, 'max_digits_xy': 8, 'F_points': []}
+25 38 73 {'rank': (0, 2), 'r': 0, 'saturated': True, 'nE': 0, 'max_digits_xy': 0, 'F_points': []}
+25 39 4 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 16, 'max_digits_xy': 7, 'F_points': [(1, 1, 2, False)]}
+25 44 9 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 116, 'max_digits_xy': 9, 'F_points': [(1, 2, 3, False)]}
+25 59 9 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 8, 'max_digits_xy': 5, 'F_points': []}
+25 71 6 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 112, 'max_digits_xy': 9, 'F_points': [(1, 1, 2, False)]}
+25 83 3 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 72, 'max_digits_xy': 9, 'F_points': []}
+25 87 7 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 72, 'max_digits_xy': 7, 'F_points': [(1, 1, 2, False), (8, 1, 11, False)]}
+25 87 52 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 44, 'max_digits_xy': 7, 'F_points': []}
+26 49 17 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 8, 'max_digits_xy': 1, 'F_points': [(4, 3, 5, False)]}
+26 67 19 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 4, 'max_digits_xy': 9, 'F_points': []}
+26 67 83 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 8, 'max_digits_xy': 1, 'F_points': [(4, 1, 3, False)]}
+27 37 4 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 76, 'max_digits_xy': 8, 'F_points': [(1, 1, 2, False)]}
+27 43 91 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 8, 'max_digits_xy': 2, 'F_points': []}
+27 53 5 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 16, 'max_digits_xy': 4, 'F_points': [(1, 1, 2, False)]}
+27 53 23 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 8, 'max_digits_xy': 2, 'F_points': []}
+27 53 71 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 4, 'max_digits_xy': 7, 'F_points': []}
+27 53 86 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 32, 'max_digits_xy': 7, 'F_points': []}
+27 68 11 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 4, 'max_digits_xy': 4, 'F_points': []}
+27 74 11 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 8, 'max_digits_xy': 2, 'F_points': []}
+27 77 59 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 8, 'max_digits_xy': 2, 'F_points': []}
+27 83 11 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 8, 'max_digits_xy': 2, 'F_points': []}
+27 85 7 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 16, 'max_digits_xy': 4, 'F_points': [(1, 1, 2, False)]}
+27 89 59 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 4, 'max_digits_xy': 6, 'F_points': []}
+28 41 89 {'rank': (3, 3), 'r': 3, 'saturated': True, 'nE': 200, 'max_digits_xy': 9, 'F_points': [(4, 1, 3, False)]}
+28 83 3 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 8, 'max_digits_xy': 2, 'F_points': []}
+29 31 79 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 24, 'max_digits_xy': 8, 'F_points': []}
+29 35 4 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 80, 'max_digits_xy': 7, 'F_points': [(1, 1, 2, False)]}
+29 51 5 {'rank': (3, 3), 'r': 3, 'saturated': True, 'nE': 364, 'max_digits_xy': 9, 'F_points': [(1, 1, 2, False)]}
+29 51 71 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 8, 'max_digits_xy': 1, 'F_points': [(5, 1, 4, False)]}
+29 67 4 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 60, 'max_digits_xy': 9, 'F_points': []}
+29 67 6 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 100, 'max_digits_xy': 5, 'F_points': [(1, 1, 2, False)]}
+29 67 92 {'rank': (1, 1), 'r': 0, 'saturated': True, 'nE': 0, 'max_digits_xy': 0, 'F_points': []}
+29 67 93 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 8, 'max_digits_xy': 2, 'F_points': []}
+29 79 61 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 20, 'max_digits_xy': 4, 'F_points': []}
+29 83 7 {'rank': (3, 3), 'r': 3, 'saturated': True, 'nE': 344, 'max_digits_xy': 9, 'F_points': [(1, 1, 2, False)]}
+29 83 59 {'rank': (0, 2), 'r': 0, 'saturated': True, 'nE': 0, 'max_digits_xy': 0, 'F_points': []}
+29 99 8 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 72, 'max_digits_xy': 7, 'F_points': [(1, 1, 2, False)]}
+31 33 1 {'rank': (3, 3), 'r': 3, 'saturated': True, 'nE': 532, 'max_digits_xy': 9, 'F_points': [(4, 5, 13, False)]}
+31 33 4 {'rank': (3, 3), 'r': 3, 'saturated': True, 'nE': 532, 'max_digits_xy': 9, 'F_points': [(1, 1, 2, False)]}
+31 49 5 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 16, 'max_digits_xy': 4, 'F_points': [(1, 1, 2, False)]}
+31 49 10 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 136, 'max_digits_xy': 8, 'F_points': [(3, 1, 4, False)]}
+31 49 20 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 16, 'max_digits_xy': 4, 'F_points': []}
+31 53 79 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 4, 'max_digits_xy': 3, 'F_points': []}
+31 58 79 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 4, 'max_digits_xy': 3, 'F_points': []}
+31 65 6 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 72, 'max_digits_xy': 6, 'F_points': [(1, 1, 2, False)]}
+31 71 7 {'rank': (3, 3), 'r': 3, 'saturated': True, 'nE': 184, 'max_digits_xy': 8, 'F_points': [(2, 1, 3, False)]}
+31 74 15 {'rank': (3, 3), 'r': 3, 'saturated': True, 'nE': 280, 'max_digits_xy': 7, 'F_points': [(1, 2, 3, False)]}
+31 83 99 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 44, 'max_digits_xy': 6, 'F_points': [(4, 1, 3, False)]}
+31 97 8 {'rank': (3, 3), 'r': 3, 'saturated': True, 'nE': 328, 'max_digits_xy': 9, 'F_points': [(1, 1, 2, False)]}
+33 35 83 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 4, 'max_digits_xy': 5, 'F_points': []}
+33 37 1 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 12, 'max_digits_xy': 7, 'F_points': [(1, 2, 5, False)]}
+33 47 5 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 72, 'max_digits_xy': 8, 'F_points': [(1, 1, 2, False)]}
+33 79 7 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 68, 'max_digits_xy': 7, 'F_points': [(1, 1, 2, False)]}
+33 95 8 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 16, 'max_digits_xy': 5, 'F_points': [(1, 1, 2, False)]}
+33 97 1 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 64, 'max_digits_xy': 8, 'F_points': [(2, 1, 5, False)]}
+35 59 19 {'rank': (1, 1), 'r': 0, 'saturated': True, 'nE': 0, 'max_digits_xy': 0, 'F_points': []}
+35 61 6 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 92, 'max_digits_xy': 5, 'F_points': [(1, 1, 2, False)]}
+35 61 31 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 4, 'max_digits_xy': 3, 'F_points': []}
+35 73 3 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 76, 'max_digits_xy': 7, 'F_points': []}
+35 89 19 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 28, 'max_digits_xy': 4, 'F_points': []}
+35 93 8 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 16, 'max_digits_xy': 5, 'F_points': [(1, 1, 2, False)]}
+35 94 19 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 12, 'max_digits_xy': 7, 'F_points': [(1, 2, 3, False)]}
+36 49 1 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 12, 'max_digits_xy': 7, 'F_points': [(2, 1, 5, False)]}
+36 79 31 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 12, 'max_digits_xy': 7, 'F_points': []}
+37 43 5 {'rank': (3, 3), 'r': 3, 'saturated': True, 'nE': 276, 'max_digits_xy': 9, 'F_points': [(1, 1, 2, False)]}
+37 46 53 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 24, 'max_digits_xy': 9, 'F_points': []}
+37 59 6 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 104, 'max_digits_xy': 8, 'F_points': [(1, 1, 2, False)]}
+37 59 23 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 0, 'max_digits_xy': 0, 'F_points': []}
+37 59 97 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 20, 'max_digits_xy': 6, 'F_points': [(7, 5, 6, False)]}
+37 75 7 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 16, 'max_digits_xy': 4, 'F_points': [(1, 1, 2, False)]}
+37 91 8 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 16, 'max_digits_xy': 5, 'F_points': [(1, 1, 2, False)]}
+37 93 13 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 48, 'max_digits_xy': 8, 'F_points': [(2, 3, 5, False)]}
+39 41 2 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 12, 'max_digits_xy': 7, 'F_points': []}
+39 41 5 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 72, 'max_digits_xy': 8, 'F_points': [(1, 1, 2, False)]}
+39 56 23 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 28, 'max_digits_xy': 4, 'F_points': [(1, 4, 5, False)]}
+39 73 7 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 68, 'max_digits_xy': 8, 'F_points': [(1, 1, 2, False)]}
+39 73 34 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 8, 'max_digits_xy': 1, 'F_points': [(7, 5, 8, False)]}
+39 76 7 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 76, 'max_digits_xy': 9, 'F_points': [(3, 2, 5, False)]}
+39 89 8 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 16, 'max_digits_xy': 5, 'F_points': [(1, 1, 2, False)]}
+40 83 3 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 44, 'max_digits_xy': 8, 'F_points': [(10, 13, 31, False)]}
+40 89 9 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 12, 'max_digits_xy': 7, 'F_points': [(2, 1, 3, False)]}
+40 99 19 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 8, 'max_digits_xy': 1, 'F_points': []}
+41 43 9 {'rank': (3, 3), 'r': 3, 'saturated': True, 'nE': 304, 'max_digits_xy': 9, 'F_points': [(1, 2, 3, False)]}
+41 49 33 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 12, 'max_digits_xy': 7, 'F_points': []}
+41 55 6 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 116, 'max_digits_xy': 8, 'F_points': [(1, 1, 2, False)]}
+41 55 76 {'rank': (3, 3), 'r': 3, 'saturated': True, 'nE': 192, 'max_digits_xy': 9, 'F_points': [(7, 1, 6, False)]}
+41 71 7 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 64, 'max_digits_xy': 8, 'F_points': [(1, 1, 2, False)]}
+41 71 11 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 4, 'max_digits_xy': 2, 'F_points': [(61, 45, 94, False)]}
+41 71 53 {'rank': (2, 2), 'r': 1, 'saturated': True, 'nE': 12, 'max_digits_xy': 7, 'F_points': []}
+41 71 94 {'rank': (0, 2), 'r': 0, 'saturated': True, 'nE': 0, 'max_digits_xy': 0, 'F_points': []}
+41 73 9 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 72, 'max_digits_xy': 9, 'F_points': [(2, 1, 3, False)]}
+41 75 11 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 8, 'max_digits_xy': 1, 'F_points': []}
+41 87 8 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 16, 'max_digits_xy': 5, 'F_points': [(1, 1, 2, False)]}
+43 51 19 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 8, 'max_digits_xy': 1, 'F_points': []}
+43 53 6 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 96, 'max_digits_xy': 8, 'F_points': [(1, 1, 2, False)]}
+43 53 9 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 44, 'max_digits_xy': 8, 'F_points': []}
+43 53 11 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 48, 'max_digits_xy': 7, 'F_points': [(1, 2, 3, False)]}
+43 57 25 {'rank': (3, 3), 'r': 3, 'saturated': True, 'nE': 296, 'max_digits_xy': 9, 'F_points': [(4, 3, 5, False)]}
+43 69 7 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 16, 'max_digits_xy': 4, 'F_points': [(1, 1, 2, False)]}
+43 69 22 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 76, 'max_digits_xy': 8, 'F_points': [(1, 3, 4, False)]}
+43 69 88 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 76, 'max_digits_xy': 8, 'F_points': []}
+43 74 59 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 4, 'max_digits_xy': 4, 'F_points': []}
+43 85 8 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 16, 'max_digits_xy': 5, 'F_points': [(1, 1, 2, False)]}
+44 71 23 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 8, 'max_digits_xy': 2, 'F_points': []}
+44 97 49 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 44, 'max_digits_xy': 7, 'F_points': [(6, 5, 7, False)]}
+45 67 7 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 104, 'max_digits_xy': 7, 'F_points': [(1, 1, 2, False)]}
+45 67 97 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 8, 'max_digits_xy': 2, 'F_points': []}
+45 83 8 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 84, 'max_digits_xy': 9, 'F_points': [(1, 1, 2, False)]}
+46 99 19 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 92, 'max_digits_xy': 8, 'F_points': [(4, 1, 5, False)]}
+47 49 6 {'rank': (3, 3), 'r': 3, 'saturated': True, 'nE': 744, 'max_digits_xy': 9, 'F_points': [(1, 1, 2, False)]}
+47 49 54 {'rank': (3, 3), 'r': 3, 'saturated': True, 'nE': 744, 'max_digits_xy': 9, 'F_points': []}
+47 49 89 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 48, 'max_digits_xy': 7, 'F_points': []}
+47 53 95 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 12, 'max_digits_xy': 9, 'F_points': []}
+47 65 7 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 44, 'max_digits_xy': 5, 'F_points': [(1, 1, 2, False)]}
+47 65 37 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 24, 'max_digits_xy': 8, 'F_points': []}
+47 73 15 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 12, 'max_digits_xy': 7, 'F_points': [(1, 2, 3, False)]}
+47 97 9 {'rank': (3, 3), 'r': 3, 'saturated': True, 'nE': 272, 'max_digits_xy': 9, 'F_points': [(1, 1, 2, False)]}
+49 53 1 {'rank': (0, 2), 'r': 0, 'saturated': True, 'nE': 0, 'max_digits_xy': 0, 'F_points': []}
+49 57 1 {'rank': (3, 3), 'r': 3, 'saturated': True, 'nE': 352, 'max_digits_xy': 9, 'F_points': [(1, 4, 11, False)]}
+49 58 1 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 8, 'max_digits_xy': 8, 'F_points': []}
+49 59 27 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 16, 'max_digits_xy': 4, 'F_points': []}
+49 72 1 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 12, 'max_digits_xy': 5, 'F_points': []}
+49 74 1 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 4, 'max_digits_xy': 3, 'F_points': []}
+49 76 17 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 4, 'max_digits_xy': 3, 'F_points': []}
+49 79 2 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 84, 'max_digits_xy': 8, 'F_points': []}
+49 79 8 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 84, 'max_digits_xy': 8, 'F_points': [(1, 1, 2, False)]}
+49 83 17 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 68, 'max_digits_xy': 9, 'F_points': [(1, 2, 3, False)]}
+49 86 1 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 8, 'max_digits_xy': 6, 'F_points': []}
+49 95 4 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 80, 'max_digits_xy': 9, 'F_points': []}
+49 95 9 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 80, 'max_digits_xy': 9, 'F_points': [(1, 1, 2, False)]}
+49 99 1 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 12, 'max_digits_xy': 9, 'F_points': []}
+50 91 11 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 12, 'max_digits_xy': 7, 'F_points': [(2, 1, 3, False)]}
+51 61 7 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 16, 'max_digits_xy': 4, 'F_points': [(1, 1, 2, False)]}
+51 61 79 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 0, 'max_digits_xy': 0, 'F_points': []}
+51 61 91 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 48, 'max_digits_xy': 9, 'F_points': [(9, 5, 8, False)]}
+51 77 8 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 16, 'max_digits_xy': 4, 'F_points': [(1, 1, 2, False)]}
+52 59 11 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 72, 'max_digits_xy': 7, 'F_points': [(2, 1, 3, False)]}
+52 83 19 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 32, 'max_digits_xy': 9, 'F_points': []}
+53 59 7 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 16, 'max_digits_xy': 4, 'F_points': [(1, 1, 2, False)]}
+53 59 17 {'rank': (4, 4), 'r': 4, 'saturated': True, 'nE': 908, 'max_digits_xy': 9, 'F_points': [(3, 1, 4, False)]}
+53 71 23 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 24, 'max_digits_xy': 7, 'F_points': []}
+53 75 8 {'rank': (3, 3), 'r': 3, 'saturated': True, 'nE': 588, 'max_digits_xy': 9, 'F_points': [(1, 1, 2, False)]}
+53 87 23 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 48, 'max_digits_xy': 7, 'F_points': [(2, 5, 7, False)]}
+53 91 9 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 68, 'max_digits_xy': 7, 'F_points': [(1, 1, 2, False)]}
+53 91 29 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 12, 'max_digits_xy': 8, 'F_points': [(1, 3, 4, False)]}
+53 97 49 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 4, 'max_digits_xy': 4, 'F_points': []}
+55 57 7 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 72, 'max_digits_xy': 8, 'F_points': [(1, 1, 2, False)]}
+55 72 7 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 12, 'max_digits_xy': 9, 'F_points': []}
+55 73 8 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 16, 'max_digits_xy': 4, 'F_points': [(1, 1, 2, False)]}
+55 89 9 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 16, 'max_digits_xy': 5, 'F_points': [(1, 1, 2, False)]}
+55 89 34 {'rank': (3, 3), 'r': 3, 'saturated': True, 'nE': 168, 'max_digits_xy': 9, 'F_points': [(7, 3, 8, False)]}
+57 71 8 {'rank': (3, 3), 'r': 3, 'saturated': True, 'nE': 380, 'max_digits_xy': 9, 'F_points': [(1, 1, 2, False)]}
+58 61 77 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 20, 'max_digits_xy': 5, 'F_points': []}
+59 69 2 {'rank': (3, 3), 'r': 3, 'saturated': True, 'nE': 356, 'max_digits_xy': 9, 'F_points': []}
+59 69 8 {'rank': (3, 3), 'r': 3, 'saturated': True, 'nE': 356, 'max_digits_xy': 9, 'F_points': [(1, 1, 2, False)]}
+59 85 9 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 40, 'max_digits_xy': 6, 'F_points': [(1, 1, 2, False)]}
+59 85 19 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 32, 'max_digits_xy': 8, 'F_points': [(3, 1, 4, False)]}
+61 62 13 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 48, 'max_digits_xy': 7, 'F_points': [(1, 2, 3, False)]}
+61 67 8 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 16, 'max_digits_xy': 4, 'F_points': [(1, 1, 2, False)]}
+61 67 31 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 0, 'max_digits_xy': 0, 'F_points': []}
+61 77 13 {'rank': (4, 4), 'r': 4, 'saturated': True, 'nE': 832, 'max_digits_xy': 9, 'F_points': [(2, 1, 3, False)]}
+61 83 9 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 44, 'max_digits_xy': 5, 'F_points': [(1, 1, 2, False)]}
+61 99 10 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 96, 'max_digits_xy': 5, 'F_points': [(1, 1, 2, False)]}
+63 65 8 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 120, 'max_digits_xy': 8, 'F_points': [(1, 1, 2, False)]}
+63 71 23 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 24, 'max_digits_xy': 6, 'F_points': []}
+63 97 10 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 72, 'max_digits_xy': 8, 'F_points': [(1, 1, 2, False)]}
+65 79 9 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 16, 'max_digits_xy': 5, 'F_points': [(1, 1, 2, False)]}
+65 82 17 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 44, 'max_digits_xy': 8, 'F_points': [(1, 2, 3, False)]}
+67 68 35 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 8, 'max_digits_xy': 2, 'F_points': []}
+67 73 35 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 68, 'max_digits_xy': 8, 'F_points': [(11, 4, 13, False)]}
+67 74 99 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 8, 'max_digits_xy': 2, 'F_points': []}
+67 77 9 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 64, 'max_digits_xy': 7, 'F_points': [(1, 1, 2, False)]}
+67 82 19 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 4, 'max_digits_xy': 3, 'F_points': []}
+67 83 19 {'rank': (1, 1), 'r': 0, 'saturated': True, 'nE': 0, 'max_digits_xy': 0, 'F_points': []}
+67 92 19 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 12, 'max_digits_xy': 7, 'F_points': [(1, 2, 3, False)]}
+67 93 10 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 16, 'max_digits_xy': 5, 'F_points': [(1, 1, 2, False)]}
+68 91 27 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 8, 'max_digits_xy': 1, 'F_points': []}
+69 91 10 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 16, 'max_digits_xy': 5, 'F_points': [(1, 1, 2, False)]}
+71 73 9 {'rank': (3, 3), 'r': 3, 'saturated': True, 'nE': 236, 'max_digits_xy': 9, 'F_points': [(1, 1, 2, False)]}
+71 73 91 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 12, 'max_digits_xy': 8, 'F_points': []}
+71 79 15 {'rank': (3, 3), 'r': 3, 'saturated': True, 'nE': 152, 'max_digits_xy': 8, 'F_points': [(2, 1, 3, False)]}
+71 89 10 {'rank': (3, 3), 'r': 3, 'saturated': True, 'nE': 208, 'max_digits_xy': 8, 'F_points': [(1, 1, 2, False)]}
+71 94 55 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 4, 'max_digits_xy': 8, 'F_points': []}
+71 97 7 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 8, 'max_digits_xy': 1, 'F_points': [(5, 2, 9, False)]}
+73 77 41 {'rank': (1, 1), 'r': 0, 'saturated': True, 'nE': 0, 'max_digits_xy': 0, 'F_points': []}
+73 87 10 {'rank': (3, 3), 'r': 3, 'saturated': True, 'nE': 308, 'max_digits_xy': 8, 'F_points': [(1, 1, 2, False)]}
+73 91 89 {'rank': (3, 3), 'r': 3, 'saturated': True, 'nE': 100, 'max_digits_xy': 8, 'F_points': []}
+77 83 10 {'rank': (3, 3), 'r': 3, 'saturated': True, 'nE': 312, 'max_digits_xy': 9, 'F_points': [(1, 1, 2, False)]}
+77 94 13 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 28, 'max_digits_xy': 8, 'F_points': []}
+79 97 11 {'rank': (3, 3), 'r': 3, 'saturated': True, 'nE': 188, 'max_digits_xy': 9, 'F_points': [(1, 1, 2, False)]}
+79 97 31 {'rank': (4, 4), 'r': 4, 'saturated': True, 'nE': 500, 'max_digits_xy': 9, 'F_points': [(1, 3, 4, False), (129, 16, 163, False)]}
+79 99 19 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 8, 'max_digits_xy': 2, 'F_points': []}
+83 91 19 {'rank': (3, 3), 'r': 3, 'saturated': True, 'nE': 140, 'max_digits_xy': 9, 'F_points': [(1, 2, 3, False)]}
+83 93 11 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 88, 'max_digits_xy': 7, 'F_points': [(1, 1, 2, False)]}
+83 93 29 {'rank': (3, 3), 'r': 3, 'saturated': True, 'nE': 124, 'max_digits_xy': 8, 'F_points': []}
+83 97 19 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 0, 'max_digits_xy': 0, 'F_points': []}
+83 97 67 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 4, 'max_digits_xy': 6, 'F_points': []}
+85 91 11 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 56, 'max_digits_xy': 8, 'F_points': [(1, 1, 2, False)]}
+87 89 2 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 8, 'max_digits_xy': 2, 'F_points': []}
+87 89 11 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 16, 'max_digits_xy': 5, 'F_points': [(1, 1, 2, False)]}
+87 95 47 {'rank': (3, 3), 'r': 3, 'saturated': True, 'nE': 120, 'max_digits_xy': 8, 'F_points': [(6, 1, 7, False)]}
+89 91 73 {'rank': (3, 3), 'r': 3, 'saturated': True, 'nE': 88, 'max_digits_xy': 9, 'F_points': []}
+89 94 9 {'rank': (2, 2), 'r': 2, 'saturated': True, 'nE': 56, 'max_digits_xy': 5, 'F_points': []}
+93 97 1 {'rank': (1, 1), 'r': 0, 'saturated': True, 'nE': 0, 'max_digits_xy': 0, 'F_points': []}
+95 97 2 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 4, 'max_digits_xy': 3, 'F_points': []}
+95 97 12 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 16, 'max_digits_xy': 5, 'F_points': [(1, 1, 2, False)]}
+95 97 27 {'rank': (1, 1), 'r': 1, 'saturated': True, 'nE': 16, 'max_digits_xy': 5, 'F_points': []}

@@ -96,3 +96,4 @@ if __name__ == '__main__':
                     nsurv += 1
                     out.write(f'SURVIVOR {key} dim={I.dimension()} gb={list(gb)[:12]}\n'); out.flush()
     out.write(f'FINISHED R={R} K={K}: {n} systems, {nsurv} survivors, {nto} timeouts, {time.time()-t0:.0f}s\n')
+    out.flush(); out.close()

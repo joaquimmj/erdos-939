@@ -1,0 +1,1569 @@
+{"A": 1, "B": 1, "C": 1, "status": "excluded", "how": ["R"]}
+{"A": 1, "B": 1, "C": 17, "status": "open", "how": [null, null, null]}
+{"A": 1, "B": 1, "C": 97, "status": "open", "how": [null, null, null]}
+{"A": 1, "B": 2, "C": 1, "status": "excluded", "how": ["R"]}
+{"A": 1, "B": 2, "C": 33, "status": "open", "how": [null, null, null]}
+{"A": 1, "B": 3, "C": 1, "status": "excluded", "how": [null, "R"]}
+{"A": 1, "B": 3, "C": 19, "status": "open", "how": [null, null, null]}
+{"A": 1, "B": 3, "C": 49, "status": "open", "how": [null, null, null]}
+{"A": 1, "B": 3, "C": 67, "status": "open", "how": [null, null, null]}
+{"A": 1, "B": 4, "C": 1, "status": "excluded", "how": ["R"]}
+{"A": 1, "B": 4, "C": 17, "status": "excluded", "how": ["R"]}
+{"A": 1, "B": 4, "C": 65, "status": "open", "how": [null, null, null]}
+{"A": 1, "B": 4, "C": 97, "status": "excluded", "how": ["R"]}
+{"A": 1, "B": 5, "C": 1, "status": "open", "how": [null, null, null]}
+{"A": 1, "B": 5, "C": 21, "status": "open", "how": [null, null, null]}
+{"A": 1, "B": 6, "C": 1, "status": "excluded", "how": ["R"]}
+{"A": 1, "B": 6, "C": 49, "status": "excluded", "how": ["R"]}
+{"A": 1, "B": 6, "C": 97, "status": "open", "how": [null, null, null]}
+{"A": 1, "B": 7, "C": 1, "status": "excluded", "how": ["R"]}
+{"A": 1, "B": 7, "C": 23, "status": "open", "how": [null, null, null]}
+{"A": 1, "B": 7, "C": 71, "status": "excluded", "how": [null, "R"]}
+{"A": 1, "B": 8, "C": 1, "status": "excluded", "how": [null, "R"]}
+{"A": 1, "B": 8, "C": 33, "status": "open", "how": [null, null, null]}
+{"A": 1, "B": 9, "C": 1, "status": "excluded", "how": [null, "R"]}
+{"A": 1, "B": 9, "C": 25, "status": "open", "how": [null, null, null]}
+{"A": 1, "B": 9, "C": 73, "status": "excluded", "how": ["D"]}
+{"A": 1, "B": 9, "C": 97, "status": "excluded", "how": ["D"]}
+{"A": 1, "B": 10, "C": 1, "status": "excluded", "how": ["R"]}
+{"A": 1, "B": 11, "C": 1, "status": "excluded", "how": ["R"]}
+{"A": 1, "B": 11, "C": 27, "status": "open", "how": [null, null, null]}
+{"A": 1, "B": 11, "C": 59, "status": "excluded", "how": ["R"]}
+{"A": 1, "B": 12, "C": 1, "status": "excluded", "how": ["R"]}
+{"A": 1, "B": 12, "C": 49, "status": "excluded", "how": ["R"]}
+{"A": 1, "B": 13, "C": 1, "status": "excluded", "how": [null, null, "R"]}
+{"A": 1, "B": 13, "C": 29, "status": "open", "how": [null, null, null]}
+{"A": 1, "B": 14, "C": 1, "status": "open", "how": [null, null, null]}
+{"A": 1, "B": 15, "C": 1, "status": "open", "how": [null, null, null]}
+{"A": 1, "B": 15, "C": 31, "status": "open", "how": [null, null, null]}
+{"A": 1, "B": 15, "C": 46, "status": "open", "how": [null, null, null]}
+{"A": 1, "B": 15, "C": 76, "status": "open", "how": [null, null, null]}
+{"A": 1, "B": 17, "C": 1, "status": "excluded", "how": ["R"]}
+{"A": 1, "B": 17, "C": 33, "status": "open", "how": [null, null, null]}
+{"A": 1, "B": 18, "C": 1, "status": "excluded", "how": [null, "R"]}
+{"A": 1, "B": 19, "C": 1, "status": "excluded", "how": [null, "R"]}
+{"A": 1, "B": 19, "C": 35, "status": "open", "how": [null, null, null]}
+{"A": 1, "B": 19, "C": 49, "status": "open", "how": [null, null, null]}
+{"A": 1, "B": 19, "C": 83, "status": "open", "how": [null, null, null]}
+{"A": 1, "B": 20, "C": 1, "status": "open", "how": [null, null, null]}
+{"A": 1, "B": 21, "C": 1, "status": "open", "how": [null, null, null]}
+{"A": 1, "B": 21, "C": 37, "status": "open", "how": [null, null, null]}
+{"A": 1, "B": 22, "C": 1, "status": "excluded", "how": ["R"]}
+{"A": 1, "B": 22, "C": 97, "status": "excluded", "how": ["R"]}
+{"A": 1, "B": 23, "C": 1, "status": "excluded", "how": ["R"]}
+{"A": 1, "B": 23, "C": 39, "status": "open", "how": [null, null, null]}
+{"A": 1, "B": 23, "C": 71, "status": "excluded", "how": [null, "R"]}
+{"A": 1, "B": 24, "C": 1, "status": "excluded", "how": [null, null, "R"]}
+{"A": 1, "B": 24, "C": 49, "status": "excluded", "how": [null, "R"]}
+{"A": 1, "B": 24, "C": 97, "status": "excluded", "how": [null, null, "R"]}
+{"A": 1, "B": 25, "C": 1, "status": "excluded", "how": ["R"]}
+{"A": 1, "B": 25, "C": 41, "status": "open", "how": [null, null, null]}
+{"A": 1, "B": 26, "C": 1, "status": "excluded", "how": ["R"]}
+{"A": 1, "B": 27, "C": 1, "status": "excluded", "how": ["R"]}
+{"A": 1, "B": 27, "C": 43, "status": "open", "how": [null, null, null]}
+{"A": 1, "B": 27, "C": 49, "status": "excluded", "how": ["R"]}
+{"A": 1, "B": 28, "C": 1, "status": "excluded", "how": [null, null, "R"]}
+{"A": 1, "B": 29, "C": 1, "status": "excluded", "how": [null, null, "R"]}
+{"A": 1, "B": 29, "C": 45, "status": "open", "how": [null, null, null]}
+{"A": 1, "B": 30, "C": 1, "status": "excluded", "how": ["R"]}
+{"A": 1, "B": 31, "C": 1, "status": "open", "how": [null, null, null]}
+{"A": 1, "B": 31, "C": 2, "status": "open", "how": [null, null, null]}
+{"A": 1, "B": 31, "C": 4, "status": "open", "how": [null, null, null]}
+{"A": 1, "B": 31, "C": 7, "status": "open", "how": [null, null, null]}
+{"A": 1, "B": 31, "C": 8, "status": "excluded", "how": [null, null, "R"]}
+{"A": 1, "B": 31, "C": 14, "status": "excluded", "how": ["R"]}
+{"A": 1, "B": 31, "C": 19, "status": "open", "how": [null, null, null]}
+{"A": 1, "B": 31, "C": 28, "status": "excluded", "how": [null, null, "R"]}
+{"A": 1, "B": 31, "C": 38, "status": "excluded", "how": [null, "R"]}
+{"A": 1, "B": 31, "C": 41, "status": "open", "how": [null, null, null]}
+{"A": 1, "B": 31, "C": 47, "status": "open", "how": [null, null, null]}
+{"A": 1, "B": 31, "C": 49, "status": "excluded", "how": [null, "R"]}
+{"A": 1, "B": 31, "C": 56, "status": "excluded", "how": ["R"]}
+{"A": 1, "B": 31, "C": 59, "status": "open", "how": [null, null, null]}
+{"A": 1, "B": 31, "C": 67, "status": "open", "how": [null, null, null]}
+{"A": 1, "B": 31, "C": 71, "status": "excluded", "how": ["R"]}
+{"A": 1, "B": 31, "C": 76, "status": "open", "how": [null, null, null]}
+{"A": 1, "B": 31, "C": 82, "status": "excluded", "how": ["D"]}
+{"A": 1, "B": 31, "C": 94, "status": "excluded", "how": ["R"]}
+{"A": 1, "B": 31, "C": 98, "status": "excluded", "how": [null, "D"]}
+{"A": 1, "B": 33, "C": 1, "status": "excluded", "how": [null, "R"]}
+{"A": 1, "B": 33, "C": 49, "status": "open", "how": [null, null, null]}
+{"A": 1, "B": 33, "C": 97, "status": "excluded", "how": ["R"]}
+{"A": 1, "B": 34, "C": 1, "status": "open", "how": [null, null, null]}
+{"A": 1, "B": 35, "C": 1, "status": "excluded", "how": [null, "R"]}
+{"A": 1, "B": 35, "C": 51, "status": "open", "how": [null, null, null]}
+{"A": 1, "B": 36, "C": 1, "status": "excluded", "how": ["R"]}
+{"A": 1, "B": 36, "C": 97, "status": "excluded", "how": [null, null, "D"]}
+{"A": 1, "B": 37, "C": 1, "status": "open", "how": [null, null, null]}
+{"A": 1, "B": 37, "C": 53, "status": "open", "how": [null, null, null]}
+{"A": 1, "B": 38, "C": 1, "status": "excluded", "how": ["R"]}
+{"A": 1, "B": 38, "C": 17, "status": "excluded", "how": ["R"]}
+{"A": 1, "B": 38, "C": 49, "status": "excluded", "how": ["R"]}
+{"A": 1, "B": 39, "C": 1, "status": "open", "how": [null, null, null]}
+{"A": 1, "B": 39, "C": 55, "status": "open", "how": [null, null, null]}
+{"A": 1, "B": 40, "C": 1, "status": "excluded", "how": [null, "R"]}
+{"A": 1, "B": 41, "C": 1, "status": "excluded", "how": ["R"]}
+{"A": 1, "B": 41, "C": 57, "status": "open", "how": [null, null, null]}
+{"A": 1, "B": 42, "C": 1, "status": "excluded", "how": ["R"]}
+{"A": 1, "B": 43, "C": 1, "status": "excluded", "how": ["R"]}
+{"A": 1, "B": 43, "C": 11, "status": "open", "how": [null, null, null]}
+{"A": 1, "B": 43, "C": 59, "status": "open", "how": [null, null, null]}
+{"A": 1, "B": 43, "C": 97, "status": "excluded", "how": [null, "R"]}
+{"A": 1, "B": 44, "C": 1, "status": "excluded", "how": ["R"]}
+{"A": 1, "B": 45, "C": 1, "status": "excluded", "how": ["R"]}
+{"A": 1, "B": 45, "C": 61, "status": "open", "how": [null, null, null]}
+{"A": 1, "B": 46, "C": 1, "status": "open", "how": [null, null, null]}
+{"A": 1, "B": 47, "C": 1, "status": "open", "how": [null, null, null]}
+{"A": 1, "B": 47, "C": 2, "status": "excluded", "how": [null, "R"]}
+{"A": 1, "B": 47, "C": 3, "status": "open", "how": [null, null, null]}
+{"A": 1, "B": 47, "C": 4, "status": "open", "how": [null, null, null]}
+{"A": 1, "B": 47, "C": 6, "status": "excluded", "how": ["R"]}
+{"A": 1, "B": 47, "C": 7, "status": "excluded", "how": [null, "R"]}
+{"A": 1, "B": 47, "C": 8, "status": "open", "how": [null, null, null]}
+{"A": 1, "B": 47, "C": 9, "status": "excluded", "how": [null, null, "R"]}
+{"A": 1, "B": 47, "C": 12, "status": "excluded", "how": [null, "R"]}
+{"A": 1, "B": 47, "C": 14, "status": "excluded", "how": ["R"]}
+{"A": 1, "B": 47, "C": 17, "status": "open", "how": [null, null, null]}
+{"A": 1, "B": 47, "C": 18, "status": "excluded", "how": [null, null, "R"]}
+{"A": 1, "B": 47, "C": 21, "status": "excluded", "how": ["R"]}
+{"A": 1, "B": 47, "C": 24, "status": "excluded", "how": ["R"]}
+{"A": 1, "B": 47, "C": 27, "status": "open", "how": [null, null, null]}
+{"A": 1, "B": 47, "C": 28, "status": "excluded", "how": [null, null, "R"]}
+{"A": 1, "B": 47, "C": 34, "status": "excluded", "how": ["D"]}
+{"A": 1, "B": 47, "C": 36, "status": "excluded", "how": [null, "R"]}
+{"A": 1, "B": 47, "C": 42, "status": "open", "how": [null, null, null]}
+{"A": 1, "B": 47, "C": 49, "status": "excluded", "how": [null, "R"]}
+{"A": 1, "B": 47, "C": 51, "status": "open", "how": [null, null, null]}
+{"A": 1, "B": 47, "C": 54, "status": "excluded", "how": ["R"]}
+{"A": 1, "B": 47, "C": 56, "status": "excluded", "how": ["R"]}
+{"A": 1, "B": 47, "C": 59, "status": "open", "how": [null, null, null]}
+{"A": 1, "B": 47, "C": 63, "status": "open", "how": [null, null, null]}
+{"A": 1, "B": 47, "C": 68, "status": "excluded", "how": [null, "D"]}
+{"A": 1, "B": 47, "C": 71, "status": "excluded", "how": ["R"]}
+{"A": 1, "B": 47, "C": 72, "status": "open", "how": [null, null, null]}
+{"A": 1, "B": 47, "C": 79, "status": "excluded", "how": ["R"]}
+{"A": 1, "B": 47, "C": 83, "status": "open", "how": [null, null, null]}
+{"A": 1, "B": 47, "C": 84, "status": "excluded", "how": ["R"]}
+{"A": 1, "B": 47, "C": 97, "status": "excluded", "how": [null, "D"]}
+{"A": 1, "B": 47, "C": 98, "status": "excluded", "how": [null, "D"]}
+{"A": 1, "B": 49, "C": 1, "status": "excluded", "how": [null, "R"]}
+{"A": 1, "B": 49, "C": 65, "status": "open", "how": [null, null, null]}
+{"A": 1, "B": 50, "C": 1, "status": "excluded", "how": ["R"]}
+{"A": 1, "B": 51, "C": 1, "status": "excluded", "how": [null, "R"]}
+{"A": 1, "B": 51, "C": 67, "status": "open", "how": [null, null, null]}
+{"A": 1, "B": 52, "C": 1, "status": "excluded", "how": ["R"]}
+{"A": 1, "B": 53, "C": 1, "status": "open", "how": [null, null, null]}
+{"A": 1, "B": 53, "C": 69, "status": "open", "how": [null, null, null]}
+{"A": 1, "B": 54, "C": 1, "status": "excluded", "how": ["R"]}
+{"A": 1, "B": 54, "C": 49, "status": "excluded", "how": ["R"]}
+{"A": 1, "B": 54, "C": 97, "status": "excluded", "how": ["R"]}
+{"A": 1, "B": 55, "C": 1, "status": "open", "how": [null, null, null]}
+{"A": 1, "B": 55, "C": 71, "status": "open", "how": [null, null, null]}
+{"A": 1, "B": 56, "C": 1, "status": "open", "how": [null, null, null]}
+{"A": 1, "B": 57, "C": 1, "status": "excluded", "how": ["R"]}
+{"A": 1, "B": 57, "C": 73, "status": "open", "how": [null, null, null]}
+{"A": 1, "B": 58, "C": 1, "status": "excluded", "how": ["R"]}
+{"A": 1, "B": 59, "C": 1, "status": "excluded", "how": ["R"]}
+{"A": 1, "B": 59, "C": 27, "status": "open", "how": [null, null, null]}
+{"A": 1, "B": 59, "C": 49, "status": "excluded", "how": ["R"]}
+{"A": 1, "B": 59, "C": 75, "status": "open", "how": [null, null, null]}
+{"A": 1, "B": 60, "C": 1, "status": "open", "how": [null, null, null]}
+{"A": 1, "B": 61, "C": 1, "status": "excluded", "how": [null, null, "R"]}
+{"A": 1, "B": 61, "C": 77, "status": "open", "how": [null, null, null]}
+{"A": 1, "B": 62, "C": 1, "status": "excluded", "how": ["R"]}
+{"A": 1, "B": 62, "C": 33, "status": "excluded", "how": [null, "D"]}
+{"A": 1, "B": 62, "C": 49, "status": "excluded", "how": ["R"]}
+{"A": 1, "B": 62, "C": 97, "status": "excluded", "how": ["D"]}
+{"A": 1, "B": 63, "C": 1, "status": "excluded", "how": [null, null, "R"]}
+{"A": 1, "B": 63, "C": 4, "status": "open", "how": [null, null, null]}
+{"A": 1, "B": 63, "C": 22, "status": "excluded", "how": [null, "R"]}
+{"A": 1, "B": 63, "C": 43, "status": "open", "how": [null, null, null]}
+{"A": 1, "B": 63, "C": 46, "status": "excluded", "how": [null, "R"]}
+{"A": 1, "B": 63, "C": 58, "status": "excluded", "how": ["R"]}
+{"A": 1, "B": 63, "C": 67, "status": "excluded", "how": ["R"]}
+{"A": 1, "B": 63, "C": 79, "status": "open", "how": [null, null, null]}
+{"A": 1, "B": 63, "C": 88, "status": "open", "how": [null, null, null]}
+{"A": 1, "B": 65, "C": 1, "status": "open", "how": [null, null, null]}
+{"A": 1, "B": 66, "C": 1, "status": "excluded", "how": [null, "R"]}
+{"A": 1, "B": 66, "C": 49, "status": "excluded", "how": [null, "D"]}
+{"A": 1, "B": 67, "C": 1, "status": "excluded", "how": [null, "R"]}
+{"A": 1, "B": 67, "C": 17, "status": "excluded", "how": [null, "R"]}
+{"A": 1, "B": 67, "C": 19, "status": "open", "how": [null, null, null]}
+{"A": 1, "B": 67, "C": 83, "status": "open", "how": [null, null, null]}
+{"A": 1, "B": 68, "C": 1, "status": "excluded", "how": [null, "R"]}
+{"A": 1, "B": 68, "C": 33, "status": "excluded", "how": ["R"]}
+{"A": 1, "B": 69, "C": 1, "status": "open", "how": [null, null, null]}
+{"A": 1, "B": 69, "C": 49, "status": "excluded", "how": [null, "R"]}
+{"A": 1, "B": 69, "C": 85, "status": "open", "how": [null, null, null]}
+{"A": 1, "B": 70, "C": 1, "status": "excluded", "how": ["R"]}
+{"A": 1, "B": 71, "C": 1, "status": "excluded", "how": ["R"]}
+{"A": 1, "B": 71, "C": 87, "status": "open", "how": [null, null, null]}
+{"A": 1, "B": 72, "C": 1, "status": "excluded", "how": ["R"]}
+{"A": 1, "B": 73, "C": 1, "status": "excluded", "how": [null, "R"]}
+{"A": 1, "B": 73, "C": 89, "status": "open", "how": [null, null, null]}
+{"A": 1, "B": 74, "C": 1, "status": "excluded", "how": ["R"]}
+{"A": 1, "B": 74, "C": 33, "status": "excluded", "how": ["R"]}
+{"A": 1, "B": 75, "C": 1, "status": "excluded", "how": ["R"]}
+{"A": 1, "B": 75, "C": 91, "status": "open", "how": [null, null, null]}
+{"A": 1, "B": 76, "C": 1, "status": "excluded", "how": ["R"]}
+{"A": 1, "B": 76, "C": 49, "status": "excluded", "how": ["R"]}
+{"A": 1, "B": 77, "C": 1, "status": "open", "how": [null, null, null]}
+{"A": 1, "B": 77, "C": 93, "status": "open", "how": [null, null, null]}
+{"A": 1, "B": 78, "C": 1, "status": "excluded", "how": ["R"]}
+{"A": 1, "B": 79, "C": 1, "status": "open", "how": [null, null, null]}
+{"A": 1, "B": 79, "C": 2, "status": "open", "how": [null, null, null]}
+{"A": 1, "B": 79, "C": 4, "status": "open", "how": [null, null, null]}
+{"A": 1, "B": 79, "C": 5, "status": "open", "how": [null, null, null]}
+{"A": 1, "B": 79, "C": 8, "status": "open", "how": [null, null, null]}
+{"A": 1, "B": 79, "C": 10, "status": "open", "how": [null, null, null]}
+{"A": 1, "B": 79, "C": 11, "status": "open", "how": [null, null, null]}
+{"A": 1, "B": 79, "C": 19, "status": "open", "how": [null, null, null]}
+{"A": 1, "B": 79, "C": 20, "status": "excluded", "how": [null, "R"]}
+{"A": 1, "B": 79, "C": 22, "status": "excluded", "how": [null, "R"]}
+{"A": 1, "B": 79, "C": 23, "status": "excluded", "how": [null, "R"]}
+{"A": 1, "B": 79, "C": 25, "status": "open", "how": [null, null, null]}
+{"A": 1, "B": 79, "C": 31, "status": "open", "how": [null, null, null]}
+{"A": 1, "B": 79, "C": 38, "status": "excluded", "how": ["R"]}
+{"A": 1, "B": 79, "C": 40, "status": "excluded", "how": [null, null, "R"]}
+{"A": 1, "B": 79, "C": 44, "status": "open", "how": [null, null, null]}
+{"A": 1, "B": 79, "C": 46, "status": "excluded", "how": ["R"]}
+{"A": 1, "B": 79, "C": 50, "status": "excluded", "how": [null, "R"]}
+{"A": 1, "B": 79, "C": 55, "status": "excluded", "how": [null, null, "D"]}
+{"A": 1, "B": 79, "C": 62, "status": "excluded", "how": ["R"]}
+{"A": 1, "B": 79, "C": 67, "status": "excluded", "how": [null, null, "R"]}
+{"A": 1, "B": 79, "C": 76, "status": "excluded", "how": [null, "R"]}
+{"A": 1, "B": 79, "C": 83, "status": "open", "how": [null, null, null]}
+{"A": 1, "B": 79, "C": 88, "status": "open", "how": [null, null, null]}
+{"A": 1, "B": 79, "C": 92, "status": "excluded", "how": [null, null, "R"]}
+{"A": 1, "B": 79, "C": 95, "status": "open", "how": [null, null, null]}
+{"A": 1, "B": 79, "C": 100, "status": "open", "how": [null, null, null]}
+{"A": 1, "B": 82, "C": 1, "status": "excluded", "how": ["R"]}
+{"A": 1, "B": 83, "C": 1, "status": "excluded", "how": [null, "R"]}
+{"A": 1, "B": 83, "C": 3, "status": "open", "how": [null, null, null]}
+{"A": 1, "B": 83, "C": 33, "status": "excluded", "how": ["D"]}
+{"A": 1, "B": 83, "C": 49, "status": "open", "how": [null, null, null]}
+{"A": 1, "B": 83, "C": 99, "status": "open", "how": [null, null, null]}
+{"A": 1, "B": 84, "C": 1, "status": "open", "how": [null, null, null]}
+{"A": 1, "B": 85, "C": 1, "status": "open", "how": [null, null, null]}
+{"A": 1, "B": 86, "C": 1, "status": "excluded", "how": ["R"]}
+{"A": 1, "B": 86, "C": 17, "status": "open", "how": [null, null, null]}
+{"A": 1, "B": 87, "C": 1, "status": "excluded", "how": ["R"]}
+{"A": 1, "B": 87, "C": 7, "status": "excluded", "how": [null, "R"]}
+{"A": 1, "B": 87, "C": 49, "status": "excluded", "how": ["R"]}
+{"A": 1, "B": 88, "C": 1, "status": "excluded", "how": [null, null, "R"]}
+{"A": 1, "B": 88, "C": 97, "status": "excluded", "how": ["D"]}
+{"A": 1, "B": 89, "C": 1, "status": "excluded", "how": [null, "R"]}
+{"A": 1, "B": 89, "C": 25, "status": "excluded", "how": [null, "D"]}
+{"A": 1, "B": 89, "C": 57, "status": "excluded", "how": [null, null, "R"]}
+{"A": 1, "B": 89, "C": 73, "status": "open", "how": [null, null, null]}
+{"A": 1, "B": 90, "C": 1, "status": "excluded", "how": [null, "R"]}
+{"A": 1, "B": 91, "C": 1, "status": "excluded", "how": ["R"]}
+{"A": 1, "B": 92, "C": 1, "status": "excluded", "how": [null, null, "R"]}
+{"A": 1, "B": 93, "C": 1, "status": "excluded", "how": [null, null, "R"]}
+{"A": 1, "B": 93, "C": 97, "status": "excluded", "how": [null, "D"]}
+{"A": 1, "B": 94, "C": 1, "status": "open", "how": [null, null, null]}
+{"A": 1, "B": 94, "C": 49, "status": "open", "how": [null, null, null]}
+{"A": 1, "B": 95, "C": 1, "status": "open", "how": [null, null, null]}
+{"A": 1, "B": 95, "C": 6, "status": "open", "how": [null, null, null]}
+{"A": 1, "B": 95, "C": 11, "status": "open", "how": [null, null, null]}
+{"A": 1, "B": 95, "C": 26, "status": "open", "how": [null, null, null]}
+{"A": 1, "B": 95, "C": 36, "status": "excluded", "how": [null, "R"]}
+{"A": 1, "B": 95, "C": 66, "status": "excluded", "how": ["D"]}
+{"A": 1, "B": 97, "C": 1, "status": "excluded", "how": ["R"]}
+{"A": 1, "B": 98, "C": 1, "status": "excluded", "how": [null, "R"]}
+{"A": 1, "B": 99, "C": 1, "status": "excluded", "how": [null, "R"]}
+{"A": 1, "B": 99, "C": 67, "status": "excluded", "how": ["R"]}
+{"A": 1, "B": 100, "C": 1, "status": "excluded", "how": [null, "R"]}
+{"A": 2, "B": 3, "C": 35, "status": "open", "how": [null, null, null]}
+{"A": 2, "B": 3, "C": 83, "status": "excluded", "how": [null, "R"]}
+{"A": 2, "B": 5, "C": 37, "status": "open", "how": [null, null, null]}
+{"A": 2, "B": 7, "C": 23, "status": "excluded", "how": ["D"]}
+{"A": 2, "B": 7, "C": 39, "status": "open", "how": [null, null, null]}
+{"A": 2, "B": 7, "C": 71, "status": "excluded", "how": ["D"]}
+{"A": 2, "B": 9, "C": 41, "status": "open", "how": [null, null, null]}
+{"A": 2, "B": 11, "C": 43, "status": "open", "how": [null, null, null]}
+{"A": 2, "B": 13, "C": 45, "status": "open", "how": [null, null, null]}
+{"A": 2, "B": 13, "C": 93, "status": "open", "how": [null, null, null]}
+{"A": 2, "B": 15, "C": 47, "status": "open", "how": [null, null, null]}
+{"A": 2, "B": 17, "C": 49, "status": "open", "how": [null, null, null]}
+{"A": 2, "B": 19, "C": 3, "status": "excluded", "how": [null, "R"]}
+{"A": 2, "B": 19, "C": 51, "status": "open", "how": [null, null, null]}
+{"A": 2, "B": 19, "C": 67, "status": "open", "how": [null, null, null]}
+{"A": 2, "B": 21, "C": 53, "status": "open", "how": [null, null, null]}
+{"A": 2, "B": 23, "C": 55, "status": "open", "how": [null, null, null]}
+{"A": 2, "B": 23, "C": 71, "status": "excluded", "how": [null, "R"]}
+{"A": 2, "B": 25, "C": 57, "status": "open", "how": [null, null, null]}
+{"A": 2, "B": 27, "C": 11, "status": "excluded", "how": [null, "R"]}
+{"A": 2, "B": 27, "C": 59, "status": "open", "how": [null, null, null]}
+{"A": 2, "B": 29, "C": 61, "status": "open", "how": [null, null, null]}
+{"A": 2, "B": 31, "C": 47, "status": "excluded", "how": ["D"]}
+{"A": 2, "B": 31, "C": 63, "status": "open", "how": [null, null, null]}
+{"A": 2, "B": 33, "C": 65, "status": "open", "how": [null, null, null]}
+{"A": 2, "B": 35, "C": 67, "status": "open", "how": [null, null, null]}
+{"A": 2, "B": 37, "C": 69, "status": "open", "how": [null, null, null]}
+{"A": 2, "B": 39, "C": 71, "status": "open", "how": [null, null, null]}
+{"A": 2, "B": 41, "C": 73, "status": "open", "how": [null, null, null]}
+{"A": 2, "B": 43, "C": 27, "status": "excluded", "how": [null, "R"]}
+{"A": 2, "B": 43, "C": 75, "status": "open", "how": [null, null, null]}
+{"A": 2, "B": 45, "C": 77, "status": "open", "how": [null, null, null]}
+{"A": 2, "B": 47, "C": 79, "status": "open", "how": [null, null, null]}
+{"A": 2, "B": 49, "C": 1, "status": "open", "how": [null, null, null]}
+{"A": 2, "B": 51, "C": 83, "status": "open", "how": [null, null, null]}
+{"A": 2, "B": 53, "C": 85, "status": "open", "how": [null, null, null]}
+{"A": 2, "B": 55, "C": 7, "status": "open", "how": [null, null, null]}
+{"A": 2, "B": 55, "C": 87, "status": "open", "how": [null, null, null]}
+{"A": 2, "B": 57, "C": 89, "status": "open", "how": [null, null, null]}
+{"A": 2, "B": 59, "C": 11, "status": "open", "how": [null, null, null]}
+{"A": 2, "B": 59, "C": 43, "status": "excluded", "how": [null, "R"]}
+{"A": 2, "B": 59, "C": 91, "status": "open", "how": [null, null, null]}
+{"A": 2, "B": 61, "C": 93, "status": "open", "how": [null, null, null]}
+{"A": 2, "B": 63, "C": 95, "status": "open", "how": [null, null, null]}
+{"A": 2, "B": 65, "C": 97, "status": "open", "how": [null, null, null]}
+{"A": 2, "B": 67, "C": 3, "status": "excluded", "how": [null, "R"]}
+{"A": 2, "B": 67, "C": 99, "status": "open", "how": [null, null, null]}
+{"A": 2, "B": 73, "C": 9, "status": "excluded", "how": ["R"]}
+{"A": 2, "B": 73, "C": 41, "status": "excluded", "how": ["D"]}
+{"A": 2, "B": 73, "C": 57, "status": "excluded", "how": ["D"]}
+{"A": 2, "B": 73, "C": 89, "status": "excluded", "how": ["R"]}
+{"A": 2, "B": 79, "C": 31, "status": "excluded", "how": ["D"]}
+{"A": 2, "B": 83, "C": 19, "status": "excluded", "how": [null, "R"]}
+{"A": 2, "B": 83, "C": 35, "status": "excluded", "how": [null, "R"]}
+{"A": 2, "B": 83, "C": 67, "status": "excluded", "how": [null, "R"]}
+{"A": 2, "B": 89, "C": 73, "status": "excluded", "how": ["R"]}
+{"A": 2, "B": 97, "C": 49, "status": "excluded", "how": ["R"]}
+{"A": 2, "B": 99, "C": 83, "status": "excluded", "how": [null, "R"]}
+{"A": 3, "B": 4, "C": 19, "status": "open", "how": [null, null, null]}
+{"A": 3, "B": 4, "C": 67, "status": "open", "how": [null, null, null]}
+{"A": 3, "B": 5, "C": 53, "status": "open", "how": [null, null, null]}
+{"A": 3, "B": 5, "C": 83, "status": "open", "how": [null, null, null]}
+{"A": 3, "B": 7, "C": 19, "status": "excluded", "how": ["R"]}
+{"A": 3, "B": 7, "C": 55, "status": "open", "how": [null, null, null]}
+{"A": 3, "B": 8, "C": 83, "status": "excluded", "how": ["R"]}
+{"A": 3, "B": 11, "C": 59, "status": "open", "how": [null, null, null]}
+{"A": 3, "B": 13, "C": 1, "status": "open", "how": [null, null, null]}
+{"A": 3, "B": 13, "C": 22, "status": "excluded", "how": ["R"]}
+{"A": 3, "B": 13, "C": 61, "status": "open", "how": [null, null, null]}
+{"A": 3, "B": 13, "C": 79, "status": "excluded", "how": ["D"]}
+{"A": 3, "B": 13, "C": 94, "status": "excluded", "how": ["R"]}
+{"A": 3, "B": 14, "C": 83, "status": "excluded", "how": [null, "D"]}
+{"A": 3, "B": 17, "C": 65, "status": "open", "how": [null, null, null]}
+{"A": 3, "B": 19, "C": 67, "status": "open", "how": [null, null, null]}
+{"A": 3, "B": 20, "C": 83, "status": "excluded", "how": ["R"]}
+{"A": 3, "B": 22, "C": 67, "status": "excluded", "how": ["D"]}
+{"A": 3, "B": 23, "C": 71, "status": "open", "how": [null, null, null]}
+{"A": 3, "B": 25, "C": 73, "status": "open", "how": [null, null, null]}
+{"A": 3, "B": 28, "C": 19, "status": "excluded", "how": [null, "R"]}
+{"A": 3, "B": 29, "C": 2, "status": "open", "how": [null, null, null]}
+{"A": 3, "B": 29, "C": 11, "status": "excluded", "how": ["R"]}
+{"A": 3, "B": 29, "C": 14, "status": "excluded", "how": ["R"]}
+{"A": 3, "B": 29, "C": 17, "status": "open", "how": [null, null, null]}
+{"A": 3, "B": 29, "C": 77, "status": "open", "how": [null, null, null]}
+{"A": 3, "B": 29, "C": 98, "status": "excluded", "how": [null, "R"]}
+{"A": 3, "B": 31, "C": 79, "status": "open", "how": [null, null, null]}
+{"A": 3, "B": 35, "C": 83, "status": "open", "how": [null, null, null]}
+{"A": 3, "B": 37, "C": 67, "status": "excluded", "how": ["D"]}
+{"A": 3, "B": 37, "C": 85, "status": "open", "how": [null, null, null]}
+{"A": 3, "B": 41, "C": 89, "status": "open", "how": [null, null, null]}
+{"A": 3, "B": 43, "C": 19, "status": "open", "how": [null, null, null]}
+{"A": 3, "B": 43, "C": 91, "status": "open", "how": [null, null, null]}
+{"A": 3, "B": 47, "C": 83, "status": "excluded", "how": ["R"]}
+{"A": 3, "B": 47, "C": 95, "status": "open", "how": [null, null, null]}
+{"A": 3, "B": 49, "C": 19, "status": "excluded", "how": ["R"]}
+{"A": 3, "B": 49, "C": 97, "status": "open", "how": [null, null, null]}
+{"A": 3, "B": 50, "C": 83, "status": "excluded", "how": [null, "R"]}
+{"A": 3, "B": 53, "C": 83, "status": "open", "how": [null, null, null]}
+{"A": 3, "B": 56, "C": 83, "status": "excluded", "how": ["R"]}
+{"A": 3, "B": 58, "C": 19, "status": "excluded", "how": [null, "R"]}
+{"A": 3, "B": 61, "C": 4, "status": "open", "how": [null, null, null]}
+{"A": 3, "B": 61, "C": 19, "status": "open", "how": [null, null, null]}
+{"A": 3, "B": 61, "C": 46, "status": "open", "how": [null, null, null]}
+{"A": 3, "B": 61, "C": 88, "status": "excluded", "how": ["R"]}
+{"A": 3, "B": 62, "C": 83, "status": "open", "how": [null, null, null]}
+{"A": 3, "B": 71, "C": 83, "status": "excluded", "how": ["R"]}
+{"A": 3, "B": 73, "C": 19, "status": "excluded", "how": [null, null, "D"]}
+{"A": 3, "B": 73, "C": 67, "status": "excluded", "how": ["R"]}
+{"A": 3, "B": 76, "C": 67, "status": "excluded", "how": [null, null, "D"]}
+{"A": 3, "B": 77, "C": 5, "status": "open", "how": [null, null, null]}
+{"A": 3, "B": 77, "C": 20, "status": "open", "how": [null, null, null]}
+{"A": 3, "B": 77, "C": 26, "status": "excluded", "how": ["D"]}
+{"A": 3, "B": 77, "C": 38, "status": "excluded", "how": ["R"]}
+{"A": 3, "B": 77, "C": 47, "status": "excluded", "how": [null, "D"]}
+{"A": 3, "B": 77, "C": 59, "status": "excluded", "how": [null, "D"]}
+{"A": 3, "B": 77, "C": 89, "status": "open", "how": [null, null, null]}
+{"A": 3, "B": 88, "C": 67, "status": "excluded", "how": [null, "D"]}
+{"A": 3, "B": 89, "C": 41, "status": "excluded", "how": ["R"]}
+{"A": 3, "B": 89, "C": 83, "status": "open", "how": [null, null, null]}
+{"A": 3, "B": 92, "C": 35, "status": "excluded", "how": [null, "R"]}
+{"A": 3, "B": 98, "C": 83, "status": "excluded", "how": ["R"]}
+{"A": 4, "B": 5, "C": 69, "status": "open", "how": [null, null, null]}
+{"A": 4, "B": 7, "C": 23, "status": "excluded", "how": ["R"]}
+{"A": 4, "B": 7, "C": 71, "status": "open", "how": [null, null, null]}
+{"A": 4, "B": 9, "C": 73, "status": "open", "how": [null, null, null]}
+{"A": 4, "B": 11, "C": 27, "status": "excluded", "how": [null, "R"]}
+{"A": 4, "B": 11, "C": 59, "status": "open", "how": [null, null, null]}
+{"A": 4, "B": 11, "C": 75, "status": "open", "how": [null, null, null]}
+{"A": 4, "B": 13, "C": 77, "status": "open", "how": [null, null, null]}
+{"A": 4, "B": 15, "C": 79, "status": "open", "how": [null, null, null]}
+{"A": 4, "B": 17, "C": 1, "status": "open", "how": [null, null, null]}
+{"A": 4, "B": 17, "C": 33, "status": "excluded", "how": ["R"]}
+{"A": 4, "B": 19, "C": 83, "status": "open", "how": [null, null, null]}
+{"A": 4, "B": 21, "C": 85, "status": "open", "how": [null, null, null]}
+{"A": 4, "B": 23, "C": 71, "status": "excluded", "how": ["R"]}
+{"A": 4, "B": 23, "C": 87, "status": "open", "how": [null, null, null]}
+{"A": 4, "B": 25, "C": 89, "status": "open", "how": [null, null, null]}
+{"A": 4, "B": 27, "C": 43, "status": "excluded", "how": [null, "R"]}
+{"A": 4, "B": 27, "C": 91, "status": "open", "how": [null, null, null]}
+{"A": 4, "B": 29, "C": 13, "status": "open", "how": [null, null, null]}
+{"A": 4, "B": 29, "C": 93, "status": "open", "how": [null, null, null]}
+{"A": 4, "B": 31, "C": 47, "status": "excluded", "how": ["R"]}
+{"A": 4, "B": 31, "C": 95, "status": "open", "how": [null, null, null]}
+{"A": 4, "B": 33, "C": 1, "status": "excluded", "how": ["R"]}
+{"A": 4, "B": 33, "C": 49, "status": "excluded", "how": ["R"]}
+{"A": 4, "B": 33, "C": 97, "status": "open", "how": [null, null, null]}
+{"A": 4, "B": 35, "C": 99, "status": "open", "how": [null, null, null]}
+{"A": 4, "B": 41, "C": 25, "status": "open", "how": [null, null, null]}
+{"A": 4, "B": 41, "C": 57, "status": "excluded", "how": [null, "R"]}
+{"A": 4, "B": 43, "C": 11, "status": "open", "how": [null, null, null]}
+{"A": 4, "B": 43, "C": 59, "status": "excluded", "how": [null, "R"]}
+{"A": 4, "B": 47, "C": 63, "status": "excluded", "how": ["R"]}
+{"A": 4, "B": 47, "C": 79, "status": "excluded", "how": [null, "R"]}
+{"A": 4, "B": 49, "C": 1, "status": "excluded", "how": [null, "R"]}
+{"A": 4, "B": 51, "C": 67, "status": "open", "how": [null, null, null]}
+{"A": 4, "B": 53, "C": 37, "status": "excluded", "how": [null, null, "D"]}
+{"A": 4, "B": 57, "C": 73, "status": "excluded", "how": [null, "R"]}
+{"A": 4, "B": 59, "C": 27, "status": "excluded", "how": [null, "R"]}
+{"A": 4, "B": 63, "C": 79, "status": "excluded", "how": [null, "R"]}
+{"A": 4, "B": 67, "C": 19, "status": "open", "how": [null, null, null]}
+{"A": 4, "B": 67, "C": 83, "status": "open", "how": [null, null, null]}
+{"A": 4, "B": 73, "C": 89, "status": "excluded", "how": ["D"]}
+{"A": 4, "B": 77, "C": 93, "status": "excluded", "how": [null, "D"]}
+{"A": 4, "B": 79, "C": 31, "status": "excluded", "how": ["R"]}
+{"A": 4, "B": 83, "C": 3, "status": "open", "how": [null, null, null]}
+{"A": 4, "B": 83, "C": 99, "status": "excluded", "how": [null, "R"]}
+{"A": 4, "B": 89, "C": 57, "status": "excluded", "how": [null, "R"]}
+{"A": 4, "B": 89, "C": 73, "status": "excluded", "how": ["D"]}
+{"A": 4, "B": 91, "C": 43, "status": "open", "how": [null, null, null]}
+{"A": 4, "B": 97, "C": 1, "status": "open", "how": [null, null, null]}
+{"A": 4, "B": 99, "C": 67, "status": "excluded", "how": ["R"]}
+{"A": 5, "B": 7, "C": 87, "status": "open", "how": [null, null, null]}
+{"A": 5, "B": 9, "C": 89, "status": "open", "how": [null, null, null]}
+{"A": 5, "B": 11, "C": 1, "status": "open", "how": [null, null, null]}
+{"A": 5, "B": 11, "C": 26, "status": "open", "how": [null, null, null]}
+{"A": 5, "B": 11, "C": 31, "status": "excluded", "how": ["D"]}
+{"A": 5, "B": 11, "C": 56, "status": "open", "how": [null, null, null]}
+{"A": 5, "B": 11, "C": 71, "status": "excluded", "how": ["D"]}
+{"A": 5, "B": 11, "C": 86, "status": "excluded", "how": ["R"]}
+{"A": 5, "B": 11, "C": 91, "status": "open", "how": [null, null, null]}
+{"A": 5, "B": 13, "C": 93, "status": "open", "how": [null, null, null]}
+{"A": 5, "B": 17, "C": 97, "status": "open", "how": [null, null, null]}
+{"A": 5, "B": 19, "C": 99, "status": "open", "how": [null, null, null]}
+{"A": 5, "B": 27, "C": 2, "status": "open", "how": [null, null, null]}
+{"A": 5, "B": 27, "C": 47, "status": "open", "how": [null, null, null]}
+{"A": 5, "B": 27, "C": 62, "status": "excluded", "how": ["R"]}
+{"A": 5, "B": 27, "C": 92, "status": "open", "how": [null, null, null]}
+{"A": 5, "B": 43, "C": 3, "status": "open", "how": [null, null, null]}
+{"A": 5, "B": 43, "C": 8, "status": "open", "how": [null, null, null]}
+{"A": 5, "B": 43, "C": 18, "status": "excluded", "how": [null, "D"]}
+{"A": 5, "B": 43, "C": 28, "status": "open", "how": [null, null, null]}
+{"A": 5, "B": 43, "C": 33, "status": "excluded", "how": ["R"]}
+{"A": 5, "B": 43, "C": 63, "status": "excluded", "how": [null, "R"]}
+{"A": 5, "B": 43, "C": 88, "status": "open", "how": [null, null, null]}
+{"A": 5, "B": 43, "C": 93, "status": "excluded", "how": ["D"]}
+{"A": 5, "B": 43, "C": 98, "status": "open", "how": [null, null, null]}
+{"A": 5, "B": 46, "C": 21, "status": "excluded", "how": ["R"]}
+{"A": 5, "B": 49, "C": 69, "status": "excluded", "how": ["R"]}
+{"A": 5, "B": 59, "C": 4, "status": "open", "how": [null, null, null]}
+{"A": 5, "B": 59, "C": 19, "status": "excluded", "how": ["R"]}
+{"A": 5, "B": 59, "C": 29, "status": "open", "how": [null, null, null]}
+{"A": 5, "B": 59, "C": 79, "status": "excluded", "how": ["D"]}
+{"A": 5, "B": 59, "C": 94, "status": "excluded", "how": [null, "R"]}
+{"A": 5, "B": 73, "C": 53, "status": "open", "how": [null, null, null]}
+{"A": 5, "B": 83, "C": 53, "status": "excluded", "how": ["R"]}
+{"A": 5, "B": 88, "C": 53, "status": "excluded", "how": [null, "D"]}
+{"A": 5, "B": 91, "C": 6, "status": "open", "how": [null, null, null]}
+{"A": 5, "B": 91, "C": 31, "status": "open", "how": [null, null, null]}
+{"A": 5, "B": 91, "C": 41, "status": "open", "how": [null, null, null]}
+{"A": 5, "B": 92, "C": 37, "status": "open", "how": [null, null, null]}
+{"A": 5, "B": 94, "C": 69, "status": "excluded", "how": ["R"]}
+{"A": 5, "B": 97, "C": 17, "status": "open", "how": [null, null, null]}
+{"A": 6, "B": 23, "C": 71, "status": "excluded", "how": ["D"]}
+{"A": 6, "B": 31, "C": 79, "status": "excluded", "how": [null, "R"]}
+{"A": 6, "B": 59, "C": 11, "status": "excluded", "how": ["D"]}
+{"A": 6, "B": 67, "C": 19, "status": "excluded", "how": [null, "R"]}
+{"A": 6, "B": 97, "C": 1, "status": "excluded", "how": ["R"]}
+{"A": 7, "B": 8, "C": 23, "status": "excluded", "how": [null, "R"]}
+{"A": 7, "B": 8, "C": 71, "status": "excluded", "how": ["R"]}
+{"A": 7, "B": 9, "C": 1, "status": "open", "how": [null, null, null]}
+{"A": 7, "B": 9, "C": 4, "status": "excluded", "how": [null, "R"]}
+{"A": 7, "B": 9, "C": 22, "status": "open", "how": [null, null, null]}
+{"A": 7, "B": 9, "C": 43, "status": "excluded", "how": [null, null, "R"]}
+{"A": 7, "B": 9, "C": 46, "status": "open", "how": [null, null, null]}
+{"A": 7, "B": 9, "C": 58, "status": "excluded", "how": ["R"]}
+{"A": 7, "B": 9, "C": 67, "status": "excluded", "how": ["R"]}
+{"A": 7, "B": 9, "C": 79, "status": "open", "how": [null, null, null]}
+{"A": 7, "B": 9, "C": 88, "status": "excluded", "how": [null, null, "R"]}
+{"A": 7, "B": 11, "C": 43, "status": "excluded", "how": [null, "R"]}
+{"A": 7, "B": 19, "C": 83, "status": "excluded", "how": [null, null, "R"]}
+{"A": 7, "B": 25, "C": 2, "status": "open", "how": [null, null, null]}
+{"A": 7, "B": 25, "C": 22, "status": "excluded", "how": ["R"]}
+{"A": 7, "B": 25, "C": 37, "status": "open", "how": [null, null, null]}
+{"A": 7, "B": 25, "C": 67, "status": "open", "how": [null, null, null]}
+{"A": 7, "B": 25, "C": 92, "status": "excluded", "how": ["R"]}
+{"A": 7, "B": 29, "C": 23, "status": "excluded", "how": ["D"]}
+{"A": 7, "B": 31, "C": 47, "status": "excluded", "how": [null, "R"]}
+{"A": 7, "B": 37, "C": 71, "status": "excluded", "how": [null, "D"]}
+{"A": 7, "B": 38, "C": 55, "status": "excluded", "how": ["D"]}
+{"A": 7, "B": 38, "C": 87, "status": "excluded", "how": ["D"]}
+{"A": 7, "B": 41, "C": 3, "status": "open", "how": [null, null, null]}
+{"A": 7, "B": 41, "C": 12, "status": "open", "how": [null, null, null]}
+{"A": 7, "B": 41, "C": 13, "status": "open", "how": [null, null, null]}
+{"A": 7, "B": 41, "C": 34, "status": "excluded", "how": ["D"]}
+{"A": 7, "B": 41, "C": 38, "status": "open", "how": [null, null, null]}
+{"A": 7, "B": 41, "C": 52, "status": "open", "how": [null, null, null]}
+{"A": 7, "B": 41, "C": 54, "status": "excluded", "how": ["R"]}
+{"A": 7, "B": 41, "C": 69, "status": "excluded", "how": [null, "R"]}
+{"A": 7, "B": 41, "C": 89, "status": "open", "how": [null, null, null]}
+{"A": 7, "B": 41, "C": 94, "status": "excluded", "how": ["R"]}
+{"A": 7, "B": 43, "C": 71, "status": "excluded", "how": [null, "R"]}
+{"A": 7, "B": 44, "C": 39, "status": "excluded", "how": [null, "R"]}
+{"A": 7, "B": 57, "C": 1, "status": "excluded", "how": [null, null, "R"]}
+{"A": 7, "B": 57, "C": 4, "status": "open", "how": [null, null, null]}
+{"A": 7, "B": 57, "C": 43, "status": "excluded", "how": ["D"]}
+{"A": 7, "B": 57, "C": 58, "status": "excluded", "how": ["D"]}
+{"A": 7, "B": 58, "C": 23, "status": "excluded", "how": ["D"]}
+{"A": 7, "B": 59, "C": 27, "status": "excluded", "how": ["R"]}
+{"A": 7, "B": 62, "C": 87, "status": "excluded", "how": [null, "D"]}
+{"A": 7, "B": 71, "C": 23, "status": "open", "how": [null, null, null]}
+{"A": 7, "B": 71, "C": 39, "status": "open", "how": [null, null, null]}
+{"A": 7, "B": 73, "C": 5, "status": "open", "how": [null, null, null]}
+{"A": 7, "B": 73, "C": 10, "status": "open", "how": [null, null, null]}
+{"A": 7, "B": 73, "C": 20, "status": "open", "how": [null, null, null]}
+{"A": 7, "B": 73, "C": 40, "status": "open", "how": [null, null, null]}
+{"A": 7, "B": 73, "C": 59, "status": "excluded", "how": [null, "R"]}
+{"A": 7, "B": 73, "C": 83, "status": "open", "how": [null, null, null]}
+{"A": 7, "B": 74, "C": 71, "status": "excluded", "how": ["D"]}
+{"A": 7, "B": 79, "C": 71, "status": "excluded", "how": ["D"]}
+{"A": 7, "B": 83, "C": 3, "status": "open", "how": [null, null, null]}
+{"A": 7, "B": 86, "C": 71, "status": "open", "how": [null, null, null]}
+{"A": 7, "B": 89, "C": 3, "status": "open", "how": [null, null, null]}
+{"A": 7, "B": 89, "C": 6, "status": "open", "how": [null, null, null]}
+{"A": 7, "B": 89, "C": 12, "status": "open", "how": [null, null, null]}
+{"A": 7, "B": 89, "C": 24, "status": "excluded", "how": [null, "R"]}
+{"A": 7, "B": 89, "C": 33, "status": "excluded", "how": [null, "D"]}
+{"A": 7, "B": 89, "C": 41, "status": "open", "how": [null, null, null]}
+{"A": 7, "B": 89, "C": 61, "status": "open", "how": [null, null, null]}
+{"A": 7, "B": 89, "C": 66, "status": "open", "how": [null, null, null]}
+{"A": 7, "B": 89, "C": 82, "status": "excluded", "how": ["D"]}
+{"A": 7, "B": 89, "C": 83, "status": "open", "how": [null, null, null]}
+{"A": 8, "B": 9, "C": 41, "status": "excluded", "how": ["R"]}
+{"A": 8, "B": 11, "C": 43, "status": "excluded", "how": ["R"]}
+{"A": 8, "B": 17, "C": 49, "status": "open", "how": [null, null, null]}
+{"A": 8, "B": 19, "C": 3, "status": "excluded", "how": [null, null, "R"]}
+{"A": 8, "B": 19, "C": 51, "status": "excluded", "how": ["R"]}
+{"A": 8, "B": 19, "C": 67, "status": "excluded", "how": ["R"]}
+{"A": 8, "B": 23, "C": 71, "status": "excluded", "how": [null, "D"]}
+{"A": 8, "B": 27, "C": 11, "status": "excluded", "how": ["R"]}
+{"A": 8, "B": 27, "C": 59, "status": "excluded", "how": ["R"]}
+{"A": 8, "B": 31, "C": 47, "status": "excluded", "how": ["R"]}
+{"A": 8, "B": 31, "C": 63, "status": "excluded", "how": ["R"]}
+{"A": 8, "B": 37, "C": 5, "status": "open", "how": [null, null, null]}
+{"A": 8, "B": 41, "C": 73, "status": "open", "how": [null, null, null]}
+{"A": 8, "B": 43, "C": 27, "status": "excluded", "how": [null, null, "R"]}
+{"A": 8, "B": 47, "C": 79, "status": "excluded", "how": [null, "D"]}
+{"A": 8, "B": 47, "C": 95, "status": "excluded", "how": ["R"]}
+{"A": 8, "B": 49, "C": 1, "status": "excluded", "how": ["R"]}
+{"A": 8, "B": 51, "C": 83, "status": "excluded", "how": ["R"]}
+{"A": 8, "B": 57, "C": 89, "status": "excluded", "how": [null, "R"]}
+{"A": 8, "B": 59, "C": 11, "status": "excluded", "how": ["R"]}
+{"A": 8, "B": 59, "C": 43, "status": "excluded", "how": [null, null, "R"]}
+{"A": 8, "B": 61, "C": 29, "status": "excluded", "how": ["D"]}
+{"A": 8, "B": 67, "C": 3, "status": "open", "how": [null, null, null]}
+{"A": 8, "B": 67, "C": 99, "status": "excluded", "how": ["R"]}
+{"A": 8, "B": 73, "C": 9, "status": "excluded", "how": [null, null, "D"]}
+{"A": 8, "B": 73, "C": 41, "status": "excluded", "how": ["D"]}
+{"A": 8, "B": 73, "C": 57, "status": "excluded", "how": ["D"]}
+{"A": 8, "B": 73, "C": 89, "status": "excluded", "how": ["D"]}
+{"A": 8, "B": 77, "C": 29, "status": "excluded", "how": [null, "R"]}
+{"A": 8, "B": 79, "C": 31, "status": "excluded", "how": [null, null, "R"]}
+{"A": 8, "B": 83, "C": 19, "status": "excluded", "how": ["R"]}
+{"A": 8, "B": 83, "C": 67, "status": "excluded", "how": [null, null, "R"]}
+{"A": 8, "B": 85, "C": 53, "status": "excluded", "how": ["D"]}
+{"A": 8, "B": 89, "C": 73, "status": "excluded", "how": ["D"]}
+{"A": 8, "B": 91, "C": 11, "status": "open", "how": [null, null, null]}
+{"A": 8, "B": 97, "C": 49, "status": "open", "how": [null, null, null]}
+{"A": 8, "B": 97, "C": 65, "status": "open", "how": [null, null, null]}
+{"A": 8, "B": 99, "C": 83, "status": "excluded", "how": [null, null, "D"]}
+{"A": 9, "B": 11, "C": 59, "status": "open", "how": [null, null, null]}
+{"A": 9, "B": 20, "C": 89, "status": "open", "how": [null, null, null]}
+{"A": 9, "B": 23, "C": 2, "status": "open", "how": [null, null, null]}
+{"A": 9, "B": 23, "C": 8, "status": "excluded", "how": [null, "R"]}
+{"A": 9, "B": 23, "C": 26, "status": "excluded", "how": ["R"]}
+{"A": 9, "B": 23, "C": 29, "status": "open", "how": [null, null, null]}
+{"A": 9, "B": 23, "C": 47, "status": "open", "how": [null, null, null]}
+{"A": 9, "B": 23, "C": 59, "status": "open", "how": [null, null, null]}
+{"A": 9, "B": 23, "C": 62, "status": "excluded", "how": ["D"]}
+{"A": 9, "B": 23, "C": 71, "status": "excluded", "how": [null, null, "R"]}
+{"A": 9, "B": 31, "C": 25, "status": "open", "how": [null, null, null]}
+{"A": 9, "B": 46, "C": 25, "status": "excluded", "how": [null, "R"]}
+{"A": 9, "B": 47, "C": 89, "status": "open", "how": [null, null, null]}
+{"A": 9, "B": 49, "C": 1, "status": "excluded", "how": ["R"]}
+{"A": 9, "B": 55, "C": 4, "status": "open", "how": [null, null, null]}
+{"A": 9, "B": 55, "C": 49, "status": "open", "how": [null, null, null]}
+{"A": 9, "B": 61, "C": 25, "status": "open", "how": [null, null, null]}
+{"A": 9, "B": 62, "C": 41, "status": "excluded", "how": ["D"]}
+{"A": 9, "B": 67, "C": 19, "status": "open", "how": [null, null, null]}
+{"A": 9, "B": 71, "C": 2, "status": "open", "how": [null, null, null]}
+{"A": 9, "B": 71, "C": 5, "status": "open", "how": [null, null, null]}
+{"A": 9, "B": 71, "C": 8, "status": "excluded", "how": [null, null, "R"]}
+{"A": 9, "B": 71, "C": 20, "status": "open", "how": [null, null, null]}
+{"A": 9, "B": 71, "C": 38, "status": "excluded", "how": ["D"]}
+{"A": 9, "B": 71, "C": 50, "status": "open", "how": [null, null, null]}
+{"A": 9, "B": 71, "C": 83, "status": "excluded", "how": ["R"]}
+{"A": 9, "B": 71, "C": 86, "status": "excluded", "how": ["D"]}
+{"A": 9, "B": 71, "C": 89, "status": "excluded", "how": [null, "R"]}
+{"A": 9, "B": 71, "C": 95, "status": "excluded", "how": [null, "D"]}
+{"A": 9, "B": 76, "C": 25, "status": "open", "how": [null, null, null]}
+{"A": 9, "B": 79, "C": 31, "status": "excluded", "how": ["R"]}
+{"A": 9, "B": 82, "C": 73, "status": "excluded", "how": [null, "D"]}
+{"A": 9, "B": 97, "C": 1, "status": "open", "how": [null, null, null]}
+{"A": 10, "B": 83, "C": 3, "status": "open", "how": [null, null, null]}
+{"A": 10, "B": 89, "C": 9, "status": "open", "how": [null, null, null]}
+{"A": 10, "B": 99, "C": 19, "status": "excluded", "how": [null, "R"]}
+{"A": 11, "B": 12, "C": 59, "status": "excluded", "how": ["R"]}
+{"A": 11, "B": 19, "C": 35, "status": "open", "how": [null, null, null]}
+{"A": 11, "B": 19, "C": 43, "status": "open", "how": [null, null, null]}
+{"A": 11, "B": 19, "C": 83, "status": "excluded", "how": [null, "R"]}
+{"A": 11, "B": 21, "C": 2, "status": "open", "how": [null, null, null]}
+{"A": 11, "B": 21, "C": 8, "status": "excluded", "how": [null, "R"]}
+{"A": 11, "B": 26, "C": 59, "status": "open", "how": [null, null, null]}
+{"A": 11, "B": 27, "C": 59, "status": "open", "how": [null, null, null]}
+{"A": 11, "B": 28, "C": 43, "status": "excluded", "how": ["R"]}
+{"A": 11, "B": 29, "C": 43, "status": "open", "how": [null, null, null]}
+{"A": 11, "B": 31, "C": 27, "status": "excluded", "how": [null, "R"]}
+{"A": 11, "B": 31, "C": 91, "status": "open", "how": [null, null, null]}
+{"A": 11, "B": 34, "C": 27, "status": "open", "how": [null, null, null]}
+{"A": 11, "B": 34, "C": 75, "status": "excluded", "how": [null, "R"]}
+{"A": 11, "B": 36, "C": 59, "status": "excluded", "how": [null, null, "R"]}
+{"A": 11, "B": 37, "C": 3, "status": "open", "how": [null, null, null]}
+{"A": 11, "B": 37, "C": 4, "status": "excluded", "how": ["R"]}
+{"A": 11, "B": 37, "C": 27, "status": "open", "how": [null, null, null]}
+{"A": 11, "B": 37, "C": 36, "status": "excluded", "how": ["R"]}
+{"A": 11, "B": 37, "C": 58, "status": "open", "how": [null, null, null]}
+{"A": 11, "B": 37, "C": 67, "status": "excluded", "how": [null, "D"]}
+{"A": 11, "B": 46, "C": 43, "status": "open", "how": [null, null, null]}
+{"A": 11, "B": 47, "C": 31, "status": "open", "how": [null, null, null]}
+{"A": 11, "B": 49, "C": 1, "status": "excluded", "how": [null, "R"]}
+{"A": 11, "B": 53, "C": 4, "status": "open", "how": [null, null, null]}
+{"A": 11, "B": 53, "C": 37, "status": "open", "how": [null, null, null]}
+{"A": 11, "B": 53, "C": 38, "status": "excluded", "how": ["R"]}
+{"A": 11, "B": 53, "C": 59, "status": "open", "how": [null, null, null]}
+{"A": 11, "B": 53, "C": 82, "status": "open", "how": [null, null, null]}
+{"A": 11, "B": 61, "C": 43, "status": "excluded", "how": [null, null, "R"]}
+{"A": 11, "B": 62, "C": 43, "status": "excluded", "how": [null, "D"]}
+{"A": 11, "B": 67, "C": 3, "status": "open", "how": [null, null, null]}
+{"A": 11, "B": 67, "C": 27, "status": "excluded", "how": [null, null, "R"]}
+{"A": 11, "B": 69, "C": 5, "status": "open", "how": [null, null, null]}
+{"A": 11, "B": 69, "C": 14, "status": "excluded", "how": [null, "D"]}
+{"A": 11, "B": 69, "C": 20, "status": "excluded", "how": [null, "D"]}
+{"A": 11, "B": 69, "C": 38, "status": "excluded", "how": ["R"]}
+{"A": 11, "B": 69, "C": 53, "status": "excluded", "how": ["D"]}
+{"A": 11, "B": 69, "C": 56, "status": "open", "how": [null, null, null]}
+{"A": 11, "B": 69, "C": 86, "status": "excluded", "how": ["R"]}
+{"A": 11, "B": 71, "C": 23, "status": "open", "how": [null, null, null]}
+{"A": 11, "B": 71, "C": 59, "status": "excluded", "how": ["R"]}
+{"A": 11, "B": 73, "C": 43, "status": "open", "how": [null, null, null]}
+{"A": 11, "B": 76, "C": 43, "status": "excluded", "how": [null, null, "D"]}
+{"A": 11, "B": 78, "C": 59, "status": "excluded", "how": ["D"]}
+{"A": 11, "B": 79, "C": 95, "status": "excluded", "how": [null, "D"]}
+{"A": 11, "B": 85, "C": 6, "status": "open", "how": [null, null, null]}
+{"A": 11, "B": 85, "C": 41, "status": "open", "how": [null, null, null]}
+{"A": 11, "B": 85, "C": 61, "status": "open", "how": [null, null, null]}
+{"A": 11, "B": 86, "C": 59, "status": "excluded", "how": ["D"]}
+{"A": 11, "B": 89, "C": 25, "status": "excluded", "how": [null, "R"]}
+{"A": 11, "B": 94, "C": 43, "status": "excluded", "how": [null, "D"]}
+{"A": 11, "B": 97, "C": 27, "status": "excluded", "how": [null, "D"]}
+{"A": 11, "B": 97, "C": 49, "status": "excluded", "how": ["R"]}
+{"A": 11, "B": 98, "C": 43, "status": "excluded", "how": [null, null, "D"]}
+{"A": 12, "B": 19, "C": 67, "status": "excluded", "how": [null, "D"]}
+{"A": 12, "B": 23, "C": 71, "status": "excluded", "how": ["R"]}
+{"A": 12, "B": 31, "C": 79, "status": "excluded", "how": [null, "R"]}
+{"A": 12, "B": 41, "C": 89, "status": "excluded", "how": ["R"]}
+{"A": 12, "B": 49, "C": 97, "status": "excluded", "how": [null, "D"]}
+{"A": 12, "B": 53, "C": 5, "status": "open", "how": [null, null, null]}
+{"A": 12, "B": 61, "C": 13, "status": "excluded", "how": ["D"]}
+{"A": 12, "B": 65, "C": 17, "status": "open", "how": [null, null, null]}
+{"A": 12, "B": 73, "C": 25, "status": "open", "how": [null, null, null]}
+{"A": 12, "B": 85, "C": 37, "status": "excluded", "how": ["D"]}
+{"A": 12, "B": 89, "C": 41, "status": "open", "how": [null, null, null]}
+{"A": 13, "B": 14, "C": 61, "status": "excluded", "how": ["R"]}
+{"A": 13, "B": 19, "C": 2, "status": "open", "how": [null, null, null]}
+{"A": 13, "B": 19, "C": 31, "status": "open", "how": [null, null, null]}
+{"A": 13, "B": 19, "C": 67, "status": "open", "how": [null, null, null]}
+{"A": 13, "B": 19, "C": 71, "status": "open", "how": [null, null, null]}
+{"A": 13, "B": 19, "C": 97, "status": "open", "how": [null, null, null]}
+{"A": 13, "B": 23, "C": 77, "status": "excluded", "how": [null, "R"]}
+{"A": 13, "B": 27, "C": 61, "status": "open", "how": [null, null, null]}
+{"A": 13, "B": 35, "C": 3, "status": "open", "how": [null, null, null]}
+{"A": 13, "B": 35, "C": 68, "status": "open", "how": [null, null, null]}
+{"A": 13, "B": 41, "C": 93, "status": "open", "how": [null, null, null]}
+{"A": 13, "B": 51, "C": 4, "status": "open", "how": [null, null, null]}
+{"A": 13, "B": 59, "C": 11, "status": "excluded", "how": [null, "R"]}
+{"A": 13, "B": 66, "C": 61, "status": "excluded", "how": [null, "R"]}
+{"A": 13, "B": 67, "C": 2, "status": "open", "how": [null, null, null]}
+{"A": 13, "B": 67, "C": 5, "status": "open", "how": [null, null, null]}
+{"A": 13, "B": 67, "C": 28, "status": "excluded", "how": [null, "R"]}
+{"A": 13, "B": 67, "C": 31, "status": "open", "how": [null, null, null]}
+{"A": 13, "B": 67, "C": 44, "status": "open", "how": [null, null, null]}
+{"A": 13, "B": 67, "C": 70, "status": "open", "how": [null, null, null]}
+{"A": 13, "B": 67, "C": 97, "status": "open", "how": [null, null, null]}
+{"A": 13, "B": 71, "C": 93, "status": "excluded", "how": ["D"]}
+{"A": 13, "B": 75, "C": 43, "status": "open", "how": [null, null, null]}
+{"A": 13, "B": 83, "C": 2, "status": "open", "how": [null, null, null]}
+{"A": 13, "B": 83, "C": 6, "status": "open", "how": [null, null, null]}
+{"A": 13, "B": 83, "C": 18, "status": "open", "how": [null, null, null]}
+{"A": 13, "B": 83, "C": 19, "status": "open", "how": [null, null, null]}
+{"A": 13, "B": 83, "C": 54, "status": "open", "how": [null, null, null]}
+{"A": 13, "B": 83, "C": 57, "status": "open", "how": [null, null, null]}
+{"A": 13, "B": 83, "C": 58, "status": "open", "how": [null, null, null]}
+{"A": 13, "B": 83, "C": 67, "status": "excluded", "how": ["R"]}
+{"A": 13, "B": 83, "C": 71, "status": "open", "how": [null, null, null]}
+{"A": 13, "B": 83, "C": 97, "status": "excluded", "how": ["R"]}
+{"A": 13, "B": 94, "C": 29, "status": "excluded", "how": ["R"]}
+{"A": 13, "B": 99, "C": 7, "status": "open", "how": [null, null, null]}
+{"A": 13, "B": 99, "C": 46, "status": "excluded", "how": ["D"]}
+{"A": 13, "B": 99, "C": 73, "status": "open", "how": [null, null, null]}
+{"A": 13, "B": 99, "C": 76, "status": "excluded", "how": [null, "R"]}
+{"A": 14, "B": 17, "C": 97, "status": "excluded", "how": ["R"]}
+{"A": 14, "B": 19, "C": 3, "status": "open", "how": [null, null, null]}
+{"A": 14, "B": 25, "C": 9, "status": "excluded", "how": ["R"]}
+{"A": 14, "B": 27, "C": 59, "status": "excluded", "how": [null, "R"]}
+{"A": 14, "B": 31, "C": 47, "status": "excluded", "how": ["D"]}
+{"A": 14, "B": 43, "C": 11, "status": "excluded", "how": ["D"]}
+{"A": 14, "B": 61, "C": 45, "status": "open", "how": [null, null, null]}
+{"A": 14, "B": 71, "C": 23, "status": "excluded", "how": ["D"]}
+{"A": 14, "B": 75, "C": 59, "status": "excluded", "how": [null, "R"]}
+{"A": 14, "B": 83, "C": 19, "status": "excluded", "how": [null, "R"]}
+{"A": 14, "B": 95, "C": 79, "status": "excluded", "how": [null, null, "D"]}
+{"A": 14, "B": 97, "C": 17, "status": "excluded", "how": ["R"]}
+{"A": 15, "B": 17, "C": 2, "status": "open", "how": [null, null, null]}
+{"A": 15, "B": 17, "C": 77, "status": "open", "how": [null, null, null]}
+{"A": 15, "B": 19, "C": 79, "status": "excluded", "how": ["R"]}
+{"A": 15, "B": 49, "C": 4, "status": "open", "how": [null, null, null]}
+{"A": 15, "B": 49, "C": 79, "status": "open", "how": [null, null, null]}
+{"A": 15, "B": 76, "C": 31, "status": "excluded", "how": ["D"]}
+{"A": 15, "B": 97, "C": 7, "status": "open", "how": [null, null, null]}
+{"A": 15, "B": 97, "C": 37, "status": "open", "how": [null, null, null]}
+{"A": 15, "B": 97, "C": 82, "status": "open", "how": [null, null, null]}
+{"A": 17, "B": 19, "C": 83, "status": "excluded", "how": [null, "D"]}
+{"A": 17, "B": 20, "C": 97, "status": "open", "how": [null, null, null]}
+{"A": 17, "B": 23, "C": 7, "status": "open", "how": [null, null, null]}
+{"A": 17, "B": 27, "C": 11, "status": "open", "how": [null, null, null]}
+{"A": 17, "B": 31, "C": 3, "status": "open", "how": [null, null, null]}
+{"A": 17, "B": 31, "C": 12, "status": "excluded", "how": [null, "R"]}
+{"A": 17, "B": 31, "C": 22, "status": "open", "how": [null, null, null]}
+{"A": 17, "B": 31, "C": 37, "status": "excluded", "how": [null, "R"]}
+{"A": 17, "B": 31, "C": 46, "status": "excluded", "how": ["R"]}
+{"A": 17, "B": 31, "C": 54, "status": "excluded", "how": ["R"]}
+{"A": 17, "B": 31, "C": 88, "status": "open", "how": [null, null, null]}
+{"A": 17, "B": 31, "C": 99, "status": "excluded", "how": [null, "R"]}
+{"A": 17, "B": 38, "C": 1, "status": "open", "how": [null, null, null]}
+{"A": 17, "B": 43, "C": 49, "status": "open", "how": [null, null, null]}
+{"A": 17, "B": 43, "C": 59, "status": "excluded", "how": ["R"]}
+{"A": 17, "B": 47, "C": 1, "status": "excluded", "how": [null, "D"]}
+{"A": 17, "B": 47, "C": 4, "status": "open", "how": [null, null, null]}
+{"A": 17, "B": 47, "C": 89, "status": "open", "how": [null, null, null]}
+{"A": 17, "B": 56, "C": 97, "status": "excluded", "how": [null, "D"]}
+{"A": 17, "B": 63, "C": 5, "status": "open", "how": [null, null, null]}
+{"A": 17, "B": 63, "C": 20, "status": "open", "how": [null, null, null]}
+{"A": 17, "B": 67, "C": 1, "status": "excluded", "how": [null, "R"]}
+{"A": 17, "B": 67, "C": 33, "status": "excluded", "how": [null, null, "R"]}
+{"A": 17, "B": 79, "C": 6, "status": "open", "how": [null, null, null]}
+{"A": 17, "B": 79, "C": 7, "status": "excluded", "how": [null, "R"]}
+{"A": 17, "B": 79, "C": 24, "status": "excluded", "how": [null, null, "R"]}
+{"A": 17, "B": 79, "C": 27, "status": "open", "how": [null, null, null]}
+{"A": 17, "B": 79, "C": 28, "status": "excluded", "how": [null, null, "R"]}
+{"A": 17, "B": 79, "C": 57, "status": "excluded", "how": [null, "R"]}
+{"A": 17, "B": 79, "C": 61, "status": "open", "how": [null, null, null]}
+{"A": 17, "B": 79, "C": 78, "status": "excluded", "how": ["R"]}
+{"A": 17, "B": 79, "C": 91, "status": "open", "how": [null, null, null]}
+{"A": 17, "B": 86, "C": 1, "status": "excluded", "how": ["R"]}
+{"A": 17, "B": 93, "C": 77, "status": "excluded", "how": [null, "D"]}
+{"A": 17, "B": 95, "C": 7, "status": "open", "how": [null, null, null]}
+{"A": 17, "B": 95, "C": 62, "status": "excluded", "how": ["R"]}
+{"A": 17, "B": 95, "C": 92, "status": "open", "how": [null, null, null]}
+{"A": 18, "B": 19, "C": 67, "status": "excluded", "how": ["R"]}
+{"A": 18, "B": 23, "C": 71, "status": "excluded", "how": [null, "D"]}
+{"A": 18, "B": 47, "C": 95, "status": "excluded", "how": [null, "D"]}
+{"A": 18, "B": 49, "C": 1, "status": "excluded", "how": ["R"]}
+{"A": 18, "B": 59, "C": 11, "status": "excluded", "how": ["R"]}
+{"A": 18, "B": 77, "C": 29, "status": "excluded", "how": [null, "R"]}
+{"A": 18, "B": 79, "C": 31, "status": "excluded", "how": ["R"]}
+{"A": 18, "B": 97, "C": 49, "status": "excluded", "how": ["D"]}
+{"A": 19, "B": 20, "C": 99, "status": "open", "how": [null, null, null]}
+{"A": 19, "B": 23, "C": 7, "status": "excluded", "how": [null, "R"]}
+{"A": 19, "B": 23, "C": 83, "status": "excluded", "how": ["R"]}
+{"A": 19, "B": 23, "C": 99, "status": "excluded", "how": ["R"]}
+{"A": 19, "B": 26, "C": 83, "status": "open", "how": [null, null, null]}
+{"A": 19, "B": 27, "C": 67, "status": "excluded", "how": [null, null, "R"]}
+{"A": 19, "B": 28, "C": 83, "status": "excluded", "how": [null, "R"]}
+{"A": 19, "B": 29, "C": 2, "status": "excluded", "how": [null, null, "R"]}
+{"A": 19, "B": 29, "C": 3, "status": "open", "how": [null, null, null]}
+{"A": 19, "B": 29, "C": 14, "status": "open", "how": [null, null, null]}
+{"A": 19, "B": 29, "C": 21, "status": "excluded", "how": ["D"]}
+{"A": 19, "B": 29, "C": 31, "status": "open", "how": [null, null, null]}
+{"A": 19, "B": 29, "C": 46, "status": "excluded", "how": ["R"]}
+{"A": 19, "B": 29, "C": 69, "status": "excluded", "how": ["D"]}
+{"A": 19, "B": 29, "C": 72, "status": "excluded", "how": [null, "D"]}
+{"A": 19, "B": 29, "C": 79, "status": "open", "how": [null, null, null]}
+{"A": 19, "B": 29, "C": 89, "status": "excluded", "how": ["R"]}
+{"A": 19, "B": 29, "C": 98, "status": "open", "how": [null, null, null]}
+{"A": 19, "B": 31, "C": 67, "status": "excluded", "how": ["R"]}
+{"A": 19, "B": 41, "C": 67, "status": "open", "how": [null, null, null]}
+{"A": 19, "B": 44, "C": 83, "status": "excluded", "how": ["R"]}
+{"A": 19, "B": 45, "C": 4, "status": "open", "how": [null, null, null]}
+{"A": 19, "B": 46, "C": 67, "status": "open", "how": [null, null, null]}
+{"A": 19, "B": 47, "C": 99, "status": "excluded", "how": ["R"]}
+{"A": 19, "B": 49, "C": 17, "status": "excluded", "how": [null, "R"]}
+{"A": 19, "B": 49, "C": 83, "status": "excluded", "how": ["R"]}
+{"A": 19, "B": 52, "C": 67, "status": "excluded", "how": ["R"]}
+{"A": 19, "B": 53, "C": 3, "status": "excluded", "how": [null, "R"]}
+{"A": 19, "B": 56, "C": 3, "status": "open", "how": [null, null, null]}
+{"A": 19, "B": 59, "C": 3, "status": "open", "how": [null, null, null]}
+{"A": 19, "B": 59, "C": 27, "status": "excluded", "how": [null, "R"]}
+{"A": 19, "B": 59, "C": 51, "status": "excluded", "how": [null, null, "R"]}
+{"A": 19, "B": 61, "C": 4, "status": "excluded", "how": [null, null, "R"]}
+{"A": 19, "B": 61, "C": 5, "status": "open", "how": [null, null, null]}
+{"A": 19, "B": 61, "C": 100, "status": "open", "how": [null, null, null]}
+{"A": 19, "B": 68, "C": 83, "status": "excluded", "how": ["D"]}
+{"A": 19, "B": 69, "C": 37, "status": "excluded", "how": ["R"]}
+{"A": 19, "B": 69, "C": 67, "status": "excluded", "how": [null, "R"]}
+{"A": 19, "B": 71, "C": 3, "status": "excluded", "how": ["R"]}
+{"A": 19, "B": 72, "C": 67, "status": "excluded", "how": ["D"]}
+{"A": 19, "B": 77, "C": 6, "status": "open", "how": [null, null, null]}
+{"A": 19, "B": 77, "C": 17, "status": "excluded", "how": ["R"]}
+{"A": 19, "B": 77, "C": 24, "status": "open", "how": [null, null, null]}
+{"A": 19, "B": 77, "C": 54, "status": "excluded", "how": [null, "D"]}
+{"A": 19, "B": 77, "C": 61, "status": "open", "how": [null, null, null]}
+{"A": 19, "B": 77, "C": 62, "status": "excluded", "how": [null, "D"]}
+{"A": 19, "B": 77, "C": 68, "status": "excluded", "how": ["R"]}
+{"A": 19, "B": 77, "C": 83, "status": "excluded", "how": [null, "R"]}
+{"A": 19, "B": 78, "C": 67, "status": "excluded", "how": [null, "D"]}
+{"A": 19, "B": 79, "C": 31, "status": "excluded", "how": ["R"]}
+{"A": 19, "B": 79, "C": 67, "status": "excluded", "how": [null, "R"]}
+{"A": 19, "B": 86, "C": 3, "status": "excluded", "how": ["D"]}
+{"A": 19, "B": 92, "C": 83, "status": "excluded", "how": [null, "R"]}
+{"A": 19, "B": 92, "C": 99, "status": "excluded", "how": [null, null, "D"]}
+{"A": 19, "B": 93, "C": 1, "status": "excluded", "how": ["R"]}
+{"A": 19, "B": 93, "C": 4, "status": "excluded", "how": ["R"]}
+{"A": 19, "B": 93, "C": 7, "status": "open", "how": [null, null, null]}
+{"A": 19, "B": 93, "C": 28, "status": "excluded", "how": [null, "D"]}
+{"A": 19, "B": 93, "C": 49, "status": "excluded", "how": ["R"]}
+{"A": 19, "B": 94, "C": 67, "status": "excluded", "how": [null, "D"]}
+{"A": 19, "B": 97, "C": 67, "status": "open", "how": [null, null, null]}
+{"A": 19, "B": 98, "C": 3, "status": "excluded", "how": [null, "R"]}
+{"A": 20, "B": 97, "C": 17, "status": "excluded", "how": [null, "D"]}
+{"A": 21, "B": 43, "C": 1, "status": "excluded", "how": [null, null, "R"]}
+{"A": 21, "B": 43, "C": 4, "status": "open", "how": [null, null, null]}
+{"A": 21, "B": 43, "C": 67, "status": "excluded", "how": ["R"]}
+{"A": 21, "B": 43, "C": 79, "status": "open", "how": [null, null, null]}
+{"A": 21, "B": 46, "C": 37, "status": "excluded", "how": [null, "D"]}
+{"A": 21, "B": 59, "C": 5, "status": "open", "how": [null, null, null]}
+{"A": 21, "B": 59, "C": 20, "status": "excluded", "how": [null, "D"]}
+{"A": 21, "B": 59, "C": 62, "status": "excluded", "how": ["R"]}
+{"A": 21, "B": 71, "C": 23, "status": "excluded", "how": [null, null, "D"]}
+{"A": 21, "B": 89, "C": 5, "status": "open", "how": [null, null, null]}
+{"A": 21, "B": 92, "C": 53, "status": "excluded", "how": ["R"]}
+{"A": 22, "B": 47, "C": 31, "status": "excluded", "how": [null, "R"]}
+{"A": 22, "B": 49, "C": 1, "status": "open", "how": [null, null, null]}
+{"A": 22, "B": 53, "C": 5, "status": "open", "how": [null, null, null]}
+{"A": 22, "B": 59, "C": 27, "status": "excluded", "how": ["D"]}
+{"A": 22, "B": 63, "C": 79, "status": "excluded", "how": ["R"]}
+{"A": 22, "B": 69, "C": 37, "status": "excluded", "how": ["R"]}
+{"A": 22, "B": 71, "C": 23, "status": "excluded", "how": [null, "R"]}
+{"A": 22, "B": 83, "C": 19, "status": "excluded", "how": ["D"]}
+{"A": 22, "B": 83, "C": 35, "status": "excluded", "how": ["D"]}
+{"A": 22, "B": 97, "C": 1, "status": "open", "how": [null, null, null]}
+{"A": 23, "B": 24, "C": 71, "status": "excluded", "how": [null, "D"]}
+{"A": 23, "B": 25, "C": 3, "status": "open", "how": [null, null, null]}
+{"A": 23, "B": 25, "C": 8, "status": "open", "how": [null, null, null]}
+{"A": 23, "B": 25, "C": 18, "status": "excluded", "how": [null, "R"]}
+{"A": 23, "B": 25, "C": 73, "status": "open", "how": [null, null, null]}
+{"A": 23, "B": 25, "C": 93, "status": "excluded", "how": ["R"]}
+{"A": 23, "B": 27, "C": 59, "status": "excluded", "how": ["R"]}
+{"A": 23, "B": 27, "C": 71, "status": "excluded", "how": [null, null, "D"]}
+{"A": 23, "B": 34, "C": 7, "status": "open", "how": [null, null, null]}
+{"A": 23, "B": 36, "C": 71, "status": "excluded", "how": ["D"]}
+{"A": 23, "B": 37, "C": 5, "status": "open", "how": [null, null, null]}
+{"A": 23, "B": 38, "C": 7, "status": "open", "how": [null, null, null]}
+{"A": 23, "B": 41, "C": 1, "status": "open", "how": [null, null, null]}
+{"A": 23, "B": 41, "C": 4, "status": "open", "how": [null, null, null]}
+{"A": 23, "B": 41, "C": 31, "status": "excluded", "how": ["D"]}
+{"A": 23, "B": 41, "C": 59, "status": "excluded", "how": [null, "D"]}
+{"A": 23, "B": 41, "C": 98, "status": "excluded", "how": ["D"]}
+{"A": 23, "B": 43, "C": 11, "status": "excluded", "how": ["R"]}
+{"A": 23, "B": 47, "C": 31, "status": "excluded", "how": [null, "R"]}
+{"A": 23, "B": 49, "C": 1, "status": "open", "how": [null, null, null]}
+{"A": 23, "B": 49, "C": 71, "status": "excluded", "how": ["R"]}
+{"A": 23, "B": 54, "C": 71, "status": "excluded", "how": ["D"]}
+{"A": 23, "B": 57, "C": 5, "status": "open", "how": [null, null, null]}
+{"A": 23, "B": 57, "C": 11, "status": "open", "how": [null, null, null]}
+{"A": 23, "B": 57, "C": 17, "status": "open", "how": [null, null, null]}
+{"A": 23, "B": 57, "C": 20, "status": "excluded", "how": [null, "D"]}
+{"A": 23, "B": 57, "C": 44, "status": "excluded", "how": [null, "D"]}
+{"A": 23, "B": 57, "C": 68, "status": "excluded", "how": [null, "R"]}
+{"A": 23, "B": 57, "C": 74, "status": "excluded", "how": [null, "D"]}
+{"A": 23, "B": 57, "C": 83, "status": "excluded", "how": [null, "D"]}
+{"A": 23, "B": 61, "C": 7, "status": "open", "how": [null, null, null]}
+{"A": 23, "B": 62, "C": 55, "status": "excluded", "how": [null, "D"]}
+{"A": 23, "B": 67, "C": 19, "status": "open", "how": [null, null, null]}
+{"A": 23, "B": 67, "C": 83, "status": "excluded", "how": ["R"]}
+{"A": 23, "B": 68, "C": 7, "status": "open", "how": [null, null, null]}
+{"A": 23, "B": 72, "C": 71, "status": "excluded", "how": [null, "R"]}
+{"A": 23, "B": 73, "C": 3, "status": "excluded", "how": ["D"]}
+{"A": 23, "B": 73, "C": 6, "status": "open", "how": [null, null, null]}
+{"A": 23, "B": 73, "C": 12, "status": "excluded", "how": ["D"]}
+{"A": 23, "B": 73, "C": 24, "status": "excluded", "how": [null, "D"]}
+{"A": 23, "B": 73, "C": 27, "status": "excluded", "how": ["D"]}
+{"A": 23, "B": 73, "C": 49, "status": "excluded", "how": [null, "R"]}
+{"A": 23, "B": 73, "C": 54, "status": "excluded", "how": [null, "D"]}
+{"A": 23, "B": 73, "C": 98, "status": "excluded", "how": ["D"]}
+{"A": 23, "B": 76, "C": 7, "status": "excluded", "how": ["R"]}
+{"A": 23, "B": 77, "C": 71, "status": "open", "how": [null, null, null]}
+{"A": 23, "B": 83, "C": 7, "status": "excluded", "how": ["R"]}
+{"A": 23, "B": 89, "C": 7, "status": "open", "how": [null, null, null]}
+{"A": 23, "B": 89, "C": 14, "status": "excluded", "how": ["R"]}
+{"A": 23, "B": 89, "C": 28, "status": "excluded", "how": [null, "R"]}
+{"A": 23, "B": 89, "C": 43, "status": "open", "how": [null, null, null]}
+{"A": 23, "B": 89, "C": 56, "status": "excluded", "how": ["R"]}
+{"A": 23, "B": 89, "C": 61, "status": "open", "how": [null, null, null]}
+{"A": 23, "B": 89, "C": 83, "status": "open", "how": [null, null, null]}
+{"A": 23, "B": 89, "C": 86, "status": "excluded", "how": ["R"]}
+{"A": 23, "B": 91, "C": 43, "status": "open", "how": [null, null, null]}
+{"A": 23, "B": 93, "C": 29, "status": "open", "how": [null, null, null]}
+{"A": 23, "B": 94, "C": 39, "status": "excluded", "how": ["D"]}
+{"A": 23, "B": 98, "C": 71, "status": "excluded", "how": ["R"]}
+{"A": 24, "B": 31, "C": 79, "status": "excluded", "how": [null, null, "D"]}
+{"A": 24, "B": 59, "C": 11, "status": "excluded", "how": [null, "D"]}
+{"A": 24, "B": 67, "C": 19, "status": "excluded", "how": ["R"]}
+{"A": 24, "B": 97, "C": 1, "status": "excluded", "how": [null, null, "D"]}
+{"A": 25, "B": 31, "C": 41, "status": "open", "how": [null, null, null]}
+{"A": 25, "B": 38, "C": 73, "status": "open", "how": [null, null, null]}
+{"A": 25, "B": 39, "C": 4, "status": "open", "how": [null, null, null]}
+{"A": 25, "B": 44, "C": 9, "status": "open", "how": [null, null, null]}
+{"A": 25, "B": 44, "C": 89, "status": "excluded", "how": ["R"]}
+{"A": 25, "B": 59, "C": 9, "status": "open", "how": [null, null, null]}
+{"A": 25, "B": 71, "C": 1, "status": "excluded", "how": [null, "R"]}
+{"A": 25, "B": 71, "C": 6, "status": "open", "how": [null, null, null]}
+{"A": 25, "B": 71, "C": 36, "status": "excluded", "how": [null, null, "R"]}
+{"A": 25, "B": 71, "C": 76, "status": "excluded", "how": [null, "D"]}
+{"A": 25, "B": 71, "C": 86, "status": "excluded", "how": ["R"]}
+{"A": 25, "B": 83, "C": 3, "status": "open", "how": [null, null, null]}
+{"A": 25, "B": 86, "C": 41, "status": "excluded", "how": [null, "D"]}
+{"A": 25, "B": 87, "C": 7, "status": "open", "how": [null, null, null]}
+{"A": 25, "B": 87, "C": 52, "status": "open", "how": [null, null, null]}
+{"A": 26, "B": 49, "C": 17, "status": "open", "how": [null, null, null]}
+{"A": 26, "B": 63, "C": 47, "status": "excluded", "how": ["R"]}
+{"A": 26, "B": 67, "C": 19, "status": "open", "how": [null, null, null]}
+{"A": 26, "B": 67, "C": 83, "status": "open", "how": [null, null, null]}
+{"A": 27, "B": 31, "C": 43, "status": "excluded", "how": ["R"]}
+{"A": 27, "B": 31, "C": 79, "status": "excluded", "how": [null, "R"]}
+{"A": 27, "B": 37, "C": 4, "status": "open", "how": [null, null, null]}
+{"A": 27, "B": 37, "C": 28, "status": "excluded", "how": ["D"]}
+{"A": 27, "B": 37, "C": 67, "status": "excluded", "how": ["R"]}
+{"A": 27, "B": 38, "C": 59, "status": "excluded", "how": [null, "D"]}
+{"A": 27, "B": 43, "C": 91, "status": "open", "how": [null, null, null]}
+{"A": 27, "B": 44, "C": 59, "status": "excluded", "how": [null, null, "D"]}
+{"A": 27, "B": 47, "C": 59, "status": "excluded", "how": ["R"]}
+{"A": 27, "B": 49, "C": 97, "status": "excluded", "how": [null, "R"]}
+{"A": 27, "B": 53, "C": 5, "status": "open", "how": [null, null, null]}
+{"A": 27, "B": 53, "C": 8, "status": "excluded", "how": [null, "R"]}
+{"A": 27, "B": 53, "C": 14, "status": "excluded", "how": ["R"]}
+{"A": 27, "B": 53, "C": 23, "status": "open", "how": [null, null, null]}
+{"A": 27, "B": 53, "C": 50, "status": "excluded", "how": [null, null, "D"]}
+{"A": 27, "B": 53, "C": 71, "status": "open", "how": [null, null, null]}
+{"A": 27, "B": 53, "C": 74, "status": "excluded", "how": [null, null, "R"]}
+{"A": 27, "B": 53, "C": 86, "status": "open", "how": [null, null, null]}
+{"A": 27, "B": 56, "C": 59, "status": "excluded", "how": [null, "D"]}
+{"A": 27, "B": 62, "C": 11, "status": "excluded", "how": [null, "D"]}
+{"A": 27, "B": 67, "C": 43, "status": "excluded", "how": ["D"]}
+{"A": 27, "B": 68, "C": 11, "status": "open", "how": [null, null, null]}
+{"A": 27, "B": 73, "C": 25, "status": "excluded", "how": [null, "R"]}
+{"A": 27, "B": 74, "C": 11, "status": "open", "how": [null, null, null]}
+{"A": 27, "B": 77, "C": 59, "status": "open", "how": [null, null, null]}
+{"A": 27, "B": 79, "C": 43, "status": "excluded", "how": ["R"]}
+{"A": 27, "B": 83, "C": 11, "status": "open", "how": [null, null, null]}
+{"A": 27, "B": 83, "C": 59, "status": "excluded", "how": [null, null, "R"]}
+{"A": 27, "B": 85, "C": 7, "status": "open", "how": [null, null, null]}
+{"A": 27, "B": 88, "C": 91, "status": "excluded", "how": [null, "D"]}
+{"A": 27, "B": 89, "C": 59, "status": "open", "how": [null, null, null]}
+{"A": 27, "B": 92, "C": 59, "status": "excluded", "how": ["R"]}
+{"A": 27, "B": 98, "C": 59, "status": "excluded", "how": ["R"]}
+{"A": 28, "B": 29, "C": 93, "status": "excluded", "how": ["R"]}
+{"A": 28, "B": 31, "C": 47, "status": "excluded", "how": [null, "D"]}
+{"A": 28, "B": 41, "C": 89, "status": "open", "how": [null, null, null]}
+{"A": 28, "B": 57, "C": 25, "status": "excluded", "how": [null, "D"]}
+{"A": 28, "B": 59, "C": 27, "status": "excluded", "how": [null, "R"]}
+{"A": 28, "B": 71, "C": 23, "status": "excluded", "how": ["D"]}
+{"A": 28, "B": 83, "C": 3, "status": "open", "how": [null, null, null]}
+{"A": 28, "B": 89, "C": 41, "status": "excluded", "how": ["D"]}
+{"A": 29, "B": 31, "C": 77, "status": "excluded", "how": [null, "R"]}
+{"A": 29, "B": 31, "C": 79, "status": "open", "how": [null, null, null]}
+{"A": 29, "B": 35, "C": 4, "status": "open", "how": [null, null, null]}
+{"A": 29, "B": 38, "C": 13, "status": "excluded", "how": [null, "D"]}
+{"A": 29, "B": 49, "C": 1, "status": "excluded", "how": ["R"]}
+{"A": 29, "B": 51, "C": 5, "status": "open", "how": [null, null, null]}
+{"A": 29, "B": 51, "C": 71, "status": "open", "how": [null, null, null]}
+{"A": 29, "B": 62, "C": 13, "status": "excluded", "how": [null, "D"]}
+{"A": 29, "B": 67, "C": 4, "status": "open", "how": [null, null, null]}
+{"A": 29, "B": 67, "C": 6, "status": "open", "how": [null, null, null]}
+{"A": 29, "B": 67, "C": 9, "status": "excluded", "how": [null, "R"]}
+{"A": 29, "B": 67, "C": 22, "status": "excluded", "how": ["R"]}
+{"A": 29, "B": 67, "C": 33, "status": "excluded", "how": [null, "R"]}
+{"A": 29, "B": 67, "C": 62, "status": "excluded", "how": ["R"]}
+{"A": 29, "B": 67, "C": 71, "status": "excluded", "how": ["D"]}
+{"A": 29, "B": 67, "C": 86, "status": "excluded", "how": ["R"]}
+{"A": 29, "B": 67, "C": 92, "status": "open", "how": [null, null, null]}
+{"A": 29, "B": 67, "C": 93, "status": "open", "how": [null, null, null]}
+{"A": 29, "B": 69, "C": 77, "status": "excluded", "how": [null, "R"]}
+{"A": 29, "B": 79, "C": 61, "status": "open", "how": [null, null, null]}
+{"A": 29, "B": 83, "C": 1, "status": "excluded", "how": ["R"]}
+{"A": 29, "B": 83, "C": 7, "status": "open", "how": [null, null, null]}
+{"A": 29, "B": 83, "C": 23, "status": "excluded", "how": ["D"]}
+{"A": 29, "B": 83, "C": 49, "status": "excluded", "how": ["R"]}
+{"A": 29, "B": 83, "C": 59, "status": "open", "how": [null, null, null]}
+{"A": 29, "B": 83, "C": 94, "status": "excluded", "how": ["R"]}
+{"A": 29, "B": 99, "C": 8, "status": "open", "how": [null, null, null]}
+{"A": 29, "B": 99, "C": 68, "status": "excluded", "how": [null, null, "D"]}
+{"A": 31, "B": 33, "C": 1, "status": "open", "how": [null, null, null]}
+{"A": 31, "B": 33, "C": 4, "status": "open", "how": [null, null, null]}
+{"A": 31, "B": 33, "C": 67, "status": "excluded", "how": ["D"]}
+{"A": 31, "B": 43, "C": 11, "status": "excluded", "how": [null, null, "R"]}
+{"A": 31, "B": 43, "C": 79, "status": "excluded", "how": [null, "R"]}
+{"A": 31, "B": 44, "C": 15, "status": "excluded", "how": [null, "R"]}
+{"A": 31, "B": 49, "C": 5, "status": "open", "how": [null, null, null]}
+{"A": 31, "B": 49, "C": 10, "status": "open", "how": [null, null, null]}
+{"A": 31, "B": 49, "C": 19, "status": "excluded", "how": ["R"]}
+{"A": 31, "B": 49, "C": 20, "status": "open", "how": [null, null, null]}
+{"A": 31, "B": 49, "C": 38, "status": "excluded", "how": ["D"]}
+{"A": 31, "B": 49, "C": 40, "status": "excluded", "how": [null, null, "R"]}
+{"A": 31, "B": 49, "C": 47, "status": "excluded", "how": ["D"]}
+{"A": 31, "B": 49, "C": 59, "status": "excluded", "how": ["R"]}
+{"A": 31, "B": 49, "C": 76, "status": "excluded", "how": ["R"]}
+{"A": 31, "B": 49, "C": 94, "status": "excluded", "how": ["D"]}
+{"A": 31, "B": 49, "C": 97, "status": "excluded", "how": ["R"]}
+{"A": 31, "B": 53, "C": 79, "status": "open", "how": [null, null, null]}
+{"A": 31, "B": 54, "C": 79, "status": "excluded", "how": [null, "D"]}
+{"A": 31, "B": 56, "C": 47, "status": "excluded", "how": ["R"]}
+{"A": 31, "B": 57, "C": 79, "status": "excluded", "how": ["D"]}
+{"A": 31, "B": 58, "C": 79, "status": "open", "how": [null, null, null]}
+{"A": 31, "B": 59, "C": 47, "status": "excluded", "how": ["R"]}
+{"A": 31, "B": 65, "C": 6, "status": "open", "how": [null, null, null]}
+{"A": 31, "B": 71, "C": 7, "status": "open", "how": [null, null, null]}
+{"A": 31, "B": 71, "C": 47, "status": "excluded", "how": [null, "D"]}
+{"A": 31, "B": 71, "C": 63, "status": "excluded", "how": [null, "R"]}
+{"A": 31, "B": 74, "C": 15, "status": "open", "how": [null, null, null]}
+{"A": 31, "B": 83, "C": 3, "status": "excluded", "how": [null, "R"]}
+{"A": 31, "B": 83, "C": 99, "status": "open", "how": [null, null, null]}
+{"A": 31, "B": 86, "C": 79, "status": "excluded", "how": [null, "D"]}
+{"A": 31, "B": 89, "C": 15, "status": "excluded", "how": [null, "R"]}
+{"A": 31, "B": 97, "C": 2, "status": "excluded", "how": [null, "D"]}
+{"A": 31, "B": 97, "C": 8, "status": "open", "how": [null, null, null]}
+{"A": 31, "B": 97, "C": 94, "status": "excluded", "how": ["R"]}
+{"A": 31, "B": 98, "C": 47, "status": "excluded", "how": ["R"]}
+{"A": 33, "B": 34, "C": 1, "status": "excluded", "how": ["R"]}
+{"A": 33, "B": 35, "C": 83, "status": "open", "how": [null, null, null]}
+{"A": 33, "B": 37, "C": 1, "status": "open", "how": [null, null, null]}
+{"A": 33, "B": 37, "C": 49, "status": "excluded", "how": [null, "R"]}
+{"A": 33, "B": 47, "C": 5, "status": "open", "how": [null, null, null]}
+{"A": 33, "B": 47, "C": 20, "status": "excluded", "how": [null, "R"]}
+{"A": 33, "B": 47, "C": 23, "status": "excluded", "how": [null, "R"]}
+{"A": 33, "B": 47, "C": 38, "status": "excluded", "how": [null, null, "D"]}
+{"A": 33, "B": 47, "C": 86, "status": "excluded", "how": ["R"]}
+{"A": 33, "B": 47, "C": 92, "status": "excluded", "how": [null, null, "D"]}
+{"A": 33, "B": 67, "C": 1, "status": "excluded", "how": [null, null, "R"]}
+{"A": 33, "B": 67, "C": 49, "status": "excluded", "how": [null, null, "D"]}
+{"A": 33, "B": 71, "C": 23, "status": "excluded", "how": ["D"]}
+{"A": 33, "B": 79, "C": 7, "status": "open", "how": [null, null, null]}
+{"A": 33, "B": 79, "C": 28, "status": "excluded", "how": [null, null, "R"]}
+{"A": 33, "B": 79, "C": 43, "status": "excluded", "how": [null, null, "D"]}
+{"A": 33, "B": 79, "C": 94, "status": "excluded", "how": ["R"]}
+{"A": 33, "B": 95, "C": 8, "status": "open", "how": [null, null, null]}
+{"A": 33, "B": 95, "C": 98, "status": "excluded", "how": [null, null, "D"]}
+{"A": 33, "B": 97, "C": 1, "status": "open", "how": [null, null, null]}
+{"A": 33, "B": 98, "C": 17, "status": "excluded", "how": [null, "R"]}
+{"A": 34, "B": 59, "C": 43, "status": "excluded", "how": ["D"]}
+{"A": 34, "B": 63, "C": 31, "status": "excluded", "how": [null, "R"]}
+{"A": 34, "B": 71, "C": 39, "status": "excluded", "how": [null, "R"]}
+{"A": 34, "B": 83, "C": 19, "status": "excluded", "how": [null, "D"]}
+{"A": 34, "B": 95, "C": 79, "status": "excluded", "how": [null, "R"]}
+{"A": 35, "B": 38, "C": 83, "status": "excluded", "how": [null, "D"]}
+{"A": 35, "B": 59, "C": 19, "status": "open", "how": [null, null, null]}
+{"A": 35, "B": 61, "C": 6, "status": "open", "how": [null, null, null]}
+{"A": 35, "B": 61, "C": 31, "status": "open", "how": [null, null, null]}
+{"A": 35, "B": 73, "C": 3, "status": "open", "how": [null, null, null]}
+{"A": 35, "B": 89, "C": 19, "status": "open", "how": [null, null, null]}
+{"A": 35, "B": 93, "C": 8, "status": "open", "how": [null, null, null]}
+{"A": 35, "B": 94, "C": 19, "status": "open", "how": [null, null, null]}
+{"A": 36, "B": 49, "C": 1, "status": "open", "how": [null, null, null]}
+{"A": 36, "B": 67, "C": 19, "status": "excluded", "how": ["R"]}
+{"A": 36, "B": 79, "C": 31, "status": "open", "how": [null, null, null]}
+{"A": 36, "B": 91, "C": 43, "status": "excluded", "how": ["R"]}
+{"A": 36, "B": 97, "C": 1, "status": "excluded", "how": ["R"]}
+{"A": 37, "B": 43, "C": 5, "status": "open", "how": [null, null, null]}
+{"A": 37, "B": 43, "C": 8, "status": "excluded", "how": [null, null, "R"]}
+{"A": 37, "B": 43, "C": 19, "status": "excluded", "how": ["R"]}
+{"A": 37, "B": 43, "C": 22, "status": "excluded", "how": ["R"]}
+{"A": 37, "B": 43, "C": 50, "status": "excluded", "how": [null, null, "D"]}
+{"A": 37, "B": 44, "C": 53, "status": "excluded", "how": ["D"]}
+{"A": 37, "B": 46, "C": 53, "status": "open", "how": [null, null, null]}
+{"A": 37, "B": 47, "C": 53, "status": "excluded", "how": [null, "D"]}
+{"A": 37, "B": 47, "C": 63, "status": "excluded", "how": ["D"]}
+{"A": 37, "B": 49, "C": 1, "status": "excluded", "how": ["R"]}
+{"A": 37, "B": 49, "C": 53, "status": "excluded", "how": ["R"]}
+{"A": 37, "B": 59, "C": 6, "status": "open", "how": [null, null, null]}
+{"A": 37, "B": 59, "C": 8, "status": "excluded", "how": [null, null, "R"]}
+{"A": 37, "B": 59, "C": 23, "status": "open", "how": [null, null, null]}
+{"A": 37, "B": 59, "C": 42, "status": "excluded", "how": ["D"]}
+{"A": 37, "B": 59, "C": 43, "status": "excluded", "how": ["R"]}
+{"A": 37, "B": 59, "C": 54, "status": "excluded", "how": [null, "R"]}
+{"A": 37, "B": 59, "C": 56, "status": "excluded", "how": ["R"]}
+{"A": 37, "B": 59, "C": 72, "status": "excluded", "how": [null, "R"]}
+{"A": 37, "B": 59, "C": 82, "status": "excluded", "how": [null, "R"]}
+{"A": 37, "B": 59, "C": 93, "status": "excluded", "how": [null, "R"]}
+{"A": 37, "B": 59, "C": 97, "status": "open", "how": [null, null, null]}
+{"A": 37, "B": 61, "C": 29, "status": "excluded", "how": ["R"]}
+{"A": 37, "B": 62, "C": 21, "status": "excluded", "how": [null, "D"]}
+{"A": 37, "B": 75, "C": 7, "status": "open", "how": [null, null, null]}
+{"A": 37, "B": 91, "C": 8, "status": "open", "how": [null, null, null]}
+{"A": 37, "B": 93, "C": 13, "status": "open", "how": [null, null, null]}
+{"A": 37, "B": 99, "C": 67, "status": "excluded", "how": ["D"]}
+{"A": 38, "B": 39, "C": 23, "status": "excluded", "how": [null, "R"]}
+{"A": 38, "B": 43, "C": 11, "status": "excluded", "how": ["D"]}
+{"A": 38, "B": 55, "C": 23, "status": "excluded", "how": [null, "R"]}
+{"A": 38, "B": 63, "C": 47, "status": "excluded", "how": ["R"]}
+{"A": 38, "B": 67, "C": 3, "status": "excluded", "how": [null, "R"]}
+{"A": 38, "B": 67, "C": 51, "status": "excluded", "how": ["D"]}
+{"A": 38, "B": 69, "C": 53, "status": "excluded", "how": [null, "D"]}
+{"A": 38, "B": 79, "C": 31, "status": "excluded", "how": ["D"]}
+{"A": 39, "B": 41, "C": 2, "status": "open", "how": [null, null, null]}
+{"A": 39, "B": 41, "C": 5, "status": "open", "how": [null, null, null]}
+{"A": 39, "B": 56, "C": 23, "status": "open", "how": [null, null, null]}
+{"A": 39, "B": 59, "C": 11, "status": "excluded", "how": [null, "R"]}
+{"A": 39, "B": 67, "C": 19, "status": "excluded", "how": [null, null, "R"]}
+{"A": 39, "B": 73, "C": 7, "status": "open", "how": [null, null, null]}
+{"A": 39, "B": 73, "C": 34, "status": "open", "how": [null, null, null]}
+{"A": 39, "B": 76, "C": 7, "status": "open", "how": [null, null, null]}
+{"A": 39, "B": 83, "C": 71, "status": "excluded", "how": [null, "R"]}
+{"A": 39, "B": 89, "C": 8, "status": "open", "how": [null, null, null]}
+{"A": 39, "B": 89, "C": 11, "status": "excluded", "how": [null, "R"]}
+{"A": 40, "B": 83, "C": 3, "status": "open", "how": [null, null, null]}
+{"A": 40, "B": 89, "C": 9, "status": "open", "how": [null, null, null]}
+{"A": 40, "B": 99, "C": 19, "status": "open", "how": [null, null, null]}
+{"A": 41, "B": 43, "C": 9, "status": "open", "how": [null, null, null]}
+{"A": 41, "B": 46, "C": 9, "status": "excluded", "how": ["R"]}
+{"A": 41, "B": 49, "C": 33, "status": "open", "how": [null, null, null]}
+{"A": 41, "B": 55, "C": 6, "status": "open", "how": [null, null, null]}
+{"A": 41, "B": 55, "C": 76, "status": "open", "how": [null, null, null]}
+{"A": 41, "B": 59, "C": 25, "status": "excluded", "how": [null, "D"]}
+{"A": 41, "B": 63, "C": 47, "status": "excluded", "how": ["R"]}
+{"A": 41, "B": 67, "C": 99, "status": "excluded", "how": [null, null, "R"]}
+{"A": 41, "B": 71, "C": 7, "status": "open", "how": [null, null, null]}
+{"A": 41, "B": 71, "C": 11, "status": "open", "how": [null, null, null]}
+{"A": 41, "B": 71, "C": 28, "status": "excluded", "how": [null, "R"]}
+{"A": 41, "B": 71, "C": 44, "status": "excluded", "how": [null, "R"]}
+{"A": 41, "B": 71, "C": 53, "status": "open", "how": [null, null, null]}
+{"A": 41, "B": 71, "C": 94, "status": "open", "how": [null, null, null]}
+{"A": 41, "B": 73, "C": 9, "status": "open", "how": [null, null, null]}
+{"A": 41, "B": 74, "C": 73, "status": "excluded", "how": ["D"]}
+{"A": 41, "B": 75, "C": 11, "status": "open", "how": [null, null, null]}
+{"A": 41, "B": 77, "C": 61, "status": "excluded", "how": [null, "R"]}
+{"A": 41, "B": 77, "C": 73, "status": "excluded", "how": ["D"]}
+{"A": 41, "B": 87, "C": 8, "status": "open", "how": [null, null, null]}
+{"A": 41, "B": 99, "C": 35, "status": "excluded", "how": [null, null, "R"]}
+{"A": 42, "B": 71, "C": 23, "status": "excluded", "how": [null, "R"]}
+{"A": 43, "B": 47, "C": 11, "status": "excluded", "how": [null, "R"]}
+{"A": 43, "B": 47, "C": 15, "status": "excluded", "how": [null, "R"]}
+{"A": 43, "B": 47, "C": 31, "status": "excluded", "how": [null, "R"]}
+{"A": 43, "B": 49, "C": 1, "status": "excluded", "how": [null, "R"]}
+{"A": 43, "B": 49, "C": 11, "status": "excluded", "how": [null, null, "R"]}
+{"A": 43, "B": 51, "C": 19, "status": "open", "how": [null, null, null]}
+{"A": 43, "B": 53, "C": 4, "status": "excluded", "how": [null, null, "R"]}
+{"A": 43, "B": 53, "C": 6, "status": "open", "how": [null, null, null]}
+{"A": 43, "B": 53, "C": 9, "status": "open", "how": [null, null, null]}
+{"A": 43, "B": 53, "C": 11, "status": "open", "how": [null, null, null]}
+{"A": 43, "B": 53, "C": 17, "status": "excluded", "how": ["R"]}
+{"A": 43, "B": 53, "C": 38, "status": "excluded", "how": ["R"]}
+{"A": 43, "B": 53, "C": 52, "status": "excluded", "how": [null, "D"]}
+{"A": 43, "B": 53, "C": 57, "status": "excluded", "how": [null, "R"]}
+{"A": 43, "B": 53, "C": 59, "status": "excluded", "how": [null, "R"]}
+{"A": 43, "B": 53, "C": 78, "status": "excluded", "how": ["R"]}
+{"A": 43, "B": 56, "C": 11, "status": "excluded", "how": [null, "D"]}
+{"A": 43, "B": 57, "C": 25, "status": "open", "how": [null, null, null]}
+{"A": 43, "B": 58, "C": 11, "status": "excluded", "how": [null, "R"]}
+{"A": 43, "B": 59, "C": 11, "status": "excluded", "how": ["D"]}
+{"A": 43, "B": 62, "C": 27, "status": "excluded", "how": [null, "D"]}
+{"A": 43, "B": 62, "C": 75, "status": "excluded", "how": [null, null, "D"]}
+{"A": 43, "B": 67, "C": 11, "status": "excluded", "how": [null, null, "R"]}
+{"A": 43, "B": 68, "C": 59, "status": "excluded", "how": ["D"]}
+{"A": 43, "B": 69, "C": 7, "status": "open", "how": [null, null, null]}
+{"A": 43, "B": 69, "C": 19, "status": "excluded", "how": ["R"]}
+{"A": 43, "B": 69, "C": 22, "status": "open", "how": [null, null, null]}
+{"A": 43, "B": 69, "C": 28, "status": "excluded", "how": [null, "D"]}
+{"A": 43, "B": 69, "C": 37, "status": "excluded", "how": ["D"]}
+{"A": 43, "B": 69, "C": 76, "status": "excluded", "how": ["R"]}
+{"A": 43, "B": 69, "C": 88, "status": "open", "how": [null, null, null]}
+{"A": 43, "B": 71, "C": 27, "status": "excluded", "how": [null, null, "R"]}
+{"A": 43, "B": 74, "C": 59, "status": "open", "how": [null, null, null]}
+{"A": 43, "B": 79, "C": 47, "status": "excluded", "how": [null, "R"]}
+{"A": 43, "B": 79, "C": 59, "status": "excluded", "how": ["R"]}
+{"A": 43, "B": 83, "C": 67, "status": "excluded", "how": [null, "R"]}
+{"A": 43, "B": 85, "C": 8, "status": "open", "how": [null, null, null]}
+{"A": 43, "B": 92, "C": 11, "status": "excluded", "how": ["R"]}
+{"A": 43, "B": 93, "C": 61, "status": "excluded", "how": ["R"]}
+{"A": 43, "B": 94, "C": 91, "status": "excluded", "how": ["D"]}
+{"A": 43, "B": 97, "C": 1, "status": "excluded", "how": ["R"]}
+{"A": 44, "B": 47, "C": 31, "status": "excluded", "how": ["R"]}
+{"A": 44, "B": 49, "C": 1, "status": "excluded", "how": [null, "R"]}
+{"A": 44, "B": 59, "C": 91, "status": "excluded", "how": [null, "D"]}
+{"A": 44, "B": 67, "C": 3, "status": "excluded", "how": [null, "D"]}
+{"A": 44, "B": 71, "C": 23, "status": "open", "how": [null, null, null]}
+{"A": 44, "B": 75, "C": 59, "status": "excluded", "how": [null, "D"]}
+{"A": 44, "B": 97, "C": 49, "status": "open", "how": [null, null, null]}
+{"A": 45, "B": 67, "C": 7, "status": "open", "how": [null, null, null]}
+{"A": 45, "B": 67, "C": 97, "status": "open", "how": [null, null, null]}
+{"A": 45, "B": 76, "C": 61, "status": "excluded", "how": ["R"]}
+{"A": 45, "B": 83, "C": 8, "status": "open", "how": [null, null, null]}
+{"A": 46, "B": 47, "C": 31, "status": "excluded", "how": ["D"]}
+{"A": 46, "B": 49, "C": 1, "status": "excluded", "how": [null, null, "R"]}
+{"A": 46, "B": 59, "C": 27, "status": "excluded", "how": ["D"]}
+{"A": 46, "B": 59, "C": 75, "status": "excluded", "how": ["D"]}
+{"A": 46, "B": 63, "C": 79, "status": "excluded", "how": ["R"]}
+{"A": 46, "B": 71, "C": 39, "status": "excluded", "how": ["D"]}
+{"A": 46, "B": 83, "C": 19, "status": "excluded", "how": [null, "R"]}
+{"A": 46, "B": 83, "C": 67, "status": "excluded", "how": [null, "R"]}
+{"A": 46, "B": 91, "C": 11, "status": "excluded", "how": [null, null, "D"]}
+{"A": 46, "B": 93, "C": 13, "status": "excluded", "how": ["R"]}
+{"A": 46, "B": 95, "C": 31, "status": "excluded", "how": [null, "R"]}
+{"A": 46, "B": 99, "C": 19, "status": "open", "how": [null, null, null]}
+{"A": 47, "B": 49, "C": 3, "status": "excluded", "how": ["R"]}
+{"A": 47, "B": 49, "C": 6, "status": "open", "how": [null, null, null]}
+{"A": 47, "B": 49, "C": 12, "status": "excluded", "how": ["R"]}
+{"A": 47, "B": 49, "C": 24, "status": "excluded", "how": [null, "R"]}
+{"A": 47, "B": 49, "C": 27, "status": "excluded", "how": ["R"]}
+{"A": 47, "B": 49, "C": 54, "status": "open", "how": [null, null, null]}
+{"A": 47, "B": 49, "C": 59, "status": "excluded", "how": [null, null, "R"]}
+{"A": 47, "B": 49, "C": 61, "status": "excluded", "how": [null, "R"]}
+{"A": 47, "B": 49, "C": 83, "status": "excluded", "how": ["R"]}
+{"A": 47, "B": 49, "C": 89, "status": "open", "how": [null, null, null]}
+{"A": 47, "B": 53, "C": 95, "status": "open", "how": [null, null, null]}
+{"A": 47, "B": 58, "C": 15, "status": "excluded", "how": ["D"]}
+{"A": 47, "B": 65, "C": 7, "status": "open", "how": [null, null, null]}
+{"A": 47, "B": 65, "C": 37, "status": "open", "how": [null, null, null]}
+{"A": 47, "B": 67, "C": 19, "status": "excluded", "how": ["R"]}
+{"A": 47, "B": 71, "C": 7, "status": "excluded", "how": [null, "R"]}
+{"A": 47, "B": 73, "C": 15, "status": "open", "how": [null, null, null]}
+{"A": 47, "B": 73, "C": 31, "status": "excluded", "how": [null, "R"]}
+{"A": 47, "B": 77, "C": 31, "status": "excluded", "how": [null, "D"]}
+{"A": 47, "B": 79, "C": 63, "status": "excluded", "how": ["D"]}
+{"A": 47, "B": 83, "C": 79, "status": "excluded", "how": ["R"]}
+{"A": 47, "B": 86, "C": 31, "status": "excluded", "how": [null, null, "R"]}
+{"A": 47, "B": 88, "C": 15, "status": "excluded", "how": [null, "D"]}
+{"A": 47, "B": 88, "C": 31, "status": "excluded", "how": ["R"]}
+{"A": 47, "B": 89, "C": 79, "status": "excluded", "how": [null, "R"]}
+{"A": 47, "B": 92, "C": 31, "status": "excluded", "how": [null, "D"]}
+{"A": 47, "B": 97, "C": 1, "status": "excluded", "how": [null, "D"]}
+{"A": 47, "B": 97, "C": 4, "status": "excluded", "how": [null, "D"]}
+{"A": 47, "B": 97, "C": 6, "status": "excluded", "how": ["D"]}
+{"A": 47, "B": 97, "C": 9, "status": "open", "how": [null, null, null]}
+{"A": 47, "B": 97, "C": 24, "status": "excluded", "how": ["D"]}
+{"A": 47, "B": 97, "C": 36, "status": "excluded", "how": [null, null, "R"]}
+{"A": 47, "B": 97, "C": 54, "status": "excluded", "how": ["D"]}
+{"A": 47, "B": 97, "C": 61, "status": "excluded", "how": [null, null, "D"]}
+{"A": 49, "B": 53, "C": 1, "status": "open", "how": [null, null, null]}
+{"A": 49, "B": 57, "C": 1, "status": "open", "how": [null, null, null]}
+{"A": 49, "B": 58, "C": 1, "status": "open", "how": [null, null, null]}
+{"A": 49, "B": 59, "C": 17, "status": "excluded", "how": [null, null, "R"]}
+{"A": 49, "B": 59, "C": 27, "status": "open", "how": [null, null, null]}
+{"A": 49, "B": 62, "C": 33, "status": "excluded", "how": ["D"]}
+{"A": 49, "B": 66, "C": 97, "status": "excluded", "how": ["D"]}
+{"A": 49, "B": 67, "C": 1, "status": "excluded", "how": [null, null, "R"]}
+{"A": 49, "B": 71, "C": 1, "status": "excluded", "how": [null, "R"]}
+{"A": 49, "B": 72, "C": 1, "status": "open", "how": [null, null, null]}
+{"A": 49, "B": 74, "C": 1, "status": "open", "how": [null, null, null]}
+{"A": 49, "B": 76, "C": 17, "status": "open", "how": [null, null, null]}
+{"A": 49, "B": 79, "C": 1, "status": "excluded", "how": ["R"]}
+{"A": 49, "B": 79, "C": 2, "status": "open", "how": [null, null, null]}
+{"A": 49, "B": 79, "C": 4, "status": "excluded", "how": ["R"]}
+{"A": 49, "B": 79, "C": 8, "status": "open", "how": [null, null, null]}
+{"A": 49, "B": 79, "C": 11, "status": "excluded", "how": [null, "R"]}
+{"A": 49, "B": 79, "C": 22, "status": "excluded", "how": ["D"]}
+{"A": 49, "B": 79, "C": 23, "status": "excluded", "how": [null, "D"]}
+{"A": 49, "B": 79, "C": 44, "status": "excluded", "how": [null, "R"]}
+{"A": 49, "B": 79, "C": 46, "status": "excluded", "how": ["D"]}
+{"A": 49, "B": 79, "C": 67, "status": "excluded", "how": [null, "R"]}
+{"A": 49, "B": 79, "C": 88, "status": "excluded", "how": ["D"]}
+{"A": 49, "B": 79, "C": 92, "status": "excluded", "how": [null, "R"]}
+{"A": 49, "B": 83, "C": 3, "status": "excluded", "how": [null, "R"]}
+{"A": 49, "B": 83, "C": 17, "status": "open", "how": [null, null, null]}
+{"A": 49, "B": 83, "C": 33, "status": "excluded", "how": [null, null, "R"]}
+{"A": 49, "B": 86, "C": 1, "status": "open", "how": [null, null, null]}
+{"A": 49, "B": 88, "C": 1, "status": "excluded", "how": ["R"]}
+{"A": 49, "B": 92, "C": 1, "status": "excluded", "how": [null, null, "R"]}
+{"A": 49, "B": 93, "C": 1, "status": "excluded", "how": ["R"]}
+{"A": 49, "B": 94, "C": 17, "status": "excluded", "how": ["D"]}
+{"A": 49, "B": 94, "C": 97, "status": "excluded", "how": [null, "R"]}
+{"A": 49, "B": 95, "C": 4, "status": "open", "how": [null, null, null]}
+{"A": 49, "B": 95, "C": 9, "status": "open", "how": [null, null, null]}
+{"A": 49, "B": 95, "C": 44, "status": "excluded", "how": ["R"]}
+{"A": 49, "B": 95, "C": 74, "status": "excluded", "how": [null, "D"]}
+{"A": 49, "B": 95, "C": 99, "status": "excluded", "how": ["R"]}
+{"A": 49, "B": 99, "C": 1, "status": "open", "how": [null, null, null]}
+{"A": 49, "B": 99, "C": 67, "status": "excluded", "how": [null, "R"]}
+{"A": 50, "B": 91, "C": 11, "status": "open", "how": [null, null, null]}
+{"A": 51, "B": 61, "C": 7, "status": "open", "how": [null, null, null]}
+{"A": 51, "B": 61, "C": 79, "status": "open", "how": [null, null, null]}
+{"A": 51, "B": 61, "C": 91, "status": "open", "how": [null, null, null]}
+{"A": 51, "B": 77, "C": 2, "status": "excluded", "how": [null, "D"]}
+{"A": 51, "B": 77, "C": 8, "status": "open", "how": [null, null, null]}
+{"A": 51, "B": 89, "C": 35, "status": "excluded", "how": [null, "D"]}
+{"A": 52, "B": 59, "C": 11, "status": "open", "how": [null, null, null]}
+{"A": 52, "B": 83, "C": 19, "status": "open", "how": [null, null, null]}
+{"A": 52, "B": 83, "C": 67, "status": "excluded", "how": ["R"]}
+{"A": 53, "B": 59, "C": 4, "status": "excluded", "how": ["R"]}
+{"A": 53, "B": 59, "C": 7, "status": "open", "how": [null, null, null]}
+{"A": 53, "B": 59, "C": 17, "status": "open", "how": [null, null, null]}
+{"A": 53, "B": 59, "C": 62, "status": "excluded", "how": ["R"]}
+{"A": 53, "B": 62, "C": 37, "status": "excluded", "how": ["R"]}
+{"A": 53, "B": 67, "C": 5, "status": "excluded", "how": [null, "D"]}
+{"A": 53, "B": 71, "C": 23, "status": "open", "how": [null, null, null]}
+{"A": 53, "B": 75, "C": 8, "status": "open", "how": [null, null, null]}
+{"A": 53, "B": 75, "C": 23, "status": "excluded", "how": ["D"]}
+{"A": 53, "B": 76, "C": 21, "status": "excluded", "how": ["D"]}
+{"A": 53, "B": 83, "C": 19, "status": "excluded", "how": [null, null, "R"]}
+{"A": 53, "B": 87, "C": 23, "status": "open", "how": [null, null, null]}
+{"A": 53, "B": 91, "C": 9, "status": "open", "how": [null, null, null]}
+{"A": 53, "B": 91, "C": 29, "status": "open", "how": [null, null, null]}
+{"A": 53, "B": 93, "C": 29, "status": "excluded", "how": [null, null, "R"]}
+{"A": 53, "B": 97, "C": 49, "status": "open", "how": [null, null, null]}
+{"A": 54, "B": 59, "C": 11, "status": "excluded", "how": ["D"]}
+{"A": 54, "B": 67, "C": 19, "status": "excluded", "how": [null, "R"]}
+{"A": 54, "B": 97, "C": 1, "status": "excluded", "how": [null, "D"]}
+{"A": 55, "B": 57, "C": 7, "status": "open", "how": [null, null, null]}
+{"A": 55, "B": 72, "C": 7, "status": "open", "how": [null, null, null]}
+{"A": 55, "B": 73, "C": 8, "status": "open", "how": [null, null, null]}
+{"A": 55, "B": 86, "C": 71, "status": "excluded", "how": [null, "D"]}
+{"A": 55, "B": 89, "C": 9, "status": "open", "how": [null, null, null]}
+{"A": 55, "B": 89, "C": 34, "status": "open", "how": [null, null, null]}
+{"A": 55, "B": 89, "C": 69, "status": "excluded", "how": ["D"]}
+{"A": 56, "B": 61, "C": 13, "status": "excluded", "how": [null, "R"]}
+{"A": 56, "B": 69, "C": 5, "status": "excluded", "how": [null, null, "D"]}
+{"A": 56, "B": 71, "C": 23, "status": "excluded", "how": [null, "D"]}
+{"A": 56, "B": 79, "C": 15, "status": "excluded", "how": [null, null, "D"]}
+{"A": 56, "B": 83, "C": 19, "status": "excluded", "how": ["R"]}
+{"A": 56, "B": 97, "C": 17, "status": "excluded", "how": [null, "R"]}
+{"A": 57, "B": 59, "C": 41, "status": "excluded", "how": ["D"]}
+{"A": 57, "B": 71, "C": 2, "status": "excluded", "how": [null, "R"]}
+{"A": 57, "B": 71, "C": 8, "status": "open", "how": [null, null, null]}
+{"A": 57, "B": 71, "C": 86, "status": "excluded", "how": ["R"]}
+{"A": 57, "B": 83, "C": 35, "status": "excluded", "how": [null, null, "D"]}
+{"A": 57, "B": 86, "C": 41, "status": "excluded", "how": [null, "D"]}
+{"A": 58, "B": 61, "C": 77, "status": "open", "how": [null, null, null]}
+{"A": 58, "B": 75, "C": 43, "status": "excluded", "how": [null, null, "D"]}
+{"A": 59, "B": 61, "C": 11, "status": "excluded", "how": [null, null, "R"]}
+{"A": 59, "B": 61, "C": 43, "status": "excluded", "how": [null, null, "R"]}
+{"A": 59, "B": 67, "C": 83, "status": "excluded", "how": [null, "R"]}
+{"A": 59, "B": 67, "C": 91, "status": "excluded", "how": [null, null, "R"]}
+{"A": 59, "B": 69, "C": 2, "status": "open", "how": [null, null, null]}
+{"A": 59, "B": 69, "C": 8, "status": "open", "how": [null, null, null]}
+{"A": 59, "B": 69, "C": 47, "status": "excluded", "how": [null, "D"]}
+{"A": 59, "B": 71, "C": 7, "status": "excluded", "how": ["R"]}
+{"A": 59, "B": 72, "C": 11, "status": "excluded", "how": [null, null, "R"]}
+{"A": 59, "B": 76, "C": 27, "status": "excluded", "how": ["R"]}
+{"A": 59, "B": 76, "C": 75, "status": "excluded", "how": ["R"]}
+{"A": 59, "B": 79, "C": 27, "status": "excluded", "how": [null, "R"]}
+{"A": 59, "B": 79, "C": 63, "status": "excluded", "how": ["R"]}
+{"A": 59, "B": 83, "C": 11, "status": "excluded", "how": [null, null, "R"]}
+{"A": 59, "B": 85, "C": 9, "status": "open", "how": [null, null, null]}
+{"A": 59, "B": 85, "C": 19, "status": "open", "how": [null, null, null]}
+{"A": 59, "B": 85, "C": 49, "status": "excluded", "how": [null, null, "R"]}
+{"A": 59, "B": 85, "C": 94, "status": "excluded", "how": ["R"]}
+{"A": 59, "B": 88, "C": 27, "status": "excluded", "how": [null, "D"]}
+{"A": 59, "B": 94, "C": 27, "status": "excluded", "how": [null, "D"]}
+{"A": 59, "B": 95, "C": 79, "status": "excluded", "how": ["R"]}
+{"A": 61, "B": 62, "C": 13, "status": "open", "how": [null, null, null]}
+{"A": 61, "B": 67, "C": 8, "status": "open", "how": [null, null, null]}
+{"A": 61, "B": 67, "C": 11, "status": "excluded", "how": ["R"]}
+{"A": 61, "B": 67, "C": 28, "status": "excluded", "how": [null, "R"]}
+{"A": 61, "B": 67, "C": 31, "status": "open", "how": [null, null, null]}
+{"A": 61, "B": 67, "C": 38, "status": "excluded", "how": ["R"]}
+{"A": 61, "B": 67, "C": 43, "status": "excluded", "how": ["R"]}
+{"A": 61, "B": 67, "C": 98, "status": "excluded", "how": [null, null, "R"]}
+{"A": 61, "B": 77, "C": 13, "status": "open", "how": [null, null, null]}
+{"A": 61, "B": 83, "C": 1, "status": "excluded", "how": [null, "R"]}
+{"A": 61, "B": 83, "C": 9, "status": "open", "how": [null, null, null]}
+{"A": 61, "B": 83, "C": 12, "status": "excluded", "how": ["R"]}
+{"A": 61, "B": 83, "C": 86, "status": "excluded", "how": ["R"]}
+{"A": 61, "B": 86, "C": 77, "status": "excluded", "how": ["R"]}
+{"A": 61, "B": 99, "C": 10, "status": "open", "how": [null, null, null]}
+{"A": 61, "B": 99, "C": 28, "status": "excluded", "how": ["R"]}
+{"A": 61, "B": 99, "C": 43, "status": "excluded", "how": [null, "R"]}
+{"A": 62, "B": 63, "C": 47, "status": "excluded", "how": [null, "D"]}
+{"A": 62, "B": 67, "C": 19, "status": "excluded", "how": ["D"]}
+{"A": 62, "B": 71, "C": 7, "status": "excluded", "how": ["D"]}
+{"A": 62, "B": 87, "C": 71, "status": "excluded", "how": [null, "R"]}
+{"A": 62, "B": 95, "C": 47, "status": "excluded", "how": ["D"]}
+{"A": 62, "B": 97, "C": 1, "status": "excluded", "how": [null, "D"]}
+{"A": 62, "B": 97, "C": 33, "status": "excluded", "how": ["R"]}
+{"A": 62, "B": 99, "C": 83, "status": "excluded", "how": ["R"]}
+{"A": 63, "B": 65, "C": 8, "status": "open", "how": [null, null, null]}
+{"A": 63, "B": 67, "C": 79, "status": "excluded", "how": ["D"]}
+{"A": 63, "B": 71, "C": 23, "status": "open", "how": [null, null, null]}
+{"A": 63, "B": 88, "C": 79, "status": "excluded", "how": ["D"]}
+{"A": 63, "B": 97, "C": 10, "status": "open", "how": [null, null, null]}
+{"A": 63, "B": 97, "C": 34, "status": "excluded", "how": ["R"]}
+{"A": 63, "B": 97, "C": 40, "status": "excluded", "how": [null, "D"]}
+{"A": 63, "B": 97, "C": 55, "status": "excluded", "how": [null, "R"]}
+{"A": 63, "B": 97, "C": 82, "status": "excluded", "how": [null, "R"]}
+{"A": 65, "B": 79, "C": 9, "status": "open", "how": [null, null, null]}
+{"A": 65, "B": 82, "C": 17, "status": "open", "how": [null, null, null]}
+{"A": 66, "B": 71, "C": 23, "status": "excluded", "how": [null, "R"]}
+{"A": 67, "B": 68, "C": 35, "status": "open", "how": [null, null, null]}
+{"A": 67, "B": 71, "C": 23, "status": "excluded", "how": [null, "R"]}
+{"A": 67, "B": 73, "C": 19, "status": "excluded", "how": ["R"]}
+{"A": 67, "B": 73, "C": 25, "status": "excluded", "how": [null, null, "R"]}
+{"A": 67, "B": 73, "C": 35, "status": "open", "how": [null, null, null]}
+{"A": 67, "B": 74, "C": 3, "status": "excluded", "how": [null, "R"]}
+{"A": 67, "B": 74, "C": 99, "status": "open", "how": [null, null, null]}
+{"A": 67, "B": 77, "C": 1, "status": "excluded", "how": [null, "R"]}
+{"A": 67, "B": 77, "C": 4, "status": "excluded", "how": [null, "R"]}
+{"A": 67, "B": 77, "C": 9, "status": "open", "how": [null, null, null]}
+{"A": 67, "B": 77, "C": 23, "status": "excluded", "how": ["D"]}
+{"A": 67, "B": 77, "C": 36, "status": "excluded", "how": [null, "R"]}
+{"A": 67, "B": 77, "C": 71, "status": "excluded", "how": ["D"]}
+{"A": 67, "B": 77, "C": 86, "status": "excluded", "how": [null, null, "R"]}
+{"A": 67, "B": 77, "C": 92, "status": "excluded", "how": ["D"]}
+{"A": 67, "B": 77, "C": 93, "status": "excluded", "how": [null, "D"]}
+{"A": 67, "B": 79, "C": 31, "status": "excluded", "how": [null, "D"]}
+{"A": 67, "B": 82, "C": 19, "status": "open", "how": [null, null, null]}
+{"A": 67, "B": 83, "C": 19, "status": "open", "how": [null, null, null]}
+{"A": 67, "B": 83, "C": 35, "status": "excluded", "how": ["D"]}
+{"A": 67, "B": 86, "C": 83, "status": "excluded", "how": ["D"]}
+{"A": 67, "B": 92, "C": 19, "status": "open", "how": [null, null, null]}
+{"A": 67, "B": 92, "C": 83, "status": "excluded", "how": [null, "R"]}
+{"A": 67, "B": 93, "C": 1, "status": "excluded", "how": ["R"]}
+{"A": 67, "B": 93, "C": 4, "status": "excluded", "how": ["R"]}
+{"A": 67, "B": 93, "C": 10, "status": "open", "how": [null, null, null]}
+{"A": 67, "B": 93, "C": 19, "status": "excluded", "how": [null, "R"]}
+{"A": 67, "B": 93, "C": 25, "status": "excluded", "how": ["R"]}
+{"A": 67, "B": 93, "C": 40, "status": "excluded", "how": [null, "R"]}
+{"A": 67, "B": 93, "C": 76, "status": "excluded", "how": [null, "R"]}
+{"A": 67, "B": 93, "C": 100, "status": "excluded", "how": ["R"]}
+{"A": 67, "B": 98, "C": 51, "status": "excluded", "how": [null, "R"]}
+{"A": 67, "B": 98, "C": 99, "status": "excluded", "how": ["R"]}
+{"A": 68, "B": 91, "C": 27, "status": "open", "how": [null, null, null]}
+{"A": 68, "B": 93, "C": 77, "status": "excluded", "how": ["D"]}
+{"A": 69, "B": 79, "C": 37, "status": "excluded", "how": [null, "R"]}
+{"A": 69, "B": 86, "C": 5, "status": "excluded", "how": [null, "D"]}
+{"A": 69, "B": 91, "C": 10, "status": "open", "how": [null, null, null]}
+{"A": 69, "B": 97, "C": 37, "status": "excluded", "how": [null, "D"]}
+{"A": 70, "B": 83, "C": 3, "status": "excluded", "how": [null, null, "D"]}
+{"A": 71, "B": 73, "C": 1, "status": "excluded", "how": [null, null, "R"]}
+{"A": 71, "B": 73, "C": 2, "status": "excluded", "how": ["D"]}
+{"A": 71, "B": 73, "C": 4, "status": "excluded", "how": [null, "R"]}
+{"A": 71, "B": 73, "C": 8, "status": "excluded", "how": ["D"]}
+{"A": 71, "B": 73, "C": 9, "status": "open", "how": [null, null, null]}
+{"A": 71, "B": 73, "C": 18, "status": "excluded", "how": ["D"]}
+{"A": 71, "B": 73, "C": 36, "status": "excluded", "how": [null, null, "R"]}
+{"A": 71, "B": 73, "C": 37, "status": "excluded", "how": [null, null, "D"]}
+{"A": 71, "B": 73, "C": 57, "status": "excluded", "how": ["D"]}
+{"A": 71, "B": 73, "C": 72, "status": "excluded", "how": ["D"]}
+{"A": 71, "B": 73, "C": 74, "status": "excluded", "how": ["D"]}
+{"A": 71, "B": 73, "C": 77, "status": "excluded", "how": ["R"]}
+{"A": 71, "B": 73, "C": 91, "status": "open", "how": [null, null, null]}
+{"A": 71, "B": 79, "C": 15, "status": "open", "how": [null, null, null]}
+{"A": 71, "B": 82, "C": 7, "status": "excluded", "how": ["D"]}
+{"A": 71, "B": 83, "C": 19, "status": "excluded", "how": [null, "D"]}
+{"A": 71, "B": 84, "C": 23, "status": "excluded", "how": [null, "D"]}
+{"A": 71, "B": 88, "C": 23, "status": "excluded", "how": [null, "D"]}
+{"A": 71, "B": 89, "C": 5, "status": "excluded", "how": ["R"]}
+{"A": 71, "B": 89, "C": 10, "status": "open", "how": [null, null, null]}
+{"A": 71, "B": 89, "C": 20, "status": "excluded", "how": ["R"]}
+{"A": 71, "B": 89, "C": 40, "status": "excluded", "how": [null, null, "D"]}
+{"A": 71, "B": 89, "C": 49, "status": "excluded", "how": [null, "R"]}
+{"A": 71, "B": 89, "C": 79, "status": "excluded", "how": ["D"]}
+{"A": 71, "B": 89, "C": 98, "status": "excluded", "how": ["D"]}
+{"A": 71, "B": 94, "C": 7, "status": "excluded", "how": [null, "D"]}
+{"A": 71, "B": 94, "C": 55, "status": "open", "how": [null, null, null]}
+{"A": 71, "B": 97, "C": 7, "status": "open", "how": [null, null, null]}
+{"A": 71, "B": 99, "C": 23, "status": "excluded", "how": ["D"]}
+{"A": 72, "B": 79, "C": 31, "status": "excluded", "how": [null, "R"]}
+{"A": 72, "B": 83, "C": 35, "status": "excluded", "how": [null, "R"]}
+{"A": 72, "B": 97, "C": 49, "status": "excluded", "how": [null, "R"]}
+{"A": 73, "B": 74, "C": 41, "status": "excluded", "how": [null, "R"]}
+{"A": 73, "B": 77, "C": 41, "status": "open", "how": [null, null, null]}
+{"A": 73, "B": 87, "C": 10, "status": "open", "how": [null, null, null]}
+{"A": 73, "B": 89, "C": 57, "status": "excluded", "how": ["R"]}
+{"A": 73, "B": 91, "C": 89, "status": "open", "how": [null, null, null]}
+{"A": 73, "B": 92, "C": 25, "status": "excluded", "how": ["D"]}
+{"A": 74, "B": 87, "C": 23, "status": "excluded", "how": ["D"]}
+{"A": 76, "B": 79, "C": 31, "status": "excluded", "how": ["D"]}
+{"A": 76, "B": 91, "C": 59, "status": "excluded", "how": ["R"]}
+{"A": 77, "B": 83, "C": 10, "status": "open", "how": [null, null, null]}
+{"A": 77, "B": 83, "C": 17, "status": "excluded", "how": [null, "R"]}
+{"A": 77, "B": 83, "C": 40, "status": "excluded", "how": [null, "D"]}
+{"A": 77, "B": 83, "C": 68, "status": "excluded", "how": [null, "R"]}
+{"A": 77, "B": 83, "C": 94, "status": "excluded", "how": ["R"]}
+{"A": 77, "B": 94, "C": 13, "status": "open", "how": [null, null, null]}
+{"A": 79, "B": 83, "C": 19, "status": "excluded", "how": [null, "R"]}
+{"A": 79, "B": 83, "C": 67, "status": "excluded", "how": [null, "R"]}
+{"A": 79, "B": 86, "C": 15, "status": "excluded", "how": ["D"]}
+{"A": 79, "B": 86, "C": 47, "status": "excluded", "how": [null, "D"]}
+{"A": 79, "B": 87, "C": 31, "status": "excluded", "how": [null, null, "R"]}
+{"A": 79, "B": 89, "C": 9, "status": "excluded", "how": ["R"]}
+{"A": 79, "B": 97, "C": 2, "status": "excluded", "how": ["D"]}
+{"A": 79, "B": 97, "C": 8, "status": "excluded", "how": ["D"]}
+{"A": 79, "B": 97, "C": 11, "status": "open", "how": [null, null, null]}
+{"A": 79, "B": 97, "C": 31, "status": "open", "how": [null, null, null]}
+{"A": 79, "B": 97, "C": 44, "status": "excluded", "how": [null, "D"]}
+{"A": 79, "B": 97, "C": 49, "status": "excluded", "how": ["D"]}
+{"A": 79, "B": 99, "C": 19, "status": "open", "how": [null, null, null]}
+{"A": 82, "B": 99, "C": 67, "status": "excluded", "how": ["R"]}
+{"A": 83, "B": 87, "C": 23, "status": "excluded", "how": ["R"]}
+{"A": 83, "B": 88, "C": 19, "status": "excluded", "how": [null, "D"]}
+{"A": 83, "B": 91, "C": 19, "status": "open", "how": [null, null, null]}
+{"A": 83, "B": 93, "C": 11, "status": "open", "how": [null, null, null]}
+{"A": 83, "B": 93, "C": 17, "status": "excluded", "how": ["R"]}
+{"A": 83, "B": 93, "C": 23, "status": "excluded", "how": ["D"]}
+{"A": 83, "B": 93, "C": 29, "status": "open", "how": [null, null, null]}
+{"A": 83, "B": 93, "C": 44, "status": "excluded", "how": [null, "R"]}
+{"A": 83, "B": 93, "C": 68, "status": "excluded", "how": ["R"]}
+{"A": 83, "B": 93, "C": 77, "status": "excluded", "how": ["D"]}
+{"A": 83, "B": 93, "C": 86, "status": "excluded", "how": ["R"]}
+{"A": 83, "B": 93, "C": 92, "status": "excluded", "how": ["D"]}
+{"A": 83, "B": 94, "C": 3, "status": "excluded", "how": [null, "D"]}
+{"A": 83, "B": 94, "C": 51, "status": "excluded", "how": [null, "D"]}
+{"A": 83, "B": 97, "C": 19, "status": "open", "how": [null, null, null]}
+{"A": 83, "B": 97, "C": 67, "status": "open", "how": [null, null, null]}
+{"A": 83, "B": 98, "C": 19, "status": "excluded", "how": ["R"]}
+{"A": 83, "B": 100, "C": 3, "status": "excluded", "how": [null, null, "R"]}
+{"A": 85, "B": 91, "C": 11, "status": "open", "how": [null, null, null]}
+{"A": 86, "B": 95, "C": 31, "status": "excluded", "how": [null, "R"]}
+{"A": 86, "B": 97, "C": 49, "status": "excluded", "how": [null, "R"]}
+{"A": 87, "B": 88, "C": 7, "status": "excluded", "how": [null, "D"]}
+{"A": 87, "B": 89, "C": 2, "status": "open", "how": [null, null, null]}
+{"A": 87, "B": 89, "C": 11, "status": "open", "how": [null, null, null]}
+{"A": 87, "B": 92, "C": 71, "status": "excluded", "how": ["D"]}
+{"A": 87, "B": 95, "C": 47, "status": "open", "how": [null, null, null]}
+{"A": 88, "B": 97, "C": 1, "status": "excluded", "how": [null, "R"]}
+{"A": 89, "B": 91, "C": 73, "status": "open", "how": [null, null, null]}
+{"A": 89, "B": 94, "C": 9, "status": "open", "how": [null, null, null]}
+{"A": 92, "B": 95, "C": 47, "status": "excluded", "how": [null, "D"]}
+{"A": 93, "B": 97, "C": 1, "status": "open", "how": [null, null, null]}
+{"A": 94, "B": 95, "C": 79, "status": "excluded", "how": [null, "R"]}
+{"A": 94, "B": 99, "C": 19, "status": "excluded", "how": ["R"]}
+{"A": 95, "B": 97, "C": 2, "status": "open", "how": [null, null, null]}
+{"A": 95, "B": 97, "C": 12, "status": "open", "how": [null, null, null]}
+{"A": 95, "B": 97, "C": 27, "status": "open", "how": [null, null, null]}
+{"A": 95, "B": 97, "C": 72, "status": "excluded", "how": [null, null, "R"]}
+{"A": 97, "B": 98, "C": 33, "status": "excluded", "how": ["D"]}
+{"A": 97, "B": 99, "C": 49, "status": "excluded", "how": [null, null, "R"]}

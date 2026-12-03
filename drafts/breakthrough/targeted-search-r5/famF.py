@@ -35,7 +35,7 @@ def five_powerful_cofactor(m, SP):
             if e < 5: return False
     return m == 1
 
-def search(T, log=None):
+def search(T, log=None, allreps=None, wfun=None):
     N = 2 * T * T
     PS = [p for p in primes_upto(iroot(N, 3) + 1) if p % 4 == 1]
     G = {p: gauss_prime(p) for p in PS}
@@ -48,6 +48,8 @@ def search(T, log=None):
             X, Y = min(x, y), max(x, y)
             if Y > T or X == 0: continue
             cnt[1] += 1
+            if allreps is not None: allreps.append((X, Y))
+            if wfun is not None: cnt.append(wfun(X, Y))
             v2 = (Y & -Y).bit_length() - 1
             if v2 < 4: continue
             m = Y >> v2; v5 = 0
@@ -73,6 +75,16 @@ def search(T, log=None):
     rec(0, 1, [(1, 0)], False)
     return sols, cnt
 
+def test(T=3000):
+    from math import gcd
+    def cubefull(n):
+        from sympy import factorint
+        return all(e >= 3 or (p == 5 and e >= 2) for p, e in factorint(n).items())
+    bf = sorted((X, Y) for Y in range(2, T+1) for X in range(1, Y) if gcd(X, Y) == 1 and (X + Y) % 2 and cubefull(X*X + Y*Y))
+    reps = []; search(T, allreps=reps)
+    assert sorted(reps) == bf, (len(reps), len(bf)); print('test ok', len(bf))
+
+if __name__ == '__main__' and sys.argv[1] == 'test': test(int(sys.argv[2])); sys.exit()
 if __name__ == '__main__':
     T = int(float(sys.argv[1])); t = time.time()
     sols, cnt = search(T)
