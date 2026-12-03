@@ -1,0 +1,1 @@
+n 14 pa 8 D2 0 k 6: member HP 14*t - 7, components HP [14*t - 7], radical HP 14*t - 7 | plane model degree 14 | singular locus HP 1, its radical HP 1 (0 => smooth, geometric genus = pa = 8; equal => reduced: tau = 1 at each point, ordinary nodes, delta = HP) | smooth GF(p)-point [2, 85, 75, 1] => absolutely irreducible

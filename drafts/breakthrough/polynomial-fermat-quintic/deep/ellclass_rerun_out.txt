@@ -1,0 +1,4 @@
+solutions over Q(zeta10) with e != 0: 60
+smooth genus-1 solutions (D1, D2 squarefree, coprime): 30
+distinct exact classes: 90  degrees (row sums): {4}
+exact classes among the 2250 candidates: 90
