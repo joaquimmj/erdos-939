@@ -41,13 +41,15 @@ def system(st, pat):
             else:
                 q,l=(fa,fb) if fa[0]=='q' else (fb,fa); sat*=l[1]**2-q[1]*l[1]+q[2]
     return R.ideal([c for c in F.list() if c!=0]+[1-g['w']*sat])
-pats = {}
-for f in glob.glob('/home/user/k6out/K6_part*.txt'):
-    for l in open(f):
+def load_pats(f):   # loc numbers are per part: read patterns only from the K6 file matching this MH file
+    pats = {}
+    for l in open(f.replace('MH_part', 'K6_part')):
         m = re.match(r'MODHARD (\(.*?\)\)) (\d+) (\d+) (.*)', l.strip())
         if m: pats[(m[1], m[2])] = (int(m[3]), m[4])
-done = set(l.split(' ', 1)[1].strip() for l in open(out)) if os.path.exists(out) else set()
+    return pats
+done = set(' '.join(l.split()[1:]).split(')) ')[0] + ')) ' + l.split(')) ', 1)[1].split()[0] for l in open(out)) if os.path.exists(out) else set()
 for f in ins:
+    pats = load_pats(f)
     for l in open(f):
         m = re.match(r'(TIMEOUT|STUCK) (\(.*\)\)) (\d+)', l.strip())
         if not m or f'{m[2]} {m[3]}' in done: continue
