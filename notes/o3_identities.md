@@ -169,6 +169,19 @@ La force brute ne suffit pas pour K = 6 ; il faut d'abord une réduction théori
 Structures 1–4 décidées modulo 2147483629 / 2147483587, la suite modulo 536870909 / 536870879 (premiers < 2^29 :
 Singular les traite nativement ; les grands fuyaient ~8 Ko par base de Gröbner). Par système : idéal complet ≤ 0,5 s,
 sinon mineurs 4×4 ≤ 2 s, sinon noté MODHARD (9 148 systèmes, surtout structures à 5–6 racines, degrés 13–18).
-Second passage en cours (`search/decide_modhard.py`, 300 s par système, sorties `results/kgen/MH_part*.txt`) :
-au 02/12 18 h, 1 458 exclus, 12 TIMEOUT, 9 STUCK, aucun non exclu. Même réserve modulaire que K = 5 avant la
-vérification exacte : il faudra une passe exacte sur Q pour une preuve.
+Les 9 148 lignes MODHARD sont 9 079 systèmes distincts (69 doublons identiques dans les fichiers K6_part).
+Second passage (`search/decide_modhard.py`, 15 s, idéal puis mineurs ; `results/kgen/MH_part*.txt`) : 4 874 exclus,
+4 183 TIMEOUT, 22 STUCK, aucun non exclu. Troisième passage sur les 4 205 restants (`search/decide_sp.py`, 60 s) :
+chaque paire de racines de même exposant devient (s, p) = (somme, produit), ce qui supprime l'échange r <-> r'
+(`results/kgen/SP_part*.txt`). Bilan au 03/12 : **8 126 exclus mod p, 951 TIMEOUT, 2 NOTONE**.
+Les 2 NOTONE sont la même identité sur Q(ω), vue dans deux cartes : la conique x²+y²+z²+xy+yz+zx = 0 sur
+x⁵+y⁵+z⁵ = (x+y+z)⁵ (`drafts/breakthrough/curves-on-quintic-surfaces/conic_k6.py`). Ce sont le système
+K6_part3 ((0,),(1,),(2,3),(4,5)) loc 2, témoin positif qui ne peut pas être exclu, et K6_part2 ((),(0,1),(2,3),(4,5))
+loc 1. Sur Q, la base de Gröbner du second contient p2² + p2 p3 + p3² avec p3 ≠ 0 (`search/notone_sp2_check.py`),
+donc aucun point rationnel. Le premier a des solutions sur Q̄ (idéal de dimension 0 sur Q) ; il est sur Q(ω) d'après
+conic_k6.py. Conclusion à énoncer « aucune identité de Price à K = 6 sur Q », jamais « sur C ».
+Bug corrigé le 03/12 : decide_sp.py lisait les motifs des quatre parties dans un même dictionnaire indexé par
+(structure, loc), alors que loc est propre à chaque partie ; 750 verdicts avaient été calculés sur le motif d'une autre
+partie. Le témoin positif, classé « exclu » à tort, l'a révélé ; les 750 systèmes ont été refaits.
+Réserves : modulo deux premiers seulement ; 951 TIMEOUT non décidés ; une passe exacte sur Q reste nécessaire pour
+une preuve.
