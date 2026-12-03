@@ -1,0 +1,2 @@
+t 200 a-roots [(37, 1)]
+p 211 kind A solutions 1

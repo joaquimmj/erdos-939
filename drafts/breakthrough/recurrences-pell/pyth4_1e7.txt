@@ -1,0 +1,8 @@
+L 10000000 #odd 2458 #even 5824
+pairs with m, n, m-n, m+n all ok: 1
+partial 2738 529 {5: 1, 313: 1, 4969: 1}
+done hits []
+
+real	0m1.256s
+user	0m0.804s
+sys	0m0.048s

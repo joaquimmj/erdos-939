@@ -1,0 +1,4 @@
+n 2 p 31 matrices 6210
+orbit representatives 64
+kernel dims {1: 7, 0: 57, 'genus0': 1, 'genus1': 2}
+HIT ((0, 0, 0, 0, 2), (0, 1, 1, 0, 0), (1, 0, 0, 1, 0), (1, 0, 0, 1, 0), (0, 1, 1, 0, 0)) 4*x^2*y^2 + 4*x^2*y + 2*x*y^2 + 4*x^2 + y^2 + 2*x + y + 1 0

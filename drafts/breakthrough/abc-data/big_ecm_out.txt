@@ -1,0 +1,5 @@
+PARI stack size set to 400000000 bytes, maximum size set to 400003072
+1.096 144 digits: no factorisation within 150 s
+1.0883 210 digits: no factorisation within 150 s
+1.0553 345 digits: no factorisation within 150 s
+1.0343 727 digits: no factorisation within 150 s

@@ -1,0 +1,29 @@
+PART 75 FAILED rc=0 skip=0
+PART 119 FAILED rc=0 skip=14002
+Traceback (most recent call last):
+  File "sage/misc/cachefunc.pyx", line 1991, in sage.misc.cachefunc.CachedMethodCaller.__call__
+    return cache[k]
+KeyError: (('libsingular:slimgb', None, None, False), ())
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/user/erdos-939/drafts/breakthrough/homotopy-k7/negsym.py", line 92, in <module>
+    alarm(MAXSEC); gb = I.groebner_basis('libsingular:slimgb'); cancel_alarm()
+                        ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "sage/misc/cachefunc.pyx", line 1996, in sage.misc.cachefunc.CachedMethodCaller.__call__
+    w = self._instance_call(*args, **kwds)
+  File "sage/misc/cachefunc.pyx", line 1872, in sage.misc.cachefunc.CachedMethodCaller._instance_call
+    return self.f(self._instance, *args, **kwds)
+  File "/home/user/sage-venv/lib/python3.13/site-packages/sage/rings/qqbar_decorators.py", line 100, in wrapper
+    return func(*args, **kwds)
+  File "/home/user/sage-venv/lib/python3.13/site-packages/sage/rings/polynomial/multi_polynomial_ideal.py", line 4780, in groebner_basis
+    gb = self._groebner_basis_libsingular(algorithm[len('libsingular:'):], deg_bound=deg_bound, mult_bound=mult_bound, prot=prot, *args, **kwds)
+  File "/home/user/sage-venv/lib/python3.13/site-packages/sage/libs/singular/standard_options.py", line 144, in wrapper
+    return func(*args, **kwds)
+  File "/home/user/sage-venv/lib/python3.13/site-packages/sage/rings/polynomial/multi_polynomial_ideal.py", line 570, in _groebner_basis_libsingular
+    S = slimgb_libsingular(self)
+  File "sage/rings/polynomial/multi_polynomial_ideal_libsingular.pyx", line 265, in sage.rings.polynomial.multi_polynomial_ideal_libsingular.slimgb_libsingular
+    sig_on()
+MemoryError: failed to allocate 5608 bytes
+PART 120 FAILED rc=1 skip=0

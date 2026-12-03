@@ -1,0 +1,14 @@
+PATTERN (0, 0, 0, 0) (5, 5) N 10 hits 0 [] 61s
+PATTERN (0, 0, 0, 0) (5, 6) N 11 hits 0 [] 71s
+PATTERN (0, 0, 0, 0) (6, 6) N 12 hits 0 [] 201s
+PATTERN (0, 0, 0, 0) (5, 7) N 12 hits 0 [] 214s
+PATTERN (0, 0, 0, 3) (5, 5) N 13 hits 0 [] 219s
+PATTERN (0, 0, 0, 3) (5, 6) N 14 hits 6 [(4, 39, 2), (11, 22, 21), (15, 2, 28), (27, 40, 14), (31, 20, 21), (38, 3, 40)] 226s
+PATTERN (0, 0, 0, 3) (6, 6) N 15 hits 0 [] 232s
+PATTERN (0, 0, 0, 3) (5, 7) N 15 hits 0 [] 238s
+PATTERN (0, 0, 0, 4) (5, 5) N 14 hits 0 [] 246s
+PATTERN (0, 0, 0, 4) (5, 6) N 15 hits 0 [] 254s
+PATTERN (0, 0, 0, 4) (6, 6) N 16 hits 0 [] 263s
+PATTERN (0, 0, 0, 4) (5, 7) N 16 hits 0 [] 272s
+PATTERN (0, 0, 3, 3) (5, 5) N 16 hits 0 [] 652s
+PATTERN (0, 3, 0, 3) (5, 5) N 16 hits 0 [] 1018s

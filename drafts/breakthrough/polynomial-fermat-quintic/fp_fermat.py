@@ -56,7 +56,9 @@ for i, r in enumerate(Q):
     # shortcut: only squarefree types (one of four terms is squarefree when the Wronskian bound is used; for k<=3, see NOTES)
 print('p', p, 'k', k, 'N', N, 'q1 types', {t: list(Q[i]) for t, i in reps.items()}, flush=True)
 sols = []
+TYPES = sys.argv[3].split(";") if len(sys.argv) > 3 else None
 for tp, i1 in reps.items():
+    if TYPES and str(tp).replace(" ", "") not in TYPES: continue
     for i2 in range(N):
         if i2 == i1: continue
         B, piv = rref(V[[i1, i2]])

@@ -1,0 +1,8 @@
+SURVIVOR 2 6 [((0, 0, 0, 0), (6,)), ((0, 0, 0, 0), (6,)), ((0, 0, 3, 3), ()), ((3, 3, 0, 0), ())] ((0,), (1,), (), ()) dim 0 [sg^2 + sg + 4/25, sg*l3 + 1/2*l3 + 12288/12578125*w - 4092/805, l3^2 + 131072/2515625*w - 46224/161, sg*w - 5328125/1024*sg + 1509375/16384*l3 + 1/2*w - 5328125/2048, l3*w + 12578125/768*sg - 296875/1024*l3 + 12578125/1536, w^2 - 703125/128*w - 1220703125/4194304]
+  K=2 d=6 done, 4 systems so far, 0s
+  K=2 d=8 done, 523 systems so far, 1s
+  K=2 d=9 done, 2575 systems so far, 4s
+  K=2 d=10 done, 12989 systems so far, 23s
+  K=2 d=11 done, 36274 systems so far, 76s
+  K=2 d=12 done, 141175 systems so far, 338s
+KILLED during d=13 (K=2 complete for d<=12)

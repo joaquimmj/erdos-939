@@ -1,0 +1,4 @@
+PROGRESS 3 2000 2s
+PROGRESS 3 4000 5s
+PROGRESS 3 6000 9s
+FINISHED R=5 K=8: 7588 systems, 0 survivors, 0 timeouts, 12s

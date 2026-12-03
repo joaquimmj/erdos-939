@@ -1,0 +1,8 @@
+PARI stack size set to 400000000 bytes, maximum size set to 400003072
+KMAX=10000000 AMAX=100000000 |K|=49 |A|=464 pairs=618
+pair 0 B=1 C=1 t=0s
+pair 50 B=32 C=729 t=368s
+pair 100 B=128 C=371293 t=746s
+pair 150 B=729 C=500000 t=989s
+pair 200 B=3125 C=31104 t=1158s
+pair 250 B=15625 C=69984 t=1288s

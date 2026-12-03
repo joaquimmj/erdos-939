@@ -1,0 +1,3 @@
+p = 0  dim = 0
+[b^2 + 1/2*m4, b*d + 1/2, d^2 - 1/2*m4 - 1/2, b*m4 + b + d, d*m4 - b, m4^2 + m4 + 1, a + b + d, c - m4, e + m4 + 1, m3 + m4 + 1, z - 64/531441]
+[Ideal (m3 + m4 + 1, e + m4 + 1, c - m4, a + b + d, m4^2 + m4 + 1, d*m4 - b, b*m4 + b + d, 2*d^2 - m4 - 1, 2*b*d + 1, 2*b^2 + m4) of Multivariate Polynomial Ring in a, b, c, d, e, m3, m4, z over Rational Field]

@@ -39,3 +39,34 @@ This is the K6 system `MODHARD ((), (0, 1), (2, 3), (4, 5)) 1 10 ((5, ()), (0, (
 (K6_part*, still pending in the MODHARD pass): it must NOT come out excluded. Not real (conic positive definite).
 Numerical pass over the pending K = 6 MODHARD systems of excess 3-4 (151 of the 4553 not yet excluded; S = 1000 starts):
 only two configs with solutions, both conic placements (out_K6mh_ex34.txt).
+
+## Session 2 (03/12/2026, container restarted: earlier chains were killed)
+### Solver calibration on the general (non-symmetric) set-up (`run.py`, `calrate.py`)
+- K = 4 general configs of excess 1 (gcfg_K4_ex1.txt, 14 configs): the sqrt(5) identity is found in all 6 configs that
+  contain it (out_gK4_cal.txt). 
+- K = 6 conic identity as a general config of excess 3 (gcfg_K6_conic_cal.txt): found, but the hit rate is only
+  ~0.4-0.6 % of random starts (4-6 per 1000, independent of the iteration count 150-500). So a numerical run with
+  S = 500 starts misses an isolated solution orbit with probability ~ e^-2 per config: the earlier numerical K = 7
+  general negatives (excess 2: 10 configs, S = 4000: 0 solutions; excess 3: 60 configs only) are evidence, not proof.
+
+### New exact slice: identities symmetric under t -> -t (`negsym.py`), the symmetry of Price's identity
+Terms permuted by t -> -t (sigma on terms, fixed-point-free pi on root labels, roots (z, -z)), relation F(-t) = eps F(t).
+Unknowns: one z per root pair (first = 1) and one lambda per term orbit: tiny systems, decided exactly over Q (Singular).
+Calibration: R = 3 finds (t+1)^3 - (t-1)^3 = 6t^2 + 2 and (t+1)^4 - (t-1)^4 = 8t^3 + 8t; R = 5, K = 4 finds the sqrt(5)
+identity (which is t -> -t symmetric). R = 5, K = 6: 68 535 systems, no survivor (consistent with the K = 6 classification).
+R = 5, K = 8: 2 548 128 systems (`neg8/`, chain_neg8.sh), see results below.
+
+### Exact K = 8 identity with the order-4 rotation t -> i t (`rot4.py`, `rot4_verify.py`, exact sympy expansion = 0)
+A rotation symmetry t -> zeta t of order n >= 3 needs n | K (shown before); for K = 8, n = 4, all four terms are
+A(i^j t) with the same a, b, so a = b = 0 and d = 10 by the Wronskian bound, A = (t-1)^5 (t-rho)^5, and some residue
+class of exponents mod 4 must have all coefficients 0. Exact: class 3 (t^3, t^7) vanishes iff rho = -1 (degenerate:
+A(-t) = A(t)) or rho^2 + 4 rho + 1 = 0. So
+      sum_{j=0..3} i^j A(i^j t) = 0,   A(t) = (t - 1)^5 (t + 2 - sqrt 3)^5        (verified: expands to 0)
+a genuine K = 8 identity over Q(zeta_12), 8 distinct non-free roots {i^k, i^k (sqrt3 - 2)}, a = b = 0 (so it is a
+relation between fifth powers of four binary quadratic forms Q_j, homogeneously sum c_j Q_j(X, Y)^5 = 0).
+**Not rational, proof (exact):** with D = discriminant and J the polar form of the discriminant on binary quadratics,
+the GL2-invariants of the four forms are J_jk^2/(D_j D_k) = 1/9 for all j != k and J_jk J_kl J_lj/(J_jj J_kk J_ll) = -1/27
+(`rot4_inv.py`): the normalised Gram matrix is that of a regular tetrahedron (diag 1, off-diagonal of modulus 1/3), which
+is definite (Gershgorin). If some Moebius change of variables (any change, 0 and infinity play no role since a = b = 0)
+made the four forms real, their Gram matrix would be a real form of the polar of 4ac - b^2, which has signature (1, 2):
+impossible. So no real, a fortiori no rational, model exists.

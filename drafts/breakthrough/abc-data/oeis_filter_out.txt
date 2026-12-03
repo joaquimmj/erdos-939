@@ -1,0 +1,7 @@
+abc-hits: 2538 triples, max c = 1000000
+  all terms 3-powerful (1 allowed): []
+  all terms 4-powerful (1 allowed): []
+abcd quadruples (a=+-1): 161, max d = 14480427
+  all |terms| 3-powerful: [(-1, 323433, 6865625, 7189057)]
+  all |terms| 4-powerful: []
+  all |terms| 5-powerful: []

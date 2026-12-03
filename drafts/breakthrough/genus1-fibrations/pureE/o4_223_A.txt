@@ -1,0 +1,3 @@
+t 49 a-roots [(197, 1)]
+t 177 a-roots [(64, 1)]
+p 223 kind A solutions 2

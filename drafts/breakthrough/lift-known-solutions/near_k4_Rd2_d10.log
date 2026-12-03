@@ -1,0 +1,12 @@
+CANDIDATE d=2 ((0, 2), (0, 0), (1, 0), (2, 0)) (1, 0, 0, 0) [l4 + 1, l3 - 2, l2 + 1]
+Rd=2 d=2 part 0/1: 1 systems so far, 1 not excluded, 0s
+Rd=2 d=3 part 0/1: 33 systems so far, 1 not excluded, 0s
+Rd=2 d=4 part 0/1: 276 systems so far, 1 not excluded, 0s
+CANDIDATE d=5 ((0, 5), (0, 5), (0, 0), (2, 2)) (1, r2, 0, r3) [l3 - 107374182*l4, l2 + 1, r3 + 107374182*l4 - 2, r2 + 107374182*l4 - 1, l4^2 - 10*l4 + 50]
+CANDIDATE d=5 ((0, 5), (0, 5), (1, 2), (5, 0)) (1, r2, r3, 0) [l3 + 10*l4 + 20, l2 + l4 + 1, r3 - 268435454*l4, r2 + l4 + 1, l4^2 + 2*l4 + 2]
+Rd=2 d=5 part 0/1: 1975 systems so far, 3 not excluded, 2s
+Rd=2 d=6 part 0/1: 10193 systems so far, 3 not excluded, 9s
+Rd=2 d=7 part 0/1: 39976 systems so far, 3 not excluded, 39s
+Rd=2 d=8 part 0/1: 125919 systems so far, 3 not excluded, 125s
+Rd=2 d=9 part 0/1: 332901 systems so far, 3 not excluded, 312s
+Rd=2 d=10 part 0/1: 763543 systems so far, 3 not excluded, 701s

@@ -1,0 +1,4 @@
+TH=(2, 2, 2) K=0: 12 systems, total 12, survivors 0, hard 0, 0s
+TH=(2, 2, 2) K=1: 179 systems, total 191, survivors 0, hard 0, 1s
+TH=(2, 2, 2) K=2: 3968 systems, total 4159, survivors 0, hard 0, 17s
+TH=(2, 2, 2) K=3: 63093 systems, total 67252, survivors 0, hard 0, 228s

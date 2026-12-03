@@ -1,0 +1,9 @@
+R 100000000000 #W 1957336
+regime1 W 57203
+regime2 A 76 W 1900133
+candidates (Y%16==0, X odd, X<Y): 916351
+Y-ok count 0 done hits []
+
+real	1m17.065s
+user	0m45.936s
+sys	0m1.515s

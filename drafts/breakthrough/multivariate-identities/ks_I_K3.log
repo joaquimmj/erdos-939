@@ -1,0 +1,21 @@
+  K=0 d=3 done, 1 systems so far, 0s
+  K=0 d=4 done, 4 systems so far, 0s
+  K=0 d=5 done, 14 systems so far, 0s
+TH=(1, 3, 2) K=0: 30 systems, total 30, survivors 0, hard 0, 0s
+  K=1 d=5 done, 30 systems so far, 0s
+  K=1 d=6 done, 116 systems so far, 0s
+  K=1 d=7 done, 303 systems so far, 0s
+TH=(1, 3, 2) K=1: 655 systems, total 685, survivors 0, hard 0, 1s
+  K=2 d=5 done, 14 systems so far, 1s
+  K=2 d=6 done, 87 systems so far, 1s
+  K=2 d=7 done, 566 systems so far, 2s
+  K=2 d=8 done, 2741 systems so far, 4s
+  K=2 d=9 done, 7135 systems so far, 9s
+TH=(1, 3, 2) K=2: 15251 systems, total 15936, survivors 0, hard 0, 18s
+  K=3 d=6 done, 6 systems so far, 18s
+  K=3 d=7 done, 218 systems so far, 18s
+  K=3 d=8 done, 2458 systems so far, 25s
+  K=3 d=9 done, 11758 systems so far, 48s
+  K=3 d=10 done, 48924 systems so far, 123s
+  K=3 d=11 done, 120348 systems so far, 215s
+TH=(1, 3, 2) K=3: 250368 systems, total 266304, survivors 0, hard 0, 421s
