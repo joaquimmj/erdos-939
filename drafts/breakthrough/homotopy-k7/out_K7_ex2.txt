@@ -1,0 +1,15 @@
+SPURIOUS 1 raw=3
+SPURIOUS 13 raw=1
+SPURIOUS 20 raw=1
+SPURIOUS 23 raw=1
+SPURIOUS 24 raw=1
+SPURIOUS 25 raw=1
+SPURIOUS 63 raw=1
+SPURIOUS 68 raw=1
+SPURIOUS 170 raw=1
+PROGRESS 199 200 configs 0 with solutions 110s
+SPURIOUS 209 raw=1
+SPURIOUS 261 raw=1
+SPURIOUS 364 raw=1
+PROGRESS 399 400 configs 0 with solutions 220s
+FINISHED 570 configs, 0 with valid solutions, 312s

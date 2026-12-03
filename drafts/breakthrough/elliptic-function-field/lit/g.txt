@@ -1,0 +1,2429 @@
+arXiv:1206.1830v2 [math.AG] 3 Oct 2012
+
+ON THE DERIVED CATEGORY OF THE CLASSICAL
+GODEAUX SURFACE
+CHRISTIAN BÖHNING1 , HANS-CHRISTIAN GRAF VON BOTHMER,
+AND PAWEL SOSNA2
+Abstract. We construct an exceptional sequence of length 11 on the
+classical Godeaux surface X which is the Z/5Z-quotient of the Fermat
+quintic surface in P3 . This is the maximal possible length of such a
+sequence on this surface which has Grothendieck group Z11 ⊕ Z/5Z.
+In particular, the result answers Kuznetsov’s Nonvanishing Conjecture,
+which concerns Hochschild homology of an admissible subcategory, in
+the negative. The sequence carries a symmetry when interpreted in
+terms of the root lattice of the simple Lie algebra of type E8 . We
+also produce explicit nonzero objects in the (right) orthogonal to the
+exceptional sequence.
+
+1. Introduction
+The bounded derived category of coherent sheaves Db (X) on a smooth projective variety X (always over C in the following) may be viewed as a categorification of the Grothendieck group of X or the Chow ring of X, both
+of which tend to be very intricate objects in their own right already. Moreover, see, for example, [19], [29], [35], there is the intuition that Db (X)
+should be a version of the non-commutative motive of X, with decompositions of the (classical) Chow motive h(X) of X being reflected in a suitable
+sense by semi-orthogonal decompositions of Db (X). Recently (see, for example, [32], [17], [22]) a number of results as well as conjectures try to
+link semi-orthogonal decompositions in derived categories to the birational
+geometry of X, including very subtle features such as the rationality or irrationality of X which do not seem to be detected by sheaf-cohomological
+(non-categorical) data. However, the best understood examples considered
+so far mainly consist of varieties close to the toric and rational-homogeneous
+ones as well as some Fano hypersurfaces. We feel that in many ways the optimism radiated by existing conjectures is not reflected in the data one can
+sample from these varieties. In this paper we study the Godeaux surface.
+
+1
+Supported by Heisenberg-Stipendium BO 3699/1-1 of the DFG (German Research
+Foundation).
+2
+Supported by the RTG 1670 of the DFG (German Research Foundation).
+
+1
+
+2
+
+BÖHNING, BOTHMER, AND SOSNA
+
+It follows from Serre duality that the derived category of a Calabi-Yau manifold is indecomposable, that is, it does not admit any non-trivial semiorthogonal decomposition. Furthermore, varieties of general type with globally generated canonical bundle do not have exceptional objects, see [27].
+However, on surfaces of general type X with pg = q = 0 every line bundle is
+exceptional and one may hope that interesting semi-orthogonal decompositions exist which may yield a nontrivial testing ground for existing conjectures. See [3] for a survey on these surfaces in general as well as further references. In this paper we study the classical Godeaux surface X which is the
+Z/5Z-quotient of the Fermat hypersurface in P3 given by x51 +x52 +x53 +x54 = 0
+by the action (x1 : x2 : x3 : x4 )  / (ξ 1 x1 : ξ 2 x2 : ξ 3 x3 : ξ 4 x4 ) for ξ ∈ Z/5Z.
+One knows that the Chow motive of this surface splits as a direct sum of
+Lefschetz motives [12]
+h(X) ≃ 1 ⊕ 9L ⊕ L2
+and hence that X has the same motive as a rational surface with the same
+Betti numbers. The Grothendieck group of X is Z11 ⊕ Z/5Z, hence X
+does not admit a full exceptional sequence, since the existence of the latter
+would imply that the Grothendieck group is free. One may therefore conjecture that Db (X) has an exceptional sequence of length 11 corresponding
+to the “trivial commutative part of the motive” and some nontrivial genuinely non-commutative semi-orthogonal complement to this sequence. This
+expectation turns out to be correct and is the main result of this paper:
+Theorem 8.2 Let X be the classical Godeaux surface. There exists a semiorthogonal decomposition
+Db (X) = hA, L1 , . . . , L11 i
+where (L1 , . . . , L11 ) is an exceptional sequence of maximal length consisting
+of line bundles on X and A =
+6 0 is the right orthogonal to this sequence.
+Note, however, that on the categorical level, Db (X) is certainly not equivalent to the derived category of a rational surface, because derived equivalent
+varieties have equal Kodaira dimension, see [28].
+Here is the roadmap of the paper: in Sections 2 and 3 we assemble some
+background material on the Grothendieck group, cohomology and automorphisms of the Godeaux surface X, all of which is more or less well known.
+Section 4 can be said to be the technical heart of the paper: we completely
+classify effective degree 1 divisors on X. Here degree always means degree
+with respect to KX . In particular, we obtain a configuration of fifty Z/5Zinvariant elliptic quintic curves on the Fermat surface Y (this configuration
+is obtained by the methods of [31]), and describe the intersection pairing
+between their images on the Godeaux X. In Section 5 we describe the E8 symmetry of the situation explicitly: the group of divisors modulo numerical
+equivalence N (X) on X is a lattice of type 1 ⊕ (−E8 ) with −E8 the negative of the root lattice of the simple Lie algebra of type E8 . We use the
+E8 -symmetry to produce a numerically semiorthogonal sequence of vectors
+
+DERIVED CATEGORY OF GODEAUX SURFACE
+
+3
+
+in the Grothendieck group of X. In Section 6 we review the Campedelli
+model of the Godeaux surface, illustrate how it provides a convenient set-up
+for calculations with line bundles on X in terms of data on P1 × P1 , and
+prove some vanishing results. The short Section 7 explains the role of the
+torsion in the Picard group of X. In Section 8 we lift the above numerically
+semiorthogonal sequence to the exceptional sequence L1 , . . . , L11 using the
+vanishing results of Sections 6 and 7.
+The existence of the above decomposition answers Kuznetsov’s Nonvanishing
+Conjecture about the Hochschild homology of an admissible subcategory,
+[21, Conj. 9.1], in the negative. In fact, the Hochschild homology of A is
+zero, but A itself is not.
+In Section 9, we produce some explicit nonzero objects in the complement
+/ Oτ [2] where Oτ is
+A. They arise as mapping cones of morphisms OX
+a nontrivial torsion line bundle on X. This is based on the fact that the
+triangulated subcategory generated by Oτ and O is in the right-orthogonal to
+hL2 , . . . , L11 i. It would be interesting, but probably require some additional
+ideas, to completely describe A as a category.
+In Section 10 we investigate the behaviour of the subcategory hL1 , . . . , L11 i
+when X = X0 varies in the family of Z/5-torsion numerical Godeaux surfaces
+(all of whose canonical models are quotients of Z/5-invariant quintics in P3 ):
+if Xt , t a deformation parameter, is a surface sufficiently close to X0 in the
+family, then we also have a decomposition Db (Xt ) = hAt , L1,t , . . . , L11,t i
+where Li,t are line bundles which are deformations of the Li , and K0 (At ) =
+Z/5. Moreover, the subcategory hL1,t , . . . , L11,t i does not vary in a small
+neighbourhood of the generic point of the family: all these categories are
+equivalent there. This is the same phenomenon as observed in the paper
+[1] which appeared shortly after the first version of the present paper was
+posted, and was an important inspiration for us to add Section 10 to the
+text.
+This paper makes frequent use of computer algebra computations. Most are
+linear algebra or combinatorial and could be done by hand, but we do them
+on a computer for convenience. Genuine Gröbner basis computations are
+needed in the classification of elliptic curves on X and in Lemma 7.3.
+Acknowledgements. We thank Marcello Bernardara, Fabrizio Catanese,
+Claudio Pedrini and Helge Ruddat for useful discussions and Sven Porst for
+procuring the essential [31]. We thank Sergey Galkin, Ludmil Katzarkov,
+Alexander Kuznetsov and Dmitri Orlov for comments and discussions on
+the first version of the text.
+2. The cohomology and K-theory of the Godeaux surface
+Let X = Y /(Z/5Z) be the Godeaux surface where Y := {x51 + · · · + x54 =
+0} ⊂ P3 is the Fermat (hyper)surface with action of a generator ξ ∈ Z/5Z
+given by
+(x1 : x2 : x3 : x4 )  / (ξ 1 x1 : ξ 2 x2 : ξ 3 x3 : ξ 4 x4 ) .
+
+4
+
+BÖHNING, BOTHMER, AND SOSNA
+
+/ X. We have K 2 = 1, pg = q = 0,
+We denote the quotient map by p : Y
+X
+2
+hence Pic(X) ≃ H (X, Z) by the exponential sequence, and the integral
+homology and cohomology of X are as follows:
+
+Hi (X, Z) = H i (X, Z) = Z for i = 0, 4,
+H1 (X, Z) = π1 (X)ab = Z/5Z ≃ H 3 (X, Z)
+and
+H2 (X, Z) ≃ H 2 (X, Z) ≃ (H2 (X, Z)/tors) ⊕ tors(H1 (X, Z)) ≃ Z9 ⊕ Z/5Z ,
+H 1 (X, Z) ≃ H3 (X, Z) ≃ {0} .
+Thus not all integral cohomology is algebraic on X (because H 3 (X, Z) is
+nontrivial), but rationally this is true. The intersection pairing
+h·, ·i : N (X) × N (X)
+
+/Z
+
+on the group of divisors modulo numerical equivalence N (X) ≃ Pic(X)/(tors)
+is a nondegenerate unimodular pairing.
+Recall the following facts about the Grothendieck group K(W ) of a smooth
+variety W . The Chern character defines a ring homomorphism
+ch : K(W )
+
+/ CH∗ (W )Q ,
+
+where CH∗ (W )Q = CH∗ (W ) ⊗ Q and CH∗ (W ) is the Chow ring of cycles
+graded by codimension. In fact, the Chern character defines an isomorphism between K(W )Q and CH∗ (W )Q . If W is a surface, then there are the
+following isomorphisms (the first two are true in any dimension)
+rk : F 0 K(W )/F 1 K(W ) ≃ CH0 (W ) ≃ Z,
+c1 : F 1 K(W )/F 2 K(W ) ≃ Pic(W ),
+c2 : F 2 K(W ) ≃ CH2 (W ),
+where F i K(W ) is the subgroup generated by sheaves with support of codi/ CH∗ (W ) is defined
+mension ≥ i (see [8, Ex. 15.3.6]). Thus, if ch : K(W )
+over Z, then it is automatically injective. Note that CH0 (W ) ⊕ CH2 (W )
+is always contained in the image of ch. If 21 c1 (L)2 ∈ Z for any line bundle
+L ∈ Pic(W ), then ch is easily seen to be surjective as well.
+For the Godeaux surface, however, the Chern character is not integral.
+Indeed, ch(KX ) = (1, KX , 21 ). Still, the Bloch conjecture holds for the
+Godeaux surface and hence CH2 (X) ≃ Z. We have the following
+Proposition 2.1. The Grothendieck group of the Godeaux surface is isomorphic to Z11 ⊕ Z/5Z.
+Proof. Consider the above isomorphisms. For the Godeaux surface we have
+H 2 (X, Z) ≃ Pic(X) ≃ Z9 ⊕ Z/5Z, because H 2 (X, Z) ≃ (H2 (X, Z)/tors) ⊕
+tors(H1 (X, Z)), see [7, Thm. IV.3.5]. Hence, we have an exact sequence
+0
+
+/Z
+
+/ F 1 K(X)
+
+/ Z9 ⊕ Z/5Z
+
+/ 0.
+
+DERIVED CATEGORY OF GODEAUX SURFACE
+
+5
+
+Clearly, rk(F 1 K(X)) ≥ 10. If we had strict inequality, then rk(F 0 K(X)) =
+rk(K(X)) ≥ 12, giving a contradiction, since we know that the latter rank
+is 11. Therefore F 1 K(X) ≃ Z10 ⊕ T for some finite abelian group T because
+the class of the structure sheaf Op of a point p ∈ X, which is a generator
+of CH2 (X), is primitive in K0 (X), for example because χ(Op , OX ) = 1. A
+similar argument with the exact sequence involving F 1 and F 0 finishes the
+proof.
+
+3. The automorphism group of the Godeaux surface
+The automorphism group Aut(X) of the classical Godeaux surface X has
+been determined in [23] and is generated by the diagonal actions
+γ(x1 , x2 , x3 , x4 ) := (ξx1 , x2 , x3 , ξ −1 x4 )
+δ(x1 , x2 , x3 , x4 ) := (ξx1 , ξ −1 x2 , ξ −1 x3 , ξx4 )
+and the permutation
+α(x1 , x2 , x3 , x4 ) := (x3 , x1 , x4 , x2 ).
+Notice that β := α2 is an involution. As an abstract group we have
+Aut(X) ≃ Z/4n(Z/5Z)2 . Indeed, it is a quotient of the group Z/4n(Z/5)4 ,
+where α permutes the copies in (Z/5)4 , by the normal subgroup generated
+by (ξ, ξ, ξ, ξ) and (ξ, ξ 2 , ξ 3 , ξ 4 ).
+4. The effective degree 1 divisors on X
+In this section we classify degree 1 curves on the Godeaux surface. This is
+equivalent to classifying reduced curves C of degree 5 on the Fermat quintic
+Y ⊂ P3 .
+If C is reducible, then equivariance implies that C must be the union of
+5 lines that form an orbit under the operation of Z/5Z. The lines on the
+Fermat surface are classified by
+Theorem 4.1. There are exactly 75 lines on Y . Let ξ be a primitive fifth
+root of unity. The following are parameter forms for the lines:
+l− (i, j) = {[s : −ξ i s : t : −ξ j t] | [s : t] ∈ P1 } ,
+l0 (i, j) = {[s : t : −ξ j t : −ξ i s] | [s : t] ∈ P1 } ,
+l+ (i, j) = {[s : t : −ξ i s : −ξ j t] | [s : t] ∈ P1 }.
+Here, i, j ∈ {0, . . . , 4}.
+Proof. By [5, Prop. 3.3], there are exactly 75 such lines. The explicit form
+is taken from [33, Sect. 3].
+
+Notation 4.2. Representatives of the Z/5Z-orbits of lines are given by
+l+/0/− (0, j) with j ∈ Z/5. We denote the images of these lines on the
++/0/−
+Godeaux surface by Lj
+and also call them “lines”.
+
+6
+
+BÖHNING, BOTHMER, AND SOSNA
+
+Proposition 4.3. The intersection pairing on the 15 lines on the Godeaux
+surface is given by
+n
+Lm
+m−n
+i .Lj
+0
+±1
+±2
+i = j -3
+1
+5
+i 6= j
+2
+1
+0
+where we interpret the upper indices +/0/− as +1/0/ − 1.
+Proof. This can be done by direct calculation. A Macaulay2 script doing
+this can be found at [4]. The symmetry is explained by the operation of
+Aut(X) and Gal(Q(ξ) : Q).
+
+We now assume that C ⊂ Y ⊂ P3 is reduced and irreducible. If C is
+degenerate, i.e. contained in a hyperplane, we obtain the 4 invariant plane
+quintics cut out by x1 , x2 , x3 and x4 .
+If C is reduced, irreducible and nondegenerate one can use
+Theorem 4.4 (Gruson-Lazarsfeld-Peskine, [11]). Let C be a nondegenerate
+reduced irreducible space curve of degree d. Then C is (d − 1)-regular. Moreover if d ≥ 5, C is not (d − 2)-regular if and only if C is a smooth rational
+curve with a (d − 1)-secant line.
+If we exclude the second case for the moment, so assume that C is 3-regular,
+we have
+Proposition 4.5. Let C ⊂ P3 be an irreducible reduced space curve of degree
+5 and regularity 3 that does not lie on a quadric. Then C is an elliptic curve.
+Proof. This proposition is a well known fact, but we will sketch the proof for
+the convenience of the reader. We will use a combinatorial tool developed by
+Green [10], especially section 4. By considering generic initial ideals, Green
+associates to each irreducible space curve a function
+fC : N × N
+
+/ N ∪ {∞}
+
+that he depicts graphically by writing fC (i, j) at position (i, j) in a triangular
+diagram:
+f (0, 0)
+f (0, 1)
+f (0, 2)
+
+f (1, 0)
+f (1, 1)
+
+f (0, 3)
+
+f (2, 0)
+
+f (1, 2)
+
+f (2, 1)
+
+f (3, 0)
+
+...
+For example:
+∞
+∞
+∞
+
+1
+0
+
+∞
+
+0
+
+∞
+0
+
+...
+
+0
+
+DERIVED CATEGORY OF GODEAUX SURFACE
+
+7
+
+Sometimes one replaces ∞ by circles and 0 by crosses.
+If such a diagram comes from an irreducible reduced space curve it satisfies
+a number of conditions:
+(1) The numbers are weakly decreasing from top to bottom and from
+right to left.
+(2) The number d of ∞’s is equal to the degree of the curve, i.e. d = 5
+in the example above.
+(3) Replace an ∞ at (i, j) by i + j − 1 and replace a number f (i, j) 6= ∞
+by −f (i, j). Then the sum of the entries of the diagram plus 1 is the
+arithmetic genus ga of the curve. The example above gives
+−1
+0
+−1
+0
+
+0
+1
+
+0
+
+1
+0
+
+0
+
+...
+so the arithmetic genus of a curve with this diagram is ga = 1.
+(4) Let r be the number of rows that contain non zero entries and replace
+the numbers 6= 0, ∞ at (i, j) by f (i, j) + i + j and ∞ by 0. Then the
+maximum of all entries and r is the Castelnuovo-Mumford regularity
+of the curve. The example above gives
+0
+0
+3
+0
+
+0
+0
+
+0
+
+0
+0
+
+0
+
+...
+and has therefore regularity 3.
+(5) Let r0 be the smallest number such that r0 = i + j and f (i, j) = 0.
+Then r0 is also the smallest degree of a hypersurface that contains C.
+The curve in the example above therefore does not lie on a quadric.
+There are more conditions that a diagram of an irreducible reduced space
+curve must satisfy, but we do not need them here.
+Let us now enumerate all diagrams that an irreducible reduced space curve
+of degree 5 with regularity 3 can have if it does not lie on a quadric. First
+of all we have five ∞’s. Because C has regularity 3, there are at most 3
+rows that contain ∞’s. Since the entries decrease from top to bottom and
+from right to left, the only possible way to arrange ∞’s is as in the example
+above. The regularity 3 also implies that the 4th row contains only 0’s.
+This leaves the entry at (0, 2). If f (0, 2) = 0, then C lies on a quadric. If
+f (0, 2) = 1, we have the example above. If f (0, 2) ≥ 2, we have that the
+Castelnuovo-Mumford regularity is ≥ 2 + 0 + 2 = 4. So this leaves only the
+example above.
+
+We can sum up our discussion so far in
+
+8
+
+BÖHNING, BOTHMER, AND SOSNA
+
+Theorem 4.6. A nondegenerate reduced, irreducible space curve C ⊂ P3 of
+degree 5 that does not lie on a quadric is either an elliptic quintic curve or
+a smooth rational curve of degree 5 with at least one 4-secant.
+
+Proposition 4.7. Let C ⊂ P3 be a Z/5Z-invariant smooth rational curve
+of degree 5. Then, after a coordinate change, we have
+φ : P1
+
+(s : t) 
+
+/ P3
+/ (φ1 : φ2 : φ3 : φ4 )
+
+with φi = as5 + bt5 with a, b 6= 0 for one i ∈ {1, 2, 3, 4} and φj = cj mj with
+mj ∈ st4 , s2 t3 , s3 t2 , s4 t of weight j − i for j 6= i.
+Proof. Since C ≃ P1 is Z/5Z-invariant, Z/5Z also acts on H 0 (OC (1)); note
+that Z/5Z must act via projective automorphisms and the Schur multiplier
+of Z/5Z is trivial resp. it is easy to see in an elementary way that this
+action comes from a linear one. Let s and t be the characters of this action.
+Since φ is covariant, the φi span eigenlines for the Z/5Z-action on degree 5
+polynomials in s and t. Then the φi are linear combinations of monomials
+of the same weight. Since the weights of the coordinates of P3 are (1, 2, 3, 4),
+the weight of φi has to be k + i for some k ∈ Z/5Z. Therefore, it is not
+possible that s and t have the same weight. If the weights differ, s5 and t5
+have weight 0 and the other weights occur for one monomial each. Denote
+these monomials by m1 , . . . , m4 and set m0 = as5 + bt5 . Now m0 has to
+occur as one of the φi , since otherwise st is a common divisor of all φi and
+the image of φ is a rational curve of degree 3. The other φj must then be
+multiples of the remaining monomials. Also a, b 6= 0, since otherwise either
+t or s is a common divisor of all φi .
+
+Corollary 4.8. There are no Z/5Z-invariant rational curves of degree 5 on
+the Fermat quintic Y .
+Proof. If φ : P1
+
+/ C ⊂ Y ⊂ P3 was invariant of degree 5, we would have
+
+φ51 + φ52 + φ53 + φ54 = 0 ∈ C[s, t]
+with φj as in Proposition 4.7. In particular,
+φ5i = (as5 + bt5 )5 = a5 s25 + · · · + b5 t25
+with a, b 6= 0. The monomials s25 and t25 occur in none of the other φ5j ,
+j 6= i. Therefore, φ can never satisfy the Fermat equation.
+
+Proposition 4.9. There are no non-degenerate irreducible reduced curves
+C ⊂ Y ⊂ P3 of degree 5 that also lie on a quadric Q.
+Proof. Let D = Y ∩ Q be the complete intersection of the Fermat quintic
+with Q. If C is a curve as above, C is a reduced component of D.
+If Q is smooth, we have Q ≃ P1 × P1 . In this case D is a divisor of type
+(5, 5). Since C has degree 5, it can have types (0, 5), (1, 4) or (2, 3) (after
+possibly exchanging the two factors of P1 × P1 ). A reduced divisor of type
+
+DERIVED CATEGORY OF GODEAUX SURFACE
+
+9
+
+(0, 5) is the union of 5 skew lines and therefore never irreducible. If C has
+type (1, 4), then C 0 = D − C has type (4, 1). We have C.C 0 = 12 + 42 = 17.
+Since C is Z/5Z-invariant, the scheme of intersection points is also Z/5Zinvariant. In particular, its degree must be divisible by 5 which is not the
+case. If C has type (2, 3), then C 0 has type (3, 2) and C.C 0 = 22 + 32 = 13
+which is also not divisible by 5. So there are no curves as in the proposition
+on a smooth quadric.
+If Q is a quadric cone, it is defined by λx2i + µxj xk with 2i = j + k ∈ Z/5Z.
+Therefore, the singular locus of Q is a coordinate point and as such does not
+e be the blowup of Q in the singular point.
+lie on the Fermat surface. Let Q
+e
+Then Q is a rational ruled surface. We use the notation of [14, Sect. V.2].
+Let C0 be the exceptional divisor of the blowup. We have C02 = −2 =: −e
+([14, Ex. V.2.11.4]). Let, furthermore, F be the strict transform of a line on
+e is generated by C0 and F
+Q. By [14, Prop. V.2.3], the Picard group of Q
+2
+with C0 .F = 1 and F = 0. The strict transform of a hyperplane section of
+Q is C1 = C0 + 2F . Let now D = aC0 + bF be the strict transform of an
+invariant quintic curve C. Then
+5 = D.C1 = (aC0 + bF ).(C0 + 2F ) = −2a + b + 2a = b.
+Now C0 .D = C0 .(aC0 + 5F ) = −2a + 5 is always nonzero, and C must pass
+through the singular locus of Q. Therefore, C cannot lie on the Fermat
+surface.
+If Q has rank 2, then D is the union of two plane quintics, which are degenerate.
+If Q has rank 1, then C must also be degenerate.
+
+Invariant elliptic curves of degree 5 have been classified by Reid:
+Theorem 4.10 ([31]). Let E ⊂ P3 be a Z/5Z-invariant elliptic quintic curve
+not containing any coordinate points. Then
+• the homogeneous ideal of E is generated by 5 cubics of the form
+R0 = ax21 x3 − bx1 x22 + cx23 x4 − dx2 x24
+R1 = asx1 x2 x3 − atx21 x4 − bsx32 − ctx3 x24
+R2 = asx1 x23 − bsx22 x3 − btx1 x2 x4 − dtx34
+R3 = atx31 + csx2 x23 + ctx1 x3 x4 − dsx22 x4
+R4 = btx21 x2 + csx33 − dsx2 x3 x4 + dtx1 x24 ,
+where a, b, c, d are nonzero constants and (s : t) ∈ P1 . For E 
+to
+
+√
+√ 5
+5
+tbc
+6∈ 0, ∞, −11±5
+= −1±2 5
+.
+be nonsingular, we must have sad
+2
+The set of all E is parametrised 1-to-1 by (s : t) ∈ P1 and the ratio
+(a : b : c : d) ∈ P3 .
+
+10
+
+BÖHNING, BOTHMER, AND SOSNA
+
+• The vector space of Z/5Z-invariant quintic forms vanishing on E
+has a basis consisting of the 7 elements
+x21 R3 , x22 R1 , x23 R4 , x24 R2 , x1 x4 R0 , x2 x3 R0 , x3 x4 R3 .
+Proof. Reid first considers elliptic normal curves in P4 . These are always
+defined by 4 × 4 Pfaffians of a linear skew-symmetric 5 × 5 matrix. He then
+shows that every invariant quintic elliptic curve in P3 is the projection from
+(1 : 0 : 0 : 0 : 0) of an elliptic normal curve whose defining matrix has normal
+form
+
+
+
+0
+x1
+x2
+x3
+x4
+−x1
+0
+cx3
+dx4 sx0 
+
+
+
+0
+tx0 ax1 
+M (a : b : c : d, s : t) = −x2 −cx3
+.
+−x3 −dx4 −tx0
+0
+bx2 
+−x4 −sx0 −ax1 −bx2 0
+He then obtains the above formulas by eliminating x0 from the Pfaffians of
+this matrix. See [31] for further details.
+
+Proposition 4.11. The operation of Aut(X) on the parameter space P3 ×P1
+of invariant quintic elliptic curves in P3 is given by:
+γ(a : b : c : d, s : t) = (ξ 2 a : ξb : ξ −1 c : ξ −2 d, s : t)
+δ(a : b : c : d, s : t) = (ξa : ξ −1 b : ξ −1 c : ξd, ξ −2 s : ξ 2 t)
+α(a : b : c : d, s : t) = (−b : d : a : −c, t : −s)
+β(a : b : c : d, s : t) = (d : c : b : a, s : t)
+Proof. Apply γ, δ, α and β to M (a : b : c : d, s : t) and renormalize.
+
+
+
+Proposition 4.12. There are exactly 50 invariant elliptic quintic curves
+on the Fermat surface. They are given by the following points in Reid’s
+parameter space:
+i+2j
+e±
+: −ξ −i+j : ξ −i−j : −ξ i−2j , ±Φ±1 : ξ −i )
+i,j = (ξ
+
+with Φ := −ξ 3 − ξ 2 the golden section.
+Proof. The point e±
+0,0 has been calculated in [12]. The other points are
+obtained by applying δ j γ i . This shows that there are at least 50 invariant
+elliptic quintic curves on the Fermat surface.
+To show that there are exactly 50 such curves we use Theorem 4.10. By
+comparing coefficients of monomials in the xi , we see that the condition that
+
+DERIVED CATEGORY OF GODEAUX SURFACE
+
+11
+
+x51 + x52 + x53 + x54 is in the given 7-dimensional vector space is equivalent to
+
+
+at
+0
+0
+0
+0
+0
+0
+1
+−bs
+0
+0
+0
+0
+0
+1
+ 0
+
+
+as
+0
+0
+0 −b
+0
+0
+ 0
+
+
+0
+bt
+0
+0
+a
+0
+0
+ cs
+
+
+0
+cs
+0
+0
+0
+0
+1
+ 0
+
+
+0
+0
+−b 0
+0
+0
+−ds −at
+rank M := rank 
+ = 7.
+0
+0
+0
+a
+0
+at 0
+ ct
+
+
+0
+−ds
+0
+0
+c
+cs 0
+ 0
+
+
+−ct
+0
+−bs 0 −d −ds 0
+ 0
+ 0
+0
+dt
+as
+c
+0
+ct 0
+
+
+ 0
+0
+0
+−bt −d 0
+0
+0
+0
+0
+0
+−dt 0
+0
+0
+1
+Since a, b, c, d and (s : t) are nonzero, the set of invariant elliptic curves on
+the Fermat is described in P3 ×P1 by the ideal of 8×8 minors of M saturated
+by a, b, c, d and (s, t). With a computer algebra system one can check that
+the vanishing locus of this saturation has degree 50. See [4] for a Macaulay2
+script doing this calculation.
+
+Proposition 4.13. The intersection pairing on the 50 degree 1 elliptic
+curves on the Godeaux surface is given by
++
++
+Ei,j
+.Ek,l
+
+i=k
+i 6= k
+
+j−l
+0 ±1 ±2
+-1
+0
+1
+0
+1
+2
+
+−
+−
+Ei,j
+.Ek,l
+
+i=k
+i 6= k
+
+0
+-1
+0
+
+j−l
+±1 ±2
+1
+0
+2
+1
+
++
+−
+Ei,j
+.Ek,l
+j = l j 6= l
+i=k
+1
+2
+i 6= k
+0
+1
+
+Proof. By Reid’s classification and Proposition 4.12 we have the explicit
+ideals for all elliptic curves. The degree of intersection on the Fermat surface
+is the degree of the vanishing set of the sum of ideals. Dividing this degree
+by 5 we obtain the intersection degree on the Godeaux surface. A Macaulay2
+script doing this calculation can be found at [4].
+
+Proof 2. Since Aut(X) acts transitively on the set of elliptic quintic curves,
+±
++
+we can assume Eij
+= E00
+. Now the Galois group of Q(ξ) : Q is generated
+by
+ρr (ξ) := ξ r
+and the complex conjugation
+¯
+ι(ξ) := ξ.
+
+12
+
+BÖHNING, BOTHMER, AND SOSNA
+
+We have
+±
+ρr (Ekl
+)=
+
+
+
+±
+Erk,rl
+if r = 1, 3
+∓
+Erk,rl if r = 2, 4
+
+and
+±
+±
+ι(Ek,l
+) = E−k,−l
+.
++
+In particular, the subgroup {ρ1 , ιρ3 , ρ3 , ι} leaves E00
+invariant. Applying
+±
+±
+±
+these Galois transformations we can assume that Ekl is either E0l
+or E1l
+depending on whether k = 0 or k 6= 0. Now
+±
+±
+β(Ekl
+) = Ek,−l
+.
++
++
+So we can assume that l = 0, 1, 2. Calculating the intersections E00
+.Ekl
+for
+k = 0, 1 and l = 0, 1, 2 using a computer algebra program we obtain the first
+table. Applying ι ◦ ρ4 gives the second table.
+−
++
+with k = 0, 1 and l = 0, 1, 2, we consider the operation of α
+.Ekl
+If E00
+∓
+±
+.
+) = E−k,−2l
+α(Ek,l
+
+If l = 2 we obtain
+−
++
+)
+.Ek2
+βδγ 4 α(E00
++
+−
+)
+.E−k,−4
+= βδ k γ 4 (E00
+−
++
+)
+= β(Ek4
+.E00
+−
++
+= Ek1
+.E00
++
+−
+We therefore only need to compute E00
+.Ekl
+with k, l ∈ {0, 1}, which yields
+the third table.
+
+
+Proposition 4.14. The intersection pairing of the 50 degree 1 elliptic curves
+with the 15 lines on the Godeaux surface is given by
+i−k
+j−k
+0 ±1 ±2
+0 ±1 ±2
+±
+−
+Ei,j
+.L±
+1
+2
+0
+Ei,j
+.L0k 3
+0
+1
+k
+±
+∓
++
+Ei,j .Lk 1
+0
+2
+Ei,j .L0k 3
+1
+0
+Proof. This can again be done by direct calculation. A Macaulay2 script
+doing this can be found at [4]. The symmetry is explained by the operation
+of Aut(X) and Gal(Q(ξ) : Q).
+
+We can now write down an integral basis of N (X) consisting of classes of
+effective divisors. This facilitates many computations in the following.
+Corollary 4.15. The effective divisors
++
++
++
++
+−
+−
+−
+−
+{E10
+, E20
+, E30
+, E40
+, K ⊗ Oτ , E11
+, E22
+, E33
+, E44
+},
+
+where Oτ is a nontrivial torsion bundle on X, form a Z-basis of N (X),
+the group of divisors on X modulo numerical equivalence. The intersection
+
+DERIVED CATEGORY OF GODEAUX SURFACE
+
+13
+
+matrix is given by
+
+
+
+-1 0 0 0 1 2 1 1 1
+ 0 -1 0 0 1 1 2 1 1 
+
+
+ 0 0 -1 0 1 1 1 2 1 
+
+
+ 0 0 0 -1 1 1 1 1 2 
+
+
+ 1 1 1 1 1 1 1 1 1 .
+
+
+ 2 1 1 1 1 -1 2 1 1 
+
+
+ 1 2 1 1 1 2 -1 2 1 
+
+
+ 1 1 2 1 1 1 2 -1 2 
+1 1 1 2 1 1 1 2 -1
+
+±
+Proof. All elliptic curves constructed above are of degree 1, i.e Eij
+.K = 1.
+The other intersection numbers follow from Proposition 4.13. The determinant of this matrix is 1, so we have a Z-Basis.
+
+
+In Section 5 we will exhibit another Z-basis of N (X), with respect to which
+the intersection pairing becomes that of the 1 ⊕ (−E8 )-lattice, but it does
+not consist of effective divisors and is therefore somewhat less well adapted
+to computations.
+Remark 4.16. In [12], Guletskii and Pedrini write down a potential Qbasis of N (X)Q . This contains an error, however, as the second author
+kindly confirmed: the intersection matrix in [12] is not correct. They write
+M2 .M3 = 1, whereas the correct intersection number is 5, compare our
+Proposition 4.3. With this correction, their intersection matrix does not
+have full rank.
+5. The E8 -symmetry
+The orthogonal complement of KX in N (X), the group of divisors on the
+Godeaux surface X modulo numerical equivalence, is the lattice of type
+−E8 . The symmetry group is the Weyl group W (E8 ) of the root system of
+type E8 . Its order is 214 × 35 × 52 × 7. It has a description in terms of finite
+groups of Lie type as an extension
+1
+
+/ Z/2Z
+
+/ W (E8 )
+
+/ O+ (F2 )
+8
+
+/1
+
+where O+
+8 (F2 ) is one of the orthogonal groups over F2 (see [24]). This
+description can be found in [6].
+We have to introduce some notation below to be able to talk about this.
+Recall the fundamental (see e.g. [15], [6], [9])
+Definition 5.1. Let E be a Euclidean vector space, i.e. a finite dimensional
+real vector space with a symmetric positive definite bilinear form (·, ·). For
+α 6= 0 we use the standard abbreviation
+hβ, αi :=
+
+2(β, α)
+.
+(α, α)
+
+14
+
+BÖHNING, BOTHMER, AND SOSNA
+
+The reflection σα in the hyperplane orthogonal to α 6= 0 is then given by
+σα (β) = β − hβ, αiα .
+A subset Φ of E is called a root system if the following axioms are satisfied:
+(R1) Φ is finite, spans E and does not contain 0.
+(R2) If α ∈ Φ, then the only multiples of α in Φ are ±α.
+(R3) If α is in Φ, then the reflection σα leaves Φ invariant.
+(R4) If α, β ∈ Φ, then hβ, αi ∈ Z.
+The terminology comes from the fact that if g is a complex semisimple Lie
+algebra, h ⊂ g a Cartan algebra, and h∗ is endowed with the Killing bilinear
+form, then the nonzero weights Φ of the adjoint representation of g form a
+root system.
+In the following we use freely basic results about root systems and adhere to
+the standard terminology in e.g. [15]. In particular, each root system defines
+a lattice R ⊂ E generated by Φ, the root lattice. Recall that a subset ∆
+of Φ is a basis of the root system if it is a basis of E and each root can be
+written as an integral linear combination of elements of ∆ with all coefficients
+nonnegative or nonpositive. The roots in ∆ are then called simple roots.
+If {α1 , . . . , αl } is a system of simple roots, the matrix (hαi , αj i)i,j is the
+Cartan matrix of Φ. It is not necessarily symmetric. It determines the
+root system up to isomorphism in the following sense: if Φ0 ⊂ E 0 with base
+∆0 = {α10 , . . . , αl0 } is another root system, and hαi , αj i = hαi0 , αj0 i for all i, j,
+then the bijection α  / αi0 extends uniquely to an isomorphism ϕ of E and
+E 0 mapping Φ onto Φ0 and with hϕ(α), ϕ(β)i = hα, βi for α, β ∈ Φ.
+The Coxeter graph of Φ is a graph having l vertices, the ith joined to the jth
+(i 6= j) by hαi , αj ihαj , αi i edges. It allows one to recover the Cartan matrix
+if all roots have the same lengths. Otherwise one passes to the Dynkin
+diagram by introducing an arrow pointing to the shorter of the two roots αi
+or αj .
+The Weyl group W is the subgroup of the isometries of E generated by all
+the reflections σα .
+The root system of type E8 can then be described as follows (following [15],
+which is the notation most widely used). Take E = R8 with its standard
+inner product and standard basis e1 , . . . , e8 . Let Φ consist of the vectors
+8
+
+±(ei ± ej ),
+
+1X
+(−1)k(i) ei
+2
+i=1
+
+where k(i) = 0 or 1 and the k(i) add up to an even integer. If we choose as
+an ordered basis
+
+DERIVED CATEGORY OF GODEAUX SURFACE
+
+15
+
+∆ = (α1 , . . . , α8 ) =
+1
+( (e1 + e8 − (e2 + · · · + e7 )), e1 + e2 , e2 − e1 , e3 − e2 ,
+2
+e4 − e3 , e5 − e4 , e6 − e5 , e7 − e6 ) ,
+then the Cartan matrix becomes
+
+
+2
+0 −1 0
+0
+0
+0
+0
+ 0
+2
+0 −1 0
+0
+0
+0 
+
+
+ −1 0
+2 −1 0
+0
+0
+0 
+
+
+ 0 −1 −1 2 −1 0
+
+0
+0
+
+
+ 0
+0
+0 −1 2 −1 0
+0 
+
+
+ 0
+0
+0
+0 −1 2 −1 0 
+
+
+ 0
+0
+0
+0
+0 −1 2 −1 
+0
+0
+0
+0
+0
+0 −1 2
+Here we have (α, α) = 2 for all roots. So the preceding matrix also gives
+the scalar product (·, ·) in the basis {α1 , . . . , α8 }. It agrees with the standard form given in [2, Ex. I.2.7]. Note that here α2 corresponds to the
+distinguished node in the Dynkin diagram.
+The root lattice above endowed with the symmetric negative definite bilinear
+form given by minus the preceding Cartan matrix is called the −E8 -lattice.
+Somewhat by abuse of notation we will also talk of roots, simple roots etc.
+in this setting.
+Having described the relevant lattices, we need one more general notion
+before we pass to geometry.
+Definition 5.2. Let Φ be a root system. A subset Ψ ⊂ Φ is said to be
+closed if
+(C1) for all α, β ∈ Ψ we have σα (β) ∈ Ψ
+(C2) for α, β ∈ Ψ with α + β ∈ Φ, we have α + β ∈ Ψ.
+See e.g. [24], p. 104 for a discussion of this fundamental notion. It is clear
+that closed subsets are root systems in their own right in the appropriate
+Euclidean spaces. The algorithm of Borel-Siebenthal determines all closed
+subsystems of Φ, see [24], p. 108 ff. It proceeds as follows: form the extended
+Dynkin diagrams as in Table 13.1, p. 108 of [24]. For any proper subdiagram
+of the extended Dynkin diagram form the extended Dynkin diagram of each
+indecomposable part of that subdiagram and repeat the process. At any
+stage of the process, the set of nodes of the current diagram is a subset of
+Φ (the extra node corresponding to the highest root) and gives a basis of
+a closed subsystem. In fact all maximal closed subsystems are obtained in
+this way up to conjugation by W .
+We now pass to geometry. Let S be a degree 1 del Pezzo surface, i.e. the
+blow-up of P2 in 8 points in general position. The orthogonal to −KS in
+N (S) is a lattice of type −E8 as is the complement of KX in N (X). We
+
+16
+
+BÖHNING, BOTHMER, AND SOSNA
+
+want to describe the roots in this geometric context. We denote by k the
+canonical class in N (S), by r1 , . . . , r8 the classes of the 8 exceptional divisors,
+and by h the hyperplane class. Then
+−k = 3h − r1 − · · · − r8
+and putting
+α1 = r1 − r2 ,
+
+α2 = h − r1 − r2 − r3 ,
+
+α3 = r2 − r3 ,
+
+αi = ri−1 − ri , i ≥ 4
+
+we get simple roots with matrix the negative of the Cartan matrix above.
+Hence we have recovered the simple roots in this picture.
+Proposition 5.3. For the Godeaux surface a set of simple roots can be
+identified as
++
+−
+,
+− E4,4
+α1 = E0,4
+−
++
+,
+− E2,4
+α2 = E1,4
++
++
+α3 = E4,0
+− E3,0
+,
++
++
+,
+− E2,0
+α4 = E3,0
++
++
+,
+− E1,0
+α5 = E2,0
+−
++
+,
+− E0,0
+α6 = E1,0
+−
+−
+,
+− E0,4
+α7 = E0,2
+−
+−
+.
+− E0,0
+α8 = E0,3
+
+Proof. One checks directly that the intersection matrix with respect to these
+vectors becomes the standard one of −E8 . See [4] for a Macaulay 2 script
+doing this.
+
+Remark 5.4. The presence of −E8 in both cases has a deeper geometric
+reason: X is homeomorphic to the connected sum of a degree one del Pezzo
+surface with a rational homology sphere Σ4 , see [13], p. 87. The latter is
+responsible for the torsion fundamental group. A Barlow surface, which is
+simply connected, is known to be homeomorphic to a degree one del Pezzo
+surface itself.
+We produce a numerically exceptional sequence of length 11 in N (X) ≃ 1 ⊥
+(−E8 ). By this we mean a sequence
+l1 , . . . , l11
+of classes li ∈ N (X) of line bundles on X such that χ(lj , li ) = 0 for j > i.
+Note that because by Riemann-Roch
+χ(lj , li ) = 0 ⇐⇒ (li − lj )(li − lj − KX ) = −2
+this is a purely lattice theoretic consideration. We would like to emphasize
+throughout the connection to the E8 -symmetry. We denote the generator
+of 1 again by k.
+
+DERIVED CATEGORY OF GODEAUX SURFACE
+
+17
+
+Proposition 5.5. Consider the vectors
++
+α9 = K − E0,2
+,
+−
+−
+α10 = E0,4
+− E0,1
+
+Then also α10 , α9 , α8 , α7 , α6 , α5 , α4 , α3 is an ordered basis of the root system
+of type E8 with respect to which the intersection matrix is of the standard
+type −E8 above (so α9 is the distinguished node in this numbering).
+Proof. This can be checked by Macaulay 2, see [4].
+
+
+
+Moreover, α10 , α8 , α7 , α6 , α5 , α4 , α3 , α1 is a basis in a subsystem of type A8 .
+It is therefore reasonable to introduce the following new notation to do
+justice to the situation:
+A1 = α1 , A2 = α3 , A3 = α4 , A4 = α5 , A5 = α6 , A6 = α7 , A7 = α8 , A8 = α10 ,
+B1 = α2 , B2 = α9
+and to represent this graphically as follows:
+−1
+
+B1 •
+•
+A1
+
+•
+A2
+
+•
+A3
+
+•
+A4
+
+•B2
+•
+A5
+
+•
+A6
+
+•
+A7
+
+•
+A8
+
+Note that here every node has self-intersection −2 and different nodes have
+intersection zero unless they are joined by an edge in which case their intersection is 1: the only exception is B1 and B2 where it may be checked
+directly that B1 · B2 = −1.
+Proposition 5.6. The sequence
+A1 ,
+A1 + A2 ,
+k − B1 ,
+A1 + A2 + A3 ,
+A1 + A2 + A3 + A4 ,
+A1 + A2 + A3 + A4 + A5 ,
+k − B2 ,
+A1 + A2 + A3 + A4 + A5 + A6 ,
+A1 + A2 + A3 + A4 + A5 + A6 + A7 ,
+A1 + A2 + A3 + A4 + A5 + A6 + A7 + A8 ,
+O
+is numerically exceptional of length 11.
+
+18
+
+BÖHNING, BOTHMER, AND SOSNA
+
+In fact, the exceptional sequence we construct later - when twisted by
++
+−
+OX (−E4,4
++ E0,4
+) - has exactly this numerical behaviour.
+Proof. Note that k · Ai = k · Bj = 0 for all i and j. For a class m with
+m · k = 0 the condition χ(O, m) = 0 is equivalent to m2 = −2. Moreover,
+χ(k − Bi ) = χ(Bi ). Hence we see that O is orthogonal to all the members
+of the sequence preceding it because the Ai0 + Ai0 +1 + · · · + Ai0 +t are all
+roots and so are the Bi .
+Now the sequence
+A1 , A1 + A2 , . . . , A1 + · · · + A8
+is completely orthogonal: this follows again because all the Ai0 + Ai0 +1 +
+· · · + Ai0 +t and their negatives are roots.
+Hence it suffices to show that k − B1 is numerically semi-orthogonal to all
+the terms preceding it, and that the same is true for k − B2 . We have for
+j≤5
+χ(k − B2 , A1 + · · · + Aj ) =
+1
+(A1 + · · · + Aj + B2 − k) · (A1 + · · · + Aj + B2 − 2k) + 1 = 0
+2
+and the calculation for k − B1 is analogous. Finally, we have χ(k − B2 , k −
+B1 ) = χ(B2 − B1 ) = 0, too.
+
+Note that the Weyl group acts on the set of numerically exceptional sequences of a given length.
+6. Campedelli Model
+The Campedelli construction of the Godeaux surface X roughly consists in
+realizing X as the double cover of P1 × P1 branched in a union of five fibers
+/ P1 and a curve of bidegree (6, 7) which
+of the second projection P1 × P1
+has 10 triple points on the preceding fibers, 2 on each fiber (one still has to
+desingularize the resulting cover and contract some (−1)-curves arising as
+the strict transforms of the fibers afterwards). Extensive background can be
+found in [31], p. 312 ff. Here we will review the aspects of this construction
+relevant for us later, and complement it with some extra facts which we will
+need. We start with the explicit description of the set of 10 points in P1 ×P1 .
+Following Reid [31], p. 315 ff., we consider the following Z/5Z-invariant
+polynomials.
+φ1 = x21 x3 + x24 x2
+φ2 = x1 x22 + x4 x23
+ψ1 = x31 x2 − x34 x3
+ψ2 = x1 x33 − x4 x32
+
+DERIVED CATEGORY OF GODEAUX SURFACE
+
+19
+
+Here β operates with character +1 on the φi and with character −1 on the
+ψi . These polynomials represent sections
+H 0 (3K − L00 ) = hφ1 , φ2 i
+H 0 (4K − L00 ) = hψ1 , ψ2 i
+on the Godeaux surface and define a generically 2 : 1 rational map
+(ψ, φ) : X 99K P1 × P1
+and β exchanges the preimages of a general point in P1 × P1 . The subgroup
+B ⊂ Aut(X) that commutes with β is generated by δ and α. We obtain the
+following operation on P1 × P1
+δ(φ1 : φ2 ) = (ξφ1 : ξ 4 φ2 )
+δ(ψ1 : ψ2 ) = (ξ 2 ψ1 : ξ 3 ψ2 )
+α(φ1 : φ2 ) = (φ2 : φ1 )
+α(ψ1 : ψ2 ) = (ψ2 : −ψ1 ).
+Consider the 10 points on P1 × P1 that are defined by the following ideals
+Ia± = (ψ1 ∓ Φ±1 ξ a ψ2 , φ1 + ξ 3a φ2 )
+with a ∈ Z/5Z and Φ := −ξ 3 − ξ 2 the golden section. The operation of B
+on this set of ideals is transitive and given by
+±
+δ(Ia± ) = Ia+1
+∓
+α(Ia± ) = I−a
+±
+1
+1
+We also denote by p±
+a = V (Ia ) ∈ P × P the points defined by the ideals
+above.
+±
+Proposition 6.1. The preimage of p±
+i under (ψ, φ) is Ei,0 , which we denote
+by Ei± in this section.
+
+Proof. On can check, see [4], for p+
+0 that the hypersurfaces φ1 + φ2 = 0 and
++
+ψ1 − Φψ2 = 0 cut out the preimage of L00 and E0,0
+. The rest follows because
+B acts transitively as indicated above.
+
+We now explain a tower of maps and a geometric set-up that facilitates certain computations with the Campedelli model. We will give some examples
+of this below which will be of relevance later.
+We introduce the following notation. (See the following picture.)
+(A) Let S := P1 × P1 be the Hirzebruch surface with projections π1
+and π2 to the first and second factors, and let C, F1 , . . . , F5 be the
+arrangement of divisors in S described in [31]; thus F1 , . . . , F5 are
+five fibers of the projection π2 and C is a curve of bidegree (6, 7)
+−
+having two triple points p+
+i and pi on each fiber Fi .
+
+20
+
+BÖHNING, BOTHMER, AND SOSNA
+
+/ S be the blow-up of S in the ten points p+ , p− and let
+(B) Let σ̂ : Ŝ
+i
+i
+−
+−1 (p− ) be the exceptional divisors. Let F̂ ⊂
+P̂i+ = σ̂ −1 (p+
+),
+P̂
+=
+σ̂
+i
+i
+i
+i
+Ŝ be the strict transform of Fi , and let Ĉ ⊂ Ŝ be the strict transform
+of C. Then Ĉ intersects each of P̂i+ and P̂i− transversely in three
+points, and F̂i ≃ P1 , F̂i2 = −2 because (F̂i + P̂i+ + P̂i− )2 = Fi2 = 0.
+(C) Let X̃ be the double cover of Ŝ ramified in Ĉ ∪ F̂1 ∪ · · · ∪ F̂5 with
+/ Ŝ. The preimages of P̂ + resp. P̂ − in X̃ are elliptic
+map η : X̃
+i
+i
+curves Ẽi+ resp. Ẽi− joined together by the preimage F̃i of F̂i which
+is a (−1)-curve on X̃. Here, F̃i is the reduced divisor associated to
+η −1 (F̂i ), hence, because the covering is branched, we have equality of
+Q-divisors η ∗ ((1/2)F̂i ) = F̃i , and F̃i2 = (1/4) · F̂i2 · deg(η) = −1. We
+have (Ẽi± )2 = −2. Indeed, η ∗ (P̂i± ) = Ẽi± and Ẽi2 = deg(η) · (P̂i± )2 =
+−2.
+/ X be the contraction of the five (−1)-curves F̃1 , . . . , F̃5
+(D) Let σ̃ : X̃
+to points q1 , . . . , q5 on X. The images of the Ẽi+ resp. Ẽi− on X are
+denoted Ei+ resp. Ei− and are elliptic curves meeting in a point qi .
+Here we have (Ei± )2 = −1, for (Ei± )2 = σ ∗ (Ei± )2 = (Ẽi± + F̃i )2 =
+−2 + 2 · 1 − 1 = −1. Then X is the Godeaux surface.
+
+Next we list some useful formulas pertaining to this set-up.
+Lemma 6.2.
+
+(1) We have
+p∗ OY = OX ⊕
+
+M
+τ ∈(Z/5Z−{0})
+
+Oτ ,
+
+DERIVED CATEGORY OF GODEAUX SURFACE
+
+21
+
+where τ runs over the nontrivial elements in Pic(X)tors and Oτ is a
+representative of the isomorphism class of τ .
+(2) The direct image η∗ OX̃ is calculated as
+X
+η∗ OX̃ = OŜ ⊕ OŜ (−1/2(Ĉ +
+F̂i )).
+(3) For the respective canonical classes we have
+
+
+X
+1
+∗
+KX̃ = η KŜ + (Ĉ +
+F̂i )
+2
+and
+
+ X
+X
+X
+1
+1
+∗
+F̂i ) = σ̂ KS + (C +
+Fi ) −
+(P̂i+ + P̂i− ) .
+KŜ + (Ĉ +
+2
+2
+(4) Finally, what will sometimes be useful in connection with the projection formula is that
+
+
+X
+σ̃∗ OX̃ (
+nk F̃k ) = OX
+P
+if all nk ≥ 0. It shows that H 0 (X̃, σ̃ ∗ L) = H 0 (X̃, σ̃ ∗ L⊗OX̃ ( nk F̃k ))
+for a line bundle L on X.
+Proof. The second formula in (3) follows because for the blow-up we have
+X
+σ̂ ∗ (KS ) = KŜ −
+(P̂i+ + P̂i− )
+and, moreover,
+
+
+
+X
+X
+1 X
+1
+(C +
+Fi ) =
+F̂i + Ĉ + 4
+(P̂i+ + P̂i− )
+σ̂ ∗
+2
+2
+P
+−
+because the multiplicity of C + Fi is 4 in each of the points p+
+i , pi . The
+remaining formulas are standard and can be found in [2]. For instance, (2)
+and the first formula in (3) are in [2, Sect. V.22].
+
+We establish some vanishing results used later on.
+Proposition 6.3. Put
+D = kKX +
+
+X
+
++
+e+
+i Ei +
+
+i
+
+X
+
+−
+e−
+i Ei
+
+i
+
+−
+with k, e+
+i , ei ∈ Z and
+
+2 ≥ k ≥ 0,
+
+−
+e+
+i + ei − k ≤ 0,
+
+e+
+i − k ≤ 0,
+
+e−
+i − k ≤ 0 ∀i .
+
+Assume that
+H
+
+0
+
+!
+M  k−e+
+k−e−
+i
+i
+P × P , OP1 ×P1 (k, 4k) ⊗
+Ip+ ⊕ Ip+
+=0
+1
+
+1
+
+i
+
+i
+
+i
+
+22
+
+BÖHNING, BOTHMER, AND SOSNA
+
+or, in words, that there are no nonzero effective divisors of bidegree (k, 4k)
++
+on P1 × P1 passing with multiplicity k − e+
+i through pi and with multiplicity
+−
+k − e−
+i through pi . Then
+H 0 (X, OX (D)) = 0 .
+Proof.
+H 0 (X, kKX +
+
+X
+
++
+e+
+i Ei +
+
+i
+0
+
+∗
+
+= H (X̃, σ̃ (kKX +
+
+X
+
+−
+e−
+i Ei )
+
+i
+
+X
+
++
+e+
+i Ei +
+
+X
+
+i
+
+=H
+
+0
+
+−
+e−
+i Ei ))
+
+i
+
+X
+
+−
+(X̃, OX̃ (kKX̃ + (e+
+i + ei − k)(
+
+F̃i ) +
+
+X
+
++
+e+
+i Ẽi +
+
+i
+0
+
+= H (X̃, OX̃ (kKX̃ +
+
+X
+
++
+e+
+i Ẽi +
+
+i
+
+X
+
+X
+
+−
+e−
+i Ẽi ))
+
+i
+
+−
+e−
+i Ẽi ))
+
+i
+
+X
+X
+X
+k
++
+−
+F̂i )) +
+e+
+e−
+= H 0 (X̃, OX̃ (η ∗ (kKŜ + (Ĉ +
+i Ẽi +
+i Ẽi ))
+2
+i
+i
+!!
+X
+X
+X
+k
++ +
+− −
+0
+= H Ŝ, OŜ kKŜ + (Ĉ +
+F̂i ) +
+ei P̂i +
+ei P̂i
+2
+i
+i
+!!
+X
+X
+X
+k
+−
+1
++
+−
+⊕ H 0 Ŝ, OŜ kKŜ +
+(Ĉ +
+F̂i ) +
+e+
+e−
+.
+i P̂i +
+i P̂i
+2
+i
+
+i
+
+We investigate the first term of the previous direct sum first:
+!!
+X
+X
+X
+k
++
+−
+F̂i ) +
+e+
+H 0 Ŝ, OŜ kKŜ + (Ĉ +
+e−
+i P̂i +
+i P̂i
+2
+i
+i
+!!
+
+
+X
+X
+X
+X
+k
++
+−
+Fi ) −
+k(P̂i+ + P̂i− ) +
+e+
+e−
+= H 0 Ŝ, OŜ σ̂ ∗ kKS + (C +
+i P̂i +
+i P̂i
+2
+i
+i
+!
+
+
+M
+k−e+
+k−e−
+= H 0 P1 × P1 , OP1 ×P1 (k, 4k) ⊗
+Ip+ i ⊕ Ip+ i
+.
+i
+
+i
+
+i
+
+Since
+X
+X
+X
+1
+1
+σ̂ ∗ (− (C +
+Fi )) = − (Ĉ +
+F̂i ) − 2
+(P̂i+ + P̂i− )
+2
+2
+P
+and O(− 12 (C + Fi )) = OP1 ×P1 (−3, −6), an analogous computation shows
+that
+!!
+X
+X
+X
+k
+−
+1
++
+−
+H 0 Ŝ, OŜ kKŜ +
+(Ĉ +
+F̂i ) +
+e+
+e−
+i P̂i +
+i P̂i
+2
+i
+
+has no sections because k ≤ 2. The claim follows.
+Corollary 6.4. The following hold:
+
+i
+
+
+
+DERIVED CATEGORY OF GODEAUX SURFACE
+
+23
+
+(1) H 0 (X, KX ) = 0.
+(2) H 0 (X, KX + Ei+0 − Ej+0 ) = 0 for i0 6= j0 .
+(3) Let I, J, K, L be four pairwise different indices out of {1, . . . , 5}.
+Then we have
+±
+H 0 (X, 2KX + EI± + EJ± − EK
+− EL± ) = 0 .
+
+(Here arbitrary combinations of + and − are allowed, so the only
+requirement is that the elliptic curves are from distinct fibres).
+Proof. We apply Proposition 6.3.
+(1): Sections in H 0 (X, KX ) correspond to effective divisors of bidegree (1, 4)
+−
+through the points p+
+i , pi (it follows that there are no such nontrivial divisors).
+(2): We have to consider divisors D of bidegree (1, 4) on S passing through
+−
++
+all the points p+
+i , pi with the possible exception of pi0 , and passing doubly
+through the point p+
+j0 . But a nontrivial such D would have to contain as
+components all the four lines which p+
+i0 does not lie on. Hence D minus
+these four lines would be a divisor of bidegree (1, 0) which has to pass simply
+−
++
+−
+through p+
+j0 and through pi0 . This is impossible because the points pi , pi
+all project to different points in P1 under π1 .
+(3): We have to consider effective divisors D of bidegree (2, 8) on P1 ×
+±
+±
+±
+P1 which pass simply through p±
+I , pJ , triply through pK , pL , and doubly
+through all the remaining points. If D is a nontrivial such divisor, it has to
+contain FK and FL doubly and the other fibers simply. Hence D − 2(FK +
+FL )−(remaining fibers) is a divisor of bidegree (2, 1) through six points as
+illustrated in the right hand picture below.
+×
+×
+× × ×
+××
+× ××
+
+◦ ◦ × × ×
+
+(2,8)-divisors
+×× ×× ×× ×× ×× through this
+
+-
+
+× × ◦ ◦ ×
+
+(2,1)-divisors
+through this
+
+It can be checked by computer [4] that all of these point configurations here
+impose independent conditions on divisors of bidegree (2, 1) and hence there
+are no such nontrivial divisors.
+
+7. The magic of the torsion
+It will turn out that the torsion in the Picard group of the Godeaux surface
+can perform some magic for us which will be indispensable for the construction of the length 11 exceptional sequence, namely, it can charm away
+unwanted sections. By this we mean that although H 0 (X, L) 6= 0 for some
+line bundle L on X, we will have H 0 (X, L ⊗ Oτ ) = 0 for τ ∈ Pic(X)tors
+nontrivial. We now briefly discuss these phenomena.
+
+24
+
+BÖHNING, BOTHMER, AND SOSNA
+
+Lemma 7.1. Let L = O(D) be an effective line bundle on X with L2 <
+0 and D, p∗ (D) irreducible divisors. Then for τ ∈ Pic(X)tors ≃ Z/5Z
+nontrivial, one has
+H 0 (X, L ⊗ Oτ ) = 0 .
+/ X (where Y is the
+Proof. It suffices to note that for the cover p : Y
+∗
+2
+0
+∗
+Fermat) we have (p L) < 0, hence H (Y, p (L)) = 1 and H 0 (X, L) = 1.
+Since by the projection formula
+M
+H 0 (X, L ⊗ Oτ ),
+H 0 (Y, p∗ (L)) = H 0 (X, L) ⊕
+τ ∈Z/5Z−{0}
+
+the claim follows.
+
+
+
+The previous lemma is basically all we will use. We remark however that
+it may also very well happen that H 0 (X, L) = 0 for a line bundle L on X,
+whereas H 0 (X, L ⊗ Oτ ) 6= 0: this happens for example for L = KX where
+H 0 (X, L ⊗ Oτ ) = 1 (see [31]). We will use the following obvious result to
+ensure later that we do not create unwanted sections in Hom-spaces of our
+line bundle sequence.
+Lemma 7.2. If L is not numerically equivalent to any effective divisor, then
+always
+H 0 (X, L ⊗ Oτ ) = 0.
+
+Lemma 7.3. Let I, J, K, L be four pairwise different indices out of {0, . . . , 4}
+and consider
+±
+− EL±
+D := 2KX + EI± + EJ± − EK
+(Here arbitrary combinations of + and − are allowed, so the only requirement is that the elliptic curves are from distinct fibres). Then we have
+
+1 if D = K + L±
+k and i 6= 0
+H 0 (O(D) ⊗ Oτ i ) =
+0 otherwise.
+Proof. We use the linear equivalence
+3K − L00 = Ei+ + Ei−
+to write
+±
+D = 8KX − 2L00 − EI∓ − EJ∓ − EK
+− EL± .
+Since I, J, K, L ∈ {0, . . . , 4} are different there is exactly one missing index.
+After repeated application of δ ∈ Aut(X) we can assume that the missing
+index is 0. So we only need to consider
+
+D = 8KX − 2L00 − E1± − E2± − E3± − E4± .
+A comparison of numerical classes shows that of the 16 sign combinations
+only + − −+ and − + +− are of the type D = K + L±
+k . We now compute
+the ideal of the curve
+D0 = 2L00 + E1± + E2± + E3± + E4±
+
+DERIVED CATEGORY OF GODEAUX SURFACE
+
+25
+
+on the Fermat surface in all 16 cases using a Macaulay2 script [4]. It turns
+out that in the two cases above there is (modulo the Fermat equation) a
+unique degree 7 polynomial F that contains D0 . One can further check
+that F is Z/5Z invariant. It follows that in degree 8 we have the equations
+F x1 , . . . , F x4 on which Z/5Z acts with weights 1, 2, 3, 4. In particular none
+of them ist Z/5Z invariant. This shows that O(D) = O(8K − D0 ) has no
+section and O(D) ⊗ Oτi has one section for each i 6= 0.
+In the other 14 cases the ideals are generated (except for the Fermat equation) in degree 9. Therefore
+
+H 0 (O(D) ⊗ Oτ i ) = 0
+for all i if D 6= K + L±
+k.
+
+
+
+8. The exceptional sequence of length 11 on X
+Let Db (X) be the bounded derived category of coherent sheaves on X. Recall the
+Definition 8.1. An object E in Db (X) is called exceptional if RHom• (E, E) ≃
+C. A sequence (E1 , . . . , En ) of exceptional objects Ei is called an exceptional
+sequence if RHom• (Ei , Ej ) = 0 whenever i > j. The sequence is called complete if the smallest full triangulated subcategory containing all the Ei is
+equivalent to Db (X).
+It is clear that a variety with a complete exceptional sequence has a free
+Grothendieck group, and that the maximal length of an exceptional sequence
+is always bounded by the rank of that group. It follows that for our Godeaux
+surface X this length is bounded by 11. In fact, this is attained. For this
+we lift the sequence described in Proposition 5.6 after tensoring it with
++
+−
+OX (E4,4
+− E0,4
+):
+Theorem 8.2. Let X be the classical Godeaux surface and τ ∈ Z/5Z a
+nontrivial torsion class. Then there is an exceptional sequence of length 11
+in Db (X):
+(L1 , . . . , L11 )
+
+26
+
+BÖHNING, BOTHMER, AND SOSNA
+
+where all the Li are line bundles (of course, the sequence is not complete).
+In the notation established in Section 4, these Li are the following:
++
++
+L1 = OX (E4,0
+− E4,0
+) = OX ,
++
++
+L2 = OX (E4,0
+− E3,0
+),
++
++
++
++
+L3 =: M = OX (KX + E0,0
+− E1,0
+− E2,0
++ E4,0
+),
++
++
+L4 = OX (E4,0
+− E2,0
+),
++
++
+L5 = OX (E4,0
+− E1,0
+),
++
+−
+L6 = OX (E4,0
+− E0,0
+),
++
++
++
+−
+L7 =: N = OX (KX + E0,0
+− E1,0
+− E2,0
++ E3,0
+),
++ −1
++
+−
+L8 = N ⊗ O(E0,3
+) ⊗ Oτ ≃num OX (E4,1
+− E0,1
+),
+−
++
+),
+− E0,2
+L9 = OX (E4,2
+−
++
+),
+− E0,3
+L10 = OX (E4,3
++ −1
++
+−
+L11 = N ⊗ O(E0,2
+) ⊗ Oτ ≃num OX (E4,4
+− E0,4
+).
+
+For i 6= 3, 7 the line bundle Li is of degree 0, while L3 = M and L7 = N
+are of degree 1.
+Proof. One checks (for example with Macaulay2 [4]) that the classes of Li
++
+− ∗
+tensored with OX (E4,4
+− E0,4
+) agree with those of Proposition 5.6.
+1
+2
+Since h (X, OX ) = h (X, OX ) = 0, every line bundle on X is exceptional.
+First of all one then has that χ(Li , Lj ) = 0 for all i > j. This follows from
+Proposition 5.6. Thus it suffices to show that
+2
+∨
+0
+∨
+h0 (X, L∨
+i ⊗Lj ) = 0 and h (X, Li ⊗Lj ) = h (X, Lj ⊗Li ⊗KX ) = 0 for all i > j .
+∨
+Now the bundles L∨
+i ⊗ Lj and Lj ⊗ Li ⊗ KX are of degree −1, 0 or 1 in all
+but the following seven cases:
+
+L∨
+j ⊗ Li ⊗ KX for (i, j) = (3, 2), (3, 1), (7, 6), (7, 5), (7, 4), (7, 2), (7, 1) .
+In these cases L∨
+j ⊗ Li ⊗ KX has degree 2. Let us call these the exceptional
+cases and exclude them for the moment. In the non-exceptional cases one
+can check (by computer [4]) that the respective line bundles are not even
+numerically equivalent to any effective divisor (here we use the classification
+of the effective degree 1 divisors in Section 4) unless we look at L∨
+11 ⊗ L7 =
+∨ ⊗ L = L∨ ⊗ N . These are numerically equivalent to elliptic
+L∨
+⊗
+N
+or
+L
+7
+11
+8
+8
+curves on X of self-intersection −1, however, the way we chose L8 and L11
+∨
+above shows that up to linear equivalence the bundles L∨
+11 ⊗ N and L8 ⊗ N
+are really of the form OX (F ) ⊗ Oτ where F is such an elliptic curve and τ
+is a nontrivial torsion class in Z/5Z. Hence they do not have sections by
+Lemma 7.1.
+Let us now consider the remaining exceptional cases. It turns out that in
+all these cases L∨
+j ⊗ Li ⊗ KX is (up to linear equivalence resp. isomorphism
+
+DERIVED CATEGORY OF GODEAUX SURFACE
+
+27
+
+of line bundles) equal to
+±
+2KX + EI± + EJ± − EK
+− EL±
+
+where I, J, K, L are four pairwise different indices out of {1, . . . , 5}. Hence
+we get the desired vanishing of global sections in these cases by Corollary
+6.4.
+
+Remark 8.3. This gives a counterexample to Kuznetsov’s Nonvanishing
+Conjecture, see [21, Conj. 9.1]. In fact, we have a semiorthogonal decomposition in Db (X)
+Db (X) = hA, L1 , . . . , L11 , i
+where A is the admissible subcategory (for this notion and that of a semiorthogonal decomposition we refer to [21, Sect. 2]) which is right orthogonal to
+the exceptional sequence of line bundles (hence it must be written to the
+left of the sequence; go figure). The Hochschild homology HH• (A) is zero:
+Hochschild homology is additive on semiorthogonal decompositions and by
+the Hochschild-Kostant-Rosenberg isomorphism
+M
+HHi (Db (X)) ≃
+H p (X, ΩqX ) .
+q−p=i
+
+Hence, since all rational cohomology classes on X are algebraic, HHi (Db (X)) ≃
+C11 . But
+HH• (hL1 , . . . , L11 i) ≃ C11 ,
+thus HH• (A) = 0. However, it is not true that A = 0 as predicted by the
+conjecture: the exceptional sequence is not full because the Grothendieck
+group of X is not free.
+9. Explicit objects in the orthogonal to the exceptional
+sequence
+In the preceding section we saw that there is a semi-orthogonal decomposition
+Db (X) = hA, L1 , . . . , L11 i ,
+where A =
+6 0 and does not contain any further exceptional objects. In fact,
+all objects in A have vanishing Chern character. Here we produce some
+explicit nontrivial objects in A. We will later need the following
+Lemma 9.1. Let Oτ be a nontrivial torsion bundle on X. Then the sequence
+(Oτ , L2 , . . . , L11 )
+is also exceptional.
+Proof. By Lemma 7.2 and Lemma 7.3 it suffices to show that the line bundles
+OX (KX ) ⊗ Li for i = 3, 7 which are of the form
+±
+OX (2KX + EI± + EJ± − EK
+− EL± )
+
+are not numerically equivalent to K + L±
+k . This is again checked in [4]. 
+
+28
+
+BÖHNING, BOTHMER, AND SOSNA
+
+Concretely, notice that for any nontrivial torsion bundle Oτ on X we have
+Ext2 (OX , Oτ ) ≃ H 0 (X, KX ⊗ Oτ−1 )∨ ≃ C
+hence we get a nontrivial arrow in Db (X):
+OX
+
+/ Oτ [2] .
+
+Let Cτ be the mapping cone of this. Note that Cτ is nontrivial and its class
+in the Grothendieck group K(X) is 5-torsion: indeed, for the Fermat cover
+/ X we have in K(X)
+p: Y
+5([OX ] − [Oτ ]) = p∗ p∗ ([OX ] − [Oτ ]) = p∗ ([OY ] − [OY ]) = 0 .
+Then we have:
+Proposition 9.2. The object Cτ is nontrivial and in A, i.e. RHom• (Li , Cτ ) =
+0 for all i = 1, . . . , 11.
+Proof. From the distinguished triangle
+/ Oτ [2]
+
+OX
+
+/ Cτ
+
+/ OX [1]
+
+we get a long exact sequence
+...
+
+/ Extk (OX , OX )
+
+/ Extk (OX , Oτ [2])
+
+/ Extk (OX , Cτ )
+
+/ ... .
+
+As Extk (OX , OX ) = H k (X, OX ) = 0 for k 6= 0 and Extk (OX , Oτ [2]) =
+H k+2 (X, Oτ ) (note also that
+H 0 (X, Oτ ) = 0, H 1 (X, Oτ ) = 0, H 2 (X, Oτ ) = C )
+we get
+0
+
+/ Ext−1 (OX , Cτ )
+
+/ H 0 (X, OX )
+
+/ H 2 (X, Oτ )
+
+/ Ext0 (OX , Cτ )
+
+/0
+
+and Extk (OX , Cτ ) = 0 for k 6= −1, 0. The map between H 0 (X, OX ) ≃
+Hom(OX OX ) and H 2 (X, Oτ ) ≃ Hom(OX , Oτ [2]) (both one-dimensional
+/ Oτ [2],
+spaces) is given by the composition with the nontrivial arrow O
+k
+hence is an isomorphism. Thus Ext (OX , Cτ ) = 0 for all k. Notice that
+L 1 = OX .
+Consider now one of the Li with i = 2, . . . , 11. Again we get a long exact
+sequence
+...
+
+/ Extk (Li , OX )
+
+/ Extk (Li , Oτ [2])
+
+/ Extk (Li , Cτ )
+
+/ ... .
+
+But because the original sequence is exceptional, Extk (Li , OX ) = 0 for all
+i ≥ 2 and all k, and likewise, by Lemma 9.1, Extk (Li , Oτ [2]) ≃ Extk+2 (Li ⊗
+Oτ−1 , OX ) = 0 for all i ≥ 2 and all k. Hence, Extk (Li , Cτ ) = 0 for all i and
+k, and Cτ is in A as claimed.
+
+
+DERIVED CATEGORY OF GODEAUX SURFACE
+
+29
+
+10. The A∞ -algebra of derived endomorphisms of the
+exceptional sequence
+Consider a deformation {Xt } of X = X0 among numerical Godeaux surfaces
+with Z/5-torsion, all of whose canonical models are Z/5-quotients of quintics
+in P3 . Since, pg = q = 0, the sequence of line bundles (Li ) deforms along
+with the surface, and by upper-semicontinuity,
+(L1,t , . . . , L11,t )
+is still an exceptional sequence for t in a small neighbourhood of 0 in the
+family. Moreover, since Bloch’s conjecture holds for all these surfaces by
+Voisin’s work [36], there is a decomposition
+Db (Xt ) = hAt , L1,t , . . . , L11,t i
+with K0 (At ) = Z/5.
+L
+•
+Consider Lt = 11
+i=1 Li,t and the differential graded algebra At = RHom (Lt , Lt )
+of derived endomorphisms of the exceptional sequence above. It has a minimal model in the sense of [18], 3.3, i.e. we consider the Yoneda algebra
+H ∗ (At ) together with its A∞ -structure such that m1 = 0, m2 =Yoneda multiplication and there is a quasi-isomorphism of A∞ -algebras At ≃ H ∗ (At )
+lifting the identity of H ∗ (At ). The goal of this section is to show
+Proposition 10.1. The A∞ -algebra H ∗ (At ) is constant in a neighbourhood
+of a generic point of the family {Xt }. The categories
+hL1,t , . . . , L11,t i
+are all equivalent in that neighbourhood.
+The argument is inspired by the proof of rigidity for the exceptional sequences similar to ours in the recent preprint [1] by Alexeev and Orlov. We
+also would like to thank Dmitri Orlov for explaining the argument to us and
+helping with the proof of the statement in Proposition 10.1.
+We use
+Lemma 10.2. The following hold:
+(1) The sequence
+(L1 , L2 , L4 , L5 , L6 , L8 , L9 , L10 , L11 )
+is completely orthogonal. Moreover, (L3 , L7 ) are completely orthogonal.
+(2) We have
+χ(Li , L3 ) = −1, i < 3,
+
+χ(Lj , L7 ) = −1, j < 7, j 6= 3
+
+χ(L3 , Ls ) = 1, 3 < s, s 6= 7,
+
+χ(L7 , Lt ) = 1, 7 < t .
+
+(3) One has
+Hom(Li , Lj ) 6= 0 ⇐⇒ i = j or (i, j) = (2, 3) .
+(4) If χ(Li , Lj ) = 1, then Ext2 (Li , Lj ) = C.
+
+30
+
+BÖHNING, BOTHMER, AND SOSNA
+
+(5) If χ(Li , Lj ) = −1, then Ext2 (Li , Lj ) = (0).
+Proof. Most of it is checked already in [4]. The only additional statement
+that we needed to check with Macaulay 2 is (4). The rest is obvious by
+direct computation.
+
+Note that the same properties will hold for the sequence (Li,t ) by uppersemicontinuity for t in a small neighbourhood of 0, except possibly (3): it
+may happen that both dim Hom(L2,t , L3,t ) and dim Ext1 (L2,t , L3,t ) go down
+by 1 away from t = 0. This is irrelevant for the subsequent argument.
+Let us recall now some facts about A∞ -categories that we need to prove
+Proposition 10.1. A possible reference is the first chapter in Seidel’s book
+[34]. In particular, in an A∞ -category we are given a set of objects Xi with
+a graded vector space hom(X0 , X1 ) for any pair of objects, and composition
+maps of every order d ≥ 1
+hom(X0 , X1 ) ⊗ hom(X1 , X2 ) ⊗ · · · ⊗ hom(Xd−1 , Xd )
+
+/ hom(X0 , Xd )[2 − d]
+
+satisfying the A∞ -associativity equations, which we actually need not know
+precisely here. The important point is that md is homogeneous of degree
+2 − d. Another important point is cf. [34] that any homotopy unital A∞ category is quasi-isomorphic to a strictly unital one, i.e. we may assume
+md (a0 ⊗ · · · ⊗ ai−1 ⊗ id ⊗ ai+1 ⊗ · · · ⊗ ad ) = 0, d ≥ 3
+which means md , d ≥ 3, is zero as soon as one of its arguments is a homothetic automorphism of an object. We can now give the
+Proof. (of Proposition 10.1) We think of the Li,t as the objects of our A∞ category. It is clear that
+m2 : hom(X0 , X1 ) ⊗ hom(X1 , X2 )
+
+/ hom(X0 , X2 )
+
+is always the zero map in our case if X0 , X1 , X2 are pairwise different;
+in fact, this follows from Lemma 10.2, part (1). Hence it suffices to prove
+that there is no higher multiplication, i.e. mi = 0 for i ≥ 3. Then the
+endomorphism algebra of our category is just a usual graded algebra, and
+the algebra structure is completely determined and does not deform.
+Clearly, md = 0 for d ≥ 5: in fact, if i < j < k < l < m < n, one of the
+spaces
+RHom• (Li,t , Lj,t ), RHom• (Lj,t , Lk,t )
+RHom• (Lk,t , Ll,t ), RHom• (Ll,t , Lm,t ), RHom• (Lm,t , Ln,t )
+is the zero space. Now look at md = 4 (it is helpful to picture the Li,t ,
+i 6= 3, 7, as objects of one sort, say circles, and picture the L3,t , L7,t as
+special, say, boxes). By Lemma 10.2 it follows that the smallest degree of a
+nonzero element in a space
+hom(Li,t , Lj,t ) ⊗ hom(Lj,t , Lk,t ) ⊗ hom(Lk,t , Ll,t ) ⊗ hom(Ll,t , Lm,t )
+
+DERIVED CATEGORY OF GODEAUX SURFACE
+
+31
+
+for i < j < k < l < m is equal to 5. But m4 lowers the degree by 2, and
+there are no Ext3 ’s. The case of m3 follows similarly, but needs some more
+checking: we have to look at possible nonzero compositions
+hom(Li,t , Lj,t ) ⊗ hom(Lj,t , Lk,t ) ⊗ hom(Lk,t , Ll,t )
+
+/ hom(Li,t , Ll,t )
+
+for i < j < k < l, and find that the smallest degree of a nonzero element
+in the left-hand space is always 4 except in one particular case which we
+will describe shortly. However, m3 lowers the degree by 1, so degree 4
+elements are mapped to zero. Let us consider the particular case, where we
+compose the potential degree 0 morphism from L2,t to L3,t with a degree 2
+morphism from L3,t to some Li,t , 3 < i < 7, and then compose with a degree
+1 morphism to go to L7,t : this gives a degree 3 element to which we may
+apply m3 to get a degree 2 element in Ext2 (L2,t , L7,t ): however, this space
+is zero by Lemma 10.2, part (5). This completes the proof.
+
+Remark 10.3. The arguments of this section have some other consequences
+which deserve mentioning. Consider the complementary category A to the
+sequence (Li ) and put A0 = hA, OX i. Then A0 contains all elements of
+Pic(X)tors , but
+OX ⊕ O τ ⊕ O τ 2 ⊕ O τ 3 ⊕ O τ 4
+is not a strong generator of A0 : in fact, the only derived endomorphisms
+of this object are again homotheties of the respective torsion bundles, and
+Ext2 (Oτ i , Oτ j ) = C for i 6= j. Hence the Yoneda algebra H ∗ (D) of this
+object (with its A∞ -structure) has no higher multiplication (composing three
+degree 2 morphisms gives something of degree 6 which cannot be mapped
+to something nonzero by m3 which has degree −1; similarly for the mi ,
+i ≥ 4). Hence H ∗ (D) is a usual graded algebra; but then it easily follows
+that HH0 (H ∗ (D)) = H ∗ (D)/[H ∗ (D), H ∗ (D)] has rank 5; this cannot be if
+the above were a generator since HH∗ (A0 ) has rank 1.
+This indicates that there must be other objects in A which are “not built out
+of the torsion on X”, in particular are not of the type Cτ . By Theorem 4 of
+[30] one may obtain a strong generator of A by projecting OX ⊕M⊕M2 into
+A, where M is a very ample line bundle on X. We do not know, however,
+how explicitly this projection is computable, and, moreover, if the resulting
+complex is still simple enough to allow any interesting conclusions about A.
+References
+[1] V. Alexeev and D. Orlov, Derived categories of Burniat surfaces and exceptional
+collections, preprint (2012), arXiv:1208.4348v2.
+[2] W. Barth, K. Hulek, C. Peters and A. van de Ven, Compact complex surfaces, 2nd
+ed., Erg. der Math. und ihrer Grenzgebiete (3) 4, Springer, Berlin, 2004.
+[3] I. Bauer, F. Catanese and R. Pignatelli, Surfaces of general type of geometric genus
+zero: a survey, preprint (2010), arXiv:1004.2583v3.
+[4] Chr. Böhning, H.-Chr. Graf v. Bothmer, P. Sosna, Macaulay 2 files for
+“On the derived category of the classical Godeaux surface”, available at
+http://www.math.uni-hamburg.de/home/boehning/research/DerivedGodeaux.m2
+
+32
+
+BÖHNING, BOTHMER, AND SOSNA
+
+[5] S. Boissière and A. Sarti, Counting lines on surfaces, Ann. Sc. Norm. Super. Pisa
+Cl. Sci. (5) 6 (2007), no. 1, 39–52.
+[6] Bourbaki, Lie groups and Lie algebras, Chapters 4-6, Springer, Berlin, 2002.
+[7] K. Fritzsche and H. Grauert, From holomorphic functions to complex manifolds,
+Grad. Texts Math. 213, Springer, New York, 2002.
+[8] W. Fulton, Intersection theory, Erg. der Math. und ihrer Grenzgebiete (3) 2,
+Springer, Berlin, 1984.
+[9] W. Fulton and J. Harris, Representation Theory: a first course, Grad. Texts in
+Math. 129 Springer, New York, 1991.
+[10] M. Green, Generic initial ideals, in: Six lectures on commutative algebra, 119–186,
+Mod. Birkhäuser Class., Birkhäuser Verlag, Basel, 2010.
+[11] L. Gruson, R. Lazarsfeld and C. Peskine, On a theorem of Castelnuovo, and the
+equations defining space curves, Invent. Math. 72 (1983), no. 3, 491–506.
+[12] V. Guletskii and C. Pedrini, The Chow motive of the Godeaux surface, in: Algebraic
+Geometry, 179–195, de Gruyter, Berlin, 2002.
+[13] I. Hambleton and M. Kreck, On the classification of topological 4-manifolds with
+finite fundamental group, Math. Ann. 280 (1988), 85–104.
+[14] R. Hartshorne, Algebraic geometry, Grad. Texts in Math. 52, Springer, New YorkHeidelberg, 1977.
+[15] J.E. Humphreys, Introduction to Lie algebras and representation theory, Grad.
+Texts in Math. 9, Springer, New York-Berlin, 1972.
+[16] Y. Kawamata, D-equivalence and K-equivalence, J. Diff. Geom. 61 (2002), no. 1,
+147-171.
+[17] Y. Kawamata, Derived categories and birational geometry, in: Algebraic Geometry.
+Part 2, Seattle, 2005, 655–665, Proc. Sympos. Pure Math. vol. 80, Amer. Math.
+Soc., Providence, RI, 2009.
+[18] B. Keller, Introduction to A-infinity algebras and modules, Homology, Homotopy
+and Applications, Volume 3, Number 1 (2001), 1–35.
+[19] M. Kontsevich, Noncommutative motives, Talk at the conference on the occasion
+of the sixty first birthday of Pierre Deligne, October 17-20, 2005, available at
+http://www.ihes.fr/~ maxim/TEXTS/ncmotives (Skoda notes).pdf
+[20] D. Kotschick, On manifolds homeomorphic to P2C #P2C , Invent. Math. 95 (1989),
+591–600.
+[21] A. Kuznetsov, Hochschild homology and semiorthogonal decompositions, preprint
+(2009), arXiv:0904.4330v1.
+[22] A. Kuznetsov, Derived categories of cubic fourfolds, Cohomological and geometric
+approaches to rationality problems, 219–243, Progr. Math. 282, Birkhäuser Boston,
+Inc., Boston, MA, 2010.
+[23] S. Maggiolo, Automorphisms of numerical Godeaux surfaces with torsion of order
+3,4, or 5, preprint (2010), arXiv:1002.3494v1.
+[24] G. Malle and D. Testerman, Linear Algebraic Groups and Finite Groups of Lie
+Type, Cambridge Studies in advanced mathematics 133, Cambridge University
+Press, Cambridge (2011).
+[25] M. Marcolli and G. Tabuada, From exceptional collections to motivic decompositions via noncommutative motives, preprint (2012), arXiv:1202.6297v2.
+[26] Y. Miyaoka, Tricanonical maps of numerical Godeaux surfaces, Invent. Math. 34
+(1976), 99–111.
+[27] S. Okawa, Semi-orthogonal decomposability of the derived category of a curve, Adv.
+Math. 228 (2011), no. 5, 2869–2873.
+[28] D. Orlov, Derived categories of coherent sheaves and equivalences between them,
+Russian Math. Surveys 58 (2003), 511–591.
+[29] D.O. Orlov, Derived categories of coherent sheaves, and motives, Russian Math.
+Surveys 60 (2005), no. 6, 1242–1244.
+
+DERIVED CATEGORY OF GODEAUX SURFACE
+
+33
+
+[30] D. Orlov, Remarks on generators and dimensions of triangulated categories,
+Moscow Math. J., vol. 9, (2009), 1, 153–159
+[31] M. Reid, Campedelli versus Godeaux, in: Problems in the theory of surfaces and
+their classification (Cortona, 1988), 309–365, Sympos. Math. XXXII, Academic
+Press, London, 1991.
+[32] R. Rouquier Catégories dérivées et géométrie birationnelle (d’après Bondal, Orlov,
+Bridgeland, Kawamata et al.), Séminaire Bourbaki. Vol. 2004/2005. Astérisque No.
+307 (2006), Exp. No. 946, viii, 283–307.
+[33] M. Schütt, T. Shioda and R. van Luijk, Lines on Fermat surfaces, J. Number
+Theory 130 (2010), no. 9, 1939–1963.
+[34] P. Seidel, Fukaya categories and Picard-Lefschetz theory, Zürich Lecture Notes in
+Advanced Mathematics, EMS (2008).
+[35] G. Tabuada, A guided tour through the garden of noncommutative motives, preprint
+(2011), arXiv:1108.3787v1.
+[36] C. Voisin, Sur les zéro-cycles de certaines hypersurfaces munies d’un automorphisme, Ann. Scuola Norm. Sup. Pisa Cl. Sci., Serie 4, vol. 19 (1992), 473–492.
+Christian Böhning, Fachbereich Mathematik der Universität Hamburg, Bundesstraße 55, 20146 Hamburg, Germany
+E-mail address: christian.boehning@math.uni-hamburg.de
+Hans-Christian Graf von Bothmer, Fachbereich Mathematik der Universität
+Hamburg, Bundesstraße 55, 20146 Hamburg, Germany
+E-mail address: hans.christian.v.bothmer@uni-hamburg.de
+Pawel Sosna, Fachbereich Mathematik der Universität Hamburg, Bundesstraße
+55, 20146 Hamburg, Germany
+E-mail address: pawel.sosna@math.uni-hamburg.de
+
+

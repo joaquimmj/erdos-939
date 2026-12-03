@@ -1,0 +1,16 @@
+structure ((), (), (), (0, 1, 2, 3)) L=4: 0 systems, total 0, cand 0, 0s
+structure ((), (), (0,), (0, 1, 2)) L=3: 0 systems, total 0, cand 0, 2s
+structure ((), (), (0, 1, 2), (1,)) L=3: 0 systems, total 0, cand 0, 4s
+structure ((), (), (0,), (1, 2, 3)) L=4: 0 systems, total 0, cand 0, 5s
+structure ((), (), (0, 1, 2), (3,)) L=4: 0 systems, total 0, cand 0, 7s
+structure ((), (), (0, 1), (0, 1)) L=2: 0 systems, total 0, cand 0, 11s
+structure ((), (), (0, 1), (0, 2)) L=3: 12 systems, total 12, cand 0, 21s
+structure ((), (), (0, 1), (1, 2)) L=3: 0 systems, total 12, cand 0, 25s
+structure ((), (), (0, 1), (2, 3)) L=4: 186 systems, total 198, cand 0, 342s
+structure ((), (0,), (0,), (0, 1)) L=2: 0 systems, total 198, cand 0, 364s
+structure ((), (0,), (0, 1), (1,)) L=2: 0 systems, total 198, cand 0, 407s
+structure ((), (0, 1), (1,), (1,)) L=2: 0 systems, total 198, cand 0, 420s
+structure ((), (0,), (0,), (1, 2)) L=3: 36 systems, total 234, cand 0, 432s
+structure ((), (0,), (0, 1), (2,)) L=3: 159 systems, total 393, cand 0, 480s
+structure ((), (0,), (1,), (1, 2)) L=3: 6 systems, total 399, cand 0, 495s
+structure ((), (0, 1), (2,), (2,)) L=3: 0 systems, total 399, cand 0, 511s

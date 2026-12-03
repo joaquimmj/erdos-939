@@ -1,0 +1,12 @@
+p 17 k 3 N 5220 q1 types {(1, 2): [np.int64(1), np.int64(0), np.int64(0), np.int64(1)], (1, 1, 1): [np.int64(1), np.int64(0), np.int64(1), np.int64(0)], (3,): [np.int64(1), np.int64(0), np.int64(1), np.int64(3)]}
+relations found (with repetitions): 18
+(1, 2) [[np.int64(1), np.int64(0), np.int64(0), np.int64(1)], [np.int64(1), np.int64(0), np.int64(1), np.int64(2)], [np.int64(1), np.int64(8), np.int64(8), np.int64(1)], [np.int64(1), np.int64(9), np.int64(0), np.int64(9)]]
+(1, 2) [[np.int64(1), np.int64(0), np.int64(0), np.int64(1)], [np.int64(1), np.int64(0), np.int64(2), np.int64(3)], [np.int64(1), np.int64(5), np.int64(5), np.int64(1)], [np.int64(1), np.int64(12), np.int64(0), np.int64(6)]]
+(1, 2) [[np.int64(1), np.int64(0), np.int64(0), np.int64(1)], [np.int64(1), np.int64(3), np.int64(8), np.int64(6)], [np.int64(1), np.int64(10), np.int64(2), np.int64(10)], [np.int64(1), np.int64(10), np.int64(11), np.int64(2)]]
+(1, 2) [[np.int64(1), np.int64(0), np.int64(0), np.int64(1)], [np.int64(1), np.int64(3), np.int64(15), np.int64(13)], [np.int64(1), np.int64(5), np.int64(3), np.int64(16)], [np.int64(1), np.int64(8), np.int64(3), np.int64(13)]]
+(1, 2) [[np.int64(1), np.int64(0), np.int64(0), np.int64(1)], [np.int64(1), np.int64(7), np.int64(1), np.int64(12)], [np.int64(1), np.int64(7), np.int64(9), np.int64(3)], [np.int64(1), np.int64(14), np.int64(5), np.int64(9)]]
+(1, 2) [[np.int64(1), np.int64(0), np.int64(0), np.int64(1)], [np.int64(1), np.int64(9), np.int64(12), np.int64(4)], [np.int64(1), np.int64(12), np.int64(15), np.int64(4)], [np.int64(1), np.int64(14), np.int64(12), np.int64(16)]]
+
+real	3m36.964s
+user	1m35.549s
+sys	0m1.023s

@@ -1,0 +1,3 @@
+SPURIOUS 71 raw=1
+SPURIOUS 119 raw=1
+FINISHED 175 configs, 0 with valid solutions, 58s

@@ -1,0 +1,7 @@
+structure ((), (), (), (0, 1, 2)) L=3: 0 systems, total 0, cand 0, 0s
+structure ((), (), (0,), (0, 1)) L=2: 0 systems, total 0, cand 0, 1s
+structure ((), (), (0,), (1, 2)) L=3: 0 systems, total 0, cand 0, 1s
+structure ((), (0,), (0,), (0,)) L=1: 0 systems, total 0, cand 0, 2s
+structure ((), (0,), (0,), (1,)) L=2: 12 systems, total 12, cand 0, 5s
+structure ((), (0,), (1,), (2,)) L=3: 3100 systems, total 3112, cand 0, 30s
+th=(2, 2, 2) TH4=0 K=3 part 0/1 FINISHED: 3112 systems, 0 survivors

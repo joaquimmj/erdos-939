@@ -1,0 +1,6 @@
+271^3 + 2^3 * 3^5 * 73^3 = 919^3
+    {'sum_exact': True, 'n_terms': True, 'positive_gt1': True, 'distinct': True, 'factor_crosscheck': True, 'primes_certified': True, 'r_powerful': True, 'joint_gcd_1': True, 'pairwise_coprime': True, 'has_perfect_rth_power': True}
+    r=4 check: False
+3^4 * 29^3 * 89^3 + 7^3 * 11^3 * 167^3 = 2^7 * 5^4 * 353^3
+    {'sum_exact': True, 'n_terms': True, 'positive_gt1': True, 'distinct': True, 'factor_crosscheck': True, 'primes_certified': True, 'r_powerful': True, 'joint_gcd_1': True, 'pairwise_coprime': True, 'has_perfect_rth_power': True}
+    r=4 check: False

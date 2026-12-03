@@ -1,0 +1,5 @@
+N=6 p=1009: 1 parameter values with a dependency
+  t = 252 small rationals: [(-1, 4), (-2, 8), (-3, 12)] hits: 3 [(6, 0, (((0, 6),), ((1, 6),), ((3, 6),), ((4, 6),))), (6, 0, (((0, 6),), ((2, 6),), ((3, 6),), ((5, 6),))), (6, 0, (((1, 6),), ((2, 6),), ((4, 6),), ((5, 6),)))]
+N=7 p=1009: 0 parameter values with a dependency
+N=8 p=1009: 0 parameter values with a dependency
+N=9 p=1009: 0 parameter values with a dependency

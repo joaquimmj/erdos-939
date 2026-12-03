@@ -1,0 +1,13 @@
+structure ((), (), (), (0, 1, 2)) L=3: 0 systems, total 0, cand 0, 0s
+structure ((), (), (0,), (0, 1)) L=2: 0 systems, total 0, cand 0, 1s
+structure ((), (), (0, 1), (1,)) L=2: 0 systems, total 0, cand 0, 1s
+structure ((), (), (0,), (1, 2)) L=3: 0 systems, total 0, cand 0, 1s
+structure ((), (), (0, 1), (2,)) L=3: 45 systems, total 45, cand 0, 2s
+structure ((), (0,), (0,), (0,)) L=1: 0 systems, total 45, cand 0, 3s
+structure ((), (0,), (0,), (1,)) L=2: 0 systems, total 45, cand 0, 5s
+structure ((), (0,), (1,), (1,)) L=2: 0 systems, total 45, cand 0, 6s
+MODSURVIVOR ((), (0,), (1,), (2,)) 6 ((0, 3, 3, ()), (3, 0, 0, (3,)), (0, 0, 0, (6,)), (0, 0, 0, (6,)))
+MODSURVIVOR ((), (0,), (1,), (2,)) 6 ((3, 0, 3, ()), (0, 3, 0, (3,)), (0, 0, 0, (6,)), (0, 0, 0, (6,)))
+MODSURVIVOR ((), (0,), (1,), (2,)) 6 ((3, 3, 0, ()), (0, 0, 3, (3,)), (0, 0, 0, (6,)), (0, 0, 0, (6,)))
+structure ((), (0,), (1,), (2,)) L=3: 195 systems, total 240, cand 3, 8s
+th=(3, 3, 3) TH4=3 K=3 part 0/1 FINISHED: 240 systems, 3 survivors

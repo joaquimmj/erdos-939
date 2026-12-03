@@ -1,0 +1,2 @@
+structure ((), (), (), (0,)) L=1: 2 systems, total 2, cand 0, 0s
+th=(2, 2, 2) TH4=0 K=1 part 0/1 FINISHED: 2 systems, 0 survivors

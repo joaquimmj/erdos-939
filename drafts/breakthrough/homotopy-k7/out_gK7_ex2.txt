@@ -1,0 +1,1 @@
+FINISHED 10 configs, 0 with valid solutions, 235s
