@@ -1,0 +1,76 @@
+\section{\texorpdfstring{The case $r=4$}{The case r=4}}\label{sec:r4}
+
+For $r=4$ the equation is $a+b=c$ with $a,b,c$ $4$-powerful and coprime. No example is known.
+
+\subsection{What is known}
+\begin{itemize}[leftmargin=*]
+\item Cambie: no solution with $\max(a,b)\le10^{14}$ \cite{EPforum}. Here: none with $c\le9\cdot10^{18}$
+(Proposition~\ref{prop:r4search}); none with small prime support of any size (Proposition~\ref{prop:sunit}); none with
+$c<10^{18}$ in the ABC@Home list (Proposition~\ref{prop:abchome}). An external search to $10^{22}$ is reported in
+\cite{vanRijn} (Remark~\ref{rem:external}).
+\item Finiteness follows from abc (Theorem~\ref{thm:abc4}) and from Campana's conjecture (Abramovich--V\'arilly-Alvarado
+\cite{AVA}). Unconditionally, Browning and Verzobio \cite{BrowningVerzobio} bound the number $N(B)$ of primitive $a+b=c$
+with $a$ $p$-full, $b$ $q$-full, $c$ $r$-full and $c\le B$. Their Theorem~1.1 gives, for $p=q=r$ and all sufficiently
+large $r$, $N(B)\ll B^{2/r-\eta_r+\varepsilon}$; for $r=4$ one must use their Corollary~4.4, $N(B)\ll
+B^{1/p+1/q-\eta(p,q,r)+\varepsilon}$ with $\eta=\max\{0,\eta_0,\eta_1\}$. Evaluating their definitions at $p=q=r=4$
+(our computation: $\kappa_{4,4}=\rho_{4,4}=1$, $\Lambda_4(0)=3/22$, $\Lambda_4(1)=1/4$) gives
+$\eta_1(4,4,4)=\frac15\min(\frac14-\frac3{22},\frac12-\frac14)=\frac1{44}$, hence $N(B)\ll B^{21/44+\varepsilon}$ for $r=4$.
+Finiteness is out of reach of their method.
+\item For fixed fourth-power-free parts $A,B,C$, $Ax^4+By^4=Cz^4$ is a curve of genus $3$, with finitely many points by
+Faltings \cite{Faltings}; equations $Ax^p+By^q=Cz^r$ with $1/p+1/q+1/r<1$ have finitely many primitive solutions
+(Darmon--Granville \cite{DarmonGranville}). Infinitely many solutions would therefore need infinitely many shapes.
+\end{itemize}
+
+\begin{theorem}[no algebraic family for $r=4$; proof]\label{thm:r4family}
+Let $C$ be a smooth projective curve of genus $g$ over an algebraically closed field of characteristic $0$, and
+$\varphi:C\to\PP^1$ of degree $d\ge1$ such that every point of $\varphi^{-1}\{0,1,\infty\}$ has multiplicity $\ge4$ except for
+$s$ points. Then $d\le8g-8+3s$. In particular a family of solutions along a curve of genus $0$ (resp.\ $1$) in which
+powerfulness is automatic needs at least $3$ (resp.\ $1$) ``free'' parameter values, where the values themselves must be
+$4$-powerful.
+\end{theorem}
+\begin{proof}
+The three fibres contain at most $s+(3d-s)/4$ points, so Riemann--Hurwitz gives
+$2g-2\ge-2d+3d-s-(3d-s)/4=d/4-3s/4$.
+\end{proof}
+
+By contrast, for $r=5$ the analogous count does not exclude genus $0$ with two free points, which is why the Price-type
+framework of \S\ref{sec:identities} is the natural one there.
+
+\subsection{Mordell--Weil sieve on coefficient triples}
+
+\begin{proposition}[computer-assisted, exact]\label{prop:mwsieve}
+\emph{Source:} \code{drafts/breakthrough/r4-attack/}.
+Write $a=Ax^4$, $b=By^4$, $c=Cz^4$ with $A,B,C$ fourth-power-free, pairwise coprime, $\rad(A)\mid x$ etc. Among the
+triples with $A\le B$ and $A,B,C\le100$: $121{,}781$ are excluded by local conditions, $933$ by a quotient elliptic curve
+of rank $0$, and $636$ are open (\code{fermat4.py}). A Mordell--Weil sieve on the quotients $Y^2=X^3+kX$ (ranks proved with
+PARI \code{ellrank}, bases saturated with Sage, exact torsion; soundness tested on $43$ quotients carrying genuine admissible
+points) closes $386$ of the $636$, and $(1,1,17)$ is closed by Flynn--Wetherell \cite{FlynnWetherell}. So for all but the
+$249$ triples listed in \code{unresolved_final.txt} there is no solution with these fourth-power-free parts, \emph{of any
+size}. Among the remaining ones, $23$ have the form $(1,B,1)$ and carry trivial points that no sieve can remove, and $4$ have
+a quotient of unproved rank.
+\end{proposition}
+\noindent\emph{Caveat.} The sieve rests on a single implementation that has not been reviewed by anyone else; its only
+safeguard is the soundness test on $43$ quotients carrying genuine admissible points (\code{r4-attack/NOTES.md}).
+
+\begin{proposition}[computer-assisted, exact]\label{prop:r4quartic}
+\emph{Source:} \code{drafts/breakthrough/generalized-fermat-shapes/r4_quartic.py}.
+Writing $a=Ax^4$, $b=By^4$, $c=Dw^2$ with $D$ squarefree, the triples $A,B\le40$, $D\le80$ ($12{,}974$ triples) are either
+locally impossible ($12{,}246$), have no point by $2$-descent ($173$; $168$ proved, $5$ conditional), have rank $0$ and no
+solution ($24$), or have positive rank ($531$); in the last case all points of canonical height $\le300$ were checked: none
+gives a solution, except that one point, with a $76$-digit $w$ ($A=1$, $B=34$, $D=1$), is undecided because $w$ was not
+factored.
+\end{proposition}
+
+\begin{proposition}[computer-assisted, exact]\label{prop:pyth4}
+\emph{Source:} \code{drafts/breakthrough/recurrences-pell/pyth4.py}.
+An $r=4$ solution with all terms squares is a primitive Pythagorean triple with powerful sides. There is none with
+$m,n\le10^9$ in the parametrisation $(m^2-n^2,2mn,m^2+n^2)$. This is complete for hypotenuse $m^2+n^2\le10^{18}$, i.e.\ for
+largest term $c\le10^{36}$; larger hypotenuses are only partly covered.
+\end{proposition}
+
+\begin{heuristic}\label{heur:r4}
+A singular-series model calibrated on the exact lists predicts $1.33$ solutions with $c\in[10^3,9\cdot10^{18}]$ (observed
+$0$; the same model over-predicts $r=3$ by about $10\times$) and about $1.4\cdot10^{-4}$ beyond $9\cdot10^{18}$. A size-free
+route to finiteness for given shapes is Chabauty or covering collections on the genus-$3$ curves, as in
+\cite{FlynnWetherell}.
+\end{heuristic}

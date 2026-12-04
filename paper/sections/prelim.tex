@@ -1,0 +1,105 @@
+\section{Preliminaries}\label{sec:prelim}
+
+\subsection{Notation}\label{ssec:notation}
+Throughout, $r$ is the parameter of the problem and $R$ the multiplicity threshold of a Price-type identity
+(Definition~\ref{def:price}; $R=5$ except in calibrations). In \eqref{eq:r5}, $e$ is the sum; $e_{i\rho}$ denotes an
+exponent. $K$ is the number of non-free root incidences of an identity, $d$ its degree and $s$ its number of monomial
+terms; $K_{\PP^2}$ is the canonical class. $q$ denotes the conic $x^2+y^2+z^2+xy+yz+zx$ (\S\S\ref{ssec:k6},
+\ref{ssec:planar}) and $q(\cdot)$ the quality of a tuple (\S\ref{ssec:ramaekers}); Price's prime is written $q$ only in
+the proof of Theorem~\ref{thm:price}. $F$ is the Fermat quintic surface, $F_1$ the family of \S\ref{ssec:f1} and $\F_p$
+the finite field. $\varphi=(1+\sqrt5)/2$ is the golden ratio and $\omega$ a primitive cube root of unity. Other local
+symbols are defined where they are used.
+
+\subsection{\texorpdfstring{Shapes of $r$-powerful numbers}{Shapes of r-powerful numbers}}
+
+\begin{lemma}\label{lem:shape}
+Let $r\ge2$.
+\begin{enumerate}[label=(\alph*)]
+\item A positive integer $n$ is $r$-powerful if and only if $n=\prod_{j=r}^{2r-1}m_j^{\,j}$ for some positive integers
+$m_j$. For $r=5$: $n=u^5v^6w^7y^8z^9$.
+\item Every $r$-powerful $n$ can be written uniquely as $n=A\,x^r$ with $A$ $r$-th-power-free and $\rad(A)\mid x$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+(a) Every integer $e\ge r$ is a sum of integers in $[r,2r-1]$ (write $e=qr+s$ with $q\ge1$, $0\le s<r$ and replace one
+summand $r$ by $r+s$). Apply this to each exponent. (b) Write $v_p(n)=rq_p+s_p$ with $0\le s_p<r$; then $q_p\ge1$
+whenever $p\mid n$, and $A=\prod p^{s_p}$, $x=\prod p^{q_p}$; uniqueness is that of Euclidean division.
+\end{proof}
+
+The number of $r$-powerful integers up to $X$ is $\sim c_rX^{1/r}$ (Erd\H{o}s--Szekeres \cite{ErdosSzekeres}); for $r=5$ we enumerate
+$329{,}544$ of them up to $10^{22}$ (\S\ref{sec:searches}).
+
+\subsection{Coprimality}
+For $r=4$ the equation has three terms and joint gcd $1$ is the same as pairwise coprimality. For $r=5$ the two
+conditions differ, and the difference matters:
+
+\begin{proposition}[computer-assisted, exact]\label{prop:known}
+\emph{Source:} \code{search/verify.py}, output \code{results/verification_known.txt}.
+Equations \eqref{eq:cambie} and \eqref{eq:kitamura} hold; every term is $5$-powerful; the joint gcd of the three
+summands is $1$. The factorisations were computed by trial division, by sympy and by PARI/GP (all three agree) and each
+prime factor was certified prime. Neither solution is pairwise coprime as a $4$-tuple $(a,b,c,-e)$: in Kitamura's
+solution $2$ divides two summands and $7$ divides two summands; in Cambie's, $2$ divides two summands and $3$ divides a
+summand and the sum. The arithmetic (sums, gcds, primality of the bases) is also checked in Lean~4 with Mathlib by
+\code{paper/lean/KnownSolutions.lean}.
+\end{proposition}
+
+\begin{table}[ht]
+\centering\small
+\caption{The two known solutions of \eqref{eq:r5}.}\label{tab:known}
+\begin{tabular}{@{}lll@{}}
+\toprule
+ & Kitamura & Cambie\\
+\midrule
+$a$ & $2^5\cdot17^6=772{,}402{,}208$ & $11^5\cdot13^5=59{,}797{,}108{,}943$\\
+$b$ & $7^{11}=1{,}977{,}326{,}743$ & $2^{12}\cdot23^6=606{,}355{,}001{,}344$\\
+$c$ & $2^5\cdot3^6\cdot7^8=134{,}481{,}277{,}728$ & $2^8\cdot3^{10}\cdot5^7=1{,}180{,}980{,}000{,}000$\\
+$e$ & $3^7\cdot13^7=137{,}231{,}006{,}679$ & $3^7\cdot61^5=1{,}847{,}132{,}110{,}287$\\
+shared primes & $2$ ($a,c$), $7$ ($b,c$) & $2$ ($b,c$), $3$ ($c,e$)\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Price's identity}\label{ssec:price}
+For every $r$,
+\begin{equation}\label{eq:price}
+(X+Y)^r=(X-Y)^r+\sum_{\substack{1\le j\le r\\ j\ \mathrm{odd}}}2\binom rj X^{r-j}Y^j .
+\end{equation}
+
+\begin{theorem}[Price, with GPT-5.5 Pro \cite{EPforum}; Lean formalisation by Aristotle]\label{thm:price}
+For every $r\ge6$ there are infinitely many $r$-powerful numbers that are sums of $r-2$ distinct, positive, $r$-powerful
+numbers with joint gcd $1$.
+\end{theorem}
+
+\begin{proof}[Sketch]
+Take $X=q^r$, $Y=B^r$ with $B$ divisible by every prime factor of the coefficients $2\binom rj$ and $q>B$ prime. Each
+term $2\binom rjX^{r-j}Y^j$ with $j\ge1$ is $r$-powerful (its primes divide $qB$, and $B^{rj}$ absorbs the coefficient),
+and $(X\pm Y)^r$ are $r$-th powers. The right side of \eqref{eq:price} has $\lceil r/2\rceil+1\le r-2$ terms for
+$r\ge6$; to reach exactly $r-2$ distinct summands the formal proof splits the term $j=3$ into several terms with
+distinct coefficients summing to $2\binom r3$, all of whose primes divide $B$. A prime dividing every summand is not $q$
+(since $q\nmid (X-Y)^r$), hence divides $B$ (look at a term $X^{r-j}Y^j$), hence divides $X-Y=q^r-B^r$ and therefore
+$q$: a contradiction, so the joint gcd is $1$.
+\end{proof}
+
+The Lean~4/Mathlib proof is in \code{lean/} (\code{Erdos939/Price.lean}, ported from Aristotle's file, and
+\code{Erdos939/Main.lean}, which proves the four ``research solved'' statements of \texttt{formal-conjectures} \cite{FC939}
+--- \code{infinite_of_six_le}, \code{finite}, \code{seven}, \code{eight} --- against their exact definitions, the
+statements being checked equal by \code{rfl}). No \code{sorry} is used; the axioms are \code{propext},
+\code{Classical.choice}, \code{Quot.sound}. The build (\code{lake build}, Lean v4.33.1) was carried out in the repository
+on 19 November 2026; it formalises a known argument and is not new mathematics.
+
+\begin{remark}[why $r=5$ is different]\label{rem:price5}
+For $r=5$, \eqref{eq:price} reads $(X+Y)^5=(X-Y)^5+10X^4Y+20X^2Y^3+2Y^5$: four summands instead of three. Grouping two
+of them does not help: $(X+Y)^5-(X-Y)^5=2Y(5X^4+10X^2Y^2+Y^4)$, and both completions of the square,
+$5X^4+10X^2Y^2+Y^4=(Y^2+5X^2)^2-20X^4=5(X^2+Y^2)^2-4Y^4$, give $2+2$ relations (\code{notes/o3_r5.md}). A different grouping does
+give a $3+1$ relation with one ``thin'' condition (the family $F_1$ of \S\ref{ssec:f1}).
+\end{remark}
+
+\subsection{A heuristic count}\label{ssec:naiveheur}
+\begin{heuristic}\label{heur:naive}
+Choosing $r-2$ $r$-powerful numbers of size about $X$ gives about $X^{(r-2)/r}$ tuples, and their sum is $r$-powerful
+with ``probability'' $X^{1/r-1}$; the expected number of solutions in a dyadic range $[X,2X)$ is therefore about
+$X^{-1/r}$, which is summable. The naive model predicts finitely many solutions for \emph{every} $r$; Price's identity
+shows that it is wrong for $r\ge6$, because algebraic structure (a polynomial identity) beats it. The question for
+$r=5$ is therefore whether such structure exists; most of this paper is about that question.
+\end{heuristic}

@@ -1,0 +1,430 @@
+\section{One-variable polynomial identities}\label{sec:identities}
+
+\subsection{Framework}\label{ssec:framework}
+Price's family comes from a linear relation among binary forms whose roots, away from two ``free'' points, all have
+multiplicity $\ge r$. For $r=5$ we look for four such forms.
+
+\begin{definition}\label{def:price}
+Fix a threshold $R\ge2$ (here $R=5$). A \emph{Price-type identity} of degree $d$ is a relation
+\begin{equation}\label{eq:pt}
+\lambda_1T_1+\lambda_2T_2+\lambda_3T_3+\lambda_4T_4=0,\qquad
+T_i=X^{a_i}Y^{b_i}\prod_{\rho}(X-\rho Y)^{e_{i\rho}},
+\end{equation}
+between binary forms of degree $d$ over a field $k$ of characteristic $0$, with all $\lambda_i\ne0$, each $e_{i\rho}$
+either $0$ or $\ge R$ (the roots $\rho\in\bar k^{\times}$ with $e_{i\rho}\ge R$ are \emph{non-free}; $0$ and $\infty$ are
+\emph{free} and carry any multiplicities $a_i,b_i$), no point of $\PP^1$ at which all four terms vanish, and no two
+terms proportional (equivalently, by Lemma~\ref{lem:nondeg}, no vanishing subsum). We write $t=X/Y$, call $T_i$ a
+\emph{monomial} if it has no non-free root, let $s$ be the number of monomials, and let $K=\sum_{i,\rho}[e_{i\rho}>0]$
+be the number of \emph{root incidences}. The \emph{structure} of an identity is the incidence pattern of root labels in
+terms; its \emph{pattern} adds the exponents.
+\end{definition}
+
+\begin{remark}[relevance]\label{rem:relevance}
+If \eqref{eq:pt} holds over $\Q$, substituting $X=x^5$, $Y=y^5$ makes every term a product of a fifth power, a
+constant and powers of $x$, $y$, $x-\rho y$ with exponents $\ge5$; absorbing the constants as in
+Theorem~\ref{thm:price} produces infinitely many relations $\pm A\pm B\pm C\pm E=0$ between $5$-powerful integers.
+Turning them into solutions of \eqref{eq:r5} also needs the sign pattern $(3,1)$ on some real interval and control of
+common factors; we do not need this converse, since all our results about identities over $\Q$ are negative.
+Conversely, a polynomial family of solutions in which $5$-powerfulness holds \emph{identically}, i.e.\ every term is a
+constant times a product of polynomials with exponents $\ge5$ (condition (c) of Theorem~\ref{thm:multi}), produces
+such an identity. A family whose values merely happen to be $5$-powerful is not covered by this statement.
+\end{remark}
+
+\subsection{Elementary structure, Wronskian and Pl\"ucker bounds}\label{ssec:elem}
+
+\begin{lemma}[Haj\'os \cite{Hajos}]\label{lem:hajos}
+A polynomial with $s\ge1$ nonzero terms has no nonzero root of multiplicity $\ge s$.
+\end{lemma}
+\begin{proof}
+Induction on $s$: divide by the lowest power of $t$ and differentiate; this removes one term and lowers the multiplicity
+of every nonzero root by exactly one.
+\end{proof}
+
+\begin{theorem}\label{thm:mono}
+\emph{Source:} \code{notes/o3_identities.md}.
+In a Price-type identity with $R=5$, at most one term is a monomial.
+\end{theorem}
+\begin{proof}
+If $s=4$, four monomials with no vanishing subsum all have the same exponent, hence a common zero at $0$ or $\infty$.
+If $s=3$, the non-monomial term is a combination of three monomials with a nonzero root of multiplicity $\ge5$,
+contradicting Lemma~\ref{lem:hajos}. Let $s=2$, $T_1+T_2=-(\alpha t^m+\beta t^n)$. If $m=n$ the same argument applied to
+$(\theta-m)$, $\theta=t\,d/dt$, gives the contradiction, so let $m\ne n$. A root common to $T_1$ and $T_2$ would be a root
+of multiplicity $\ge5$ of a binomial, which is impossible; so the non-free root sets $A$ of $T_1$ and $B$ of $T_2$ are
+disjoint. Applying $(\theta-m)(\theta-n)$ yields $W_1+W_2=0$ with $W_i=t^{a_i}\prod(t-\rho)^{e_{i\rho}-2}Q_i$,
+$\deg Q_1\le2|A|$, $\deg Q_2\le2|B|$, $W_i\ne0$. Each root of $A$ has multiplicity $\ge3$ in $W_1$ and must divide
+$Q_2$, so $3|A|\le2|B|$, and symmetrically $3|B|\le2|A|$; hence $A=B=\emptyset$, a contradiction.
+\end{proof}
+
+\begin{lemma}[non-degeneracy; proof]\label{lem:nondeg}
+In a Price-type identity with threshold $R\ge3$, $V=\mathrm{span}(T_1,\dots,T_4)$ has dimension $3$, any three of the
+$T_i$ are linearly independent, and $V$ has no base point.
+\end{lemma}
+\begin{proof}
+No base point holds by definition. Suppose $\dim V=2$. Then $f=T_1/T_2$ is a map $\PP^1\to\PP^1$ of degree $d$ and the
+$T_i$ are four distinct fibres. A point lies in one fibre only, so the fibres contain at most $K+2$ points in total. By
+Riemann--Hurwitz, $2d-2\ge\sum_{i=1}^4(d-\#f^{-1}(\text{fibre }i))\ge4d-K-2$, i.e.\ $K\ge2d$. But
+$4d=\sum_i\deg T_i\ge RK\ge2Rd$, which is impossible for $R\ge3$. If three terms were dependent, the fourth would lie in
+their span and $\dim V\le2$.
+\end{proof}
+
+\begin{lemma}[Wronskian bound; proof]\label{lem:wronskian}
+In a Price-type identity with threshold $R\ge3$,
+\[
+d\ \le\ 2K-6+\sum_{i}\min(a_i,2)+\sum_i\min(b_i,2).
+\]
+\end{lemma}
+\begin{proof}
+By Lemma~\ref{lem:nondeg}, $W=W(T_i,T_j,T_k)\ne0$, and by the relation it is the same for all triples up to a nonzero
+constant; as a binary form it has degree $3(d-2)$. At a point $P$, choose the triple so that it omits a term not
+vanishing at $P$ (one exists, as there is no base point). Each entry of the column of $T_i$ in the Wronskian matrix has
+order $\ge\max(\mu_{i,P}-2,0)$, so $\ord_PW\ge\sum_{i=1}^4\max(\mu_{i,P}-2,0)$. Summing over $P$ and using
+$\sum_i\deg T_i=4d$ gives $3d-6\ge4d-2K-\sum\min(a_i,2)-\sum\min(b_i,2)$, using that each non-free incidence
+has multiplicity $\ge2$.
+\end{proof}
+
+The following sharpening was found during the campaign (\code{drafts/breakthrough/obstruction-theorem/}); we give a
+complete proof.
+
+\begin{theorem}[sharp local Pl\"ucker inequality; ``Theorem B'' in the repository]\label{thm:plucker}
+For $P\in\PP^1$ let $o(P)=(\ord_PT_1,\dots,\ord_PT_4)$ and let $r_{\min}(o)$ be the least value of
+$\nu_1+(\nu_2-1)+(\nu_3-2)$ over integers $0\le\nu_1<\nu_2<\nu_3$ such that (i) every $o_i$ is one of the $\nu_j$, and
+(ii) $\#\{j:\nu_j\ge v\}\ge\min(\#\{i:o_i\ge v\},3)$ for every $v\ge0$ (and $r_{\min}=+\infty$ if no such $\nu$ exists).
+Then every Price-type identity with threshold $R\ge3$ satisfies
+\begin{equation}\label{eq:plucker}
+\sum_{P\in\{0,\infty\}\cup\{\text{non-free roots}\}} r_{\min}(o(P))\ \le\ 3d-6 .
+\end{equation}
+\end{theorem}
+\begin{proof}
+By Lemma~\ref{lem:nondeg}, $V$ is a base-point-free linear series $g^2_d$ on $\PP^1$. Let $\nu_1(P)<\nu_2(P)<\nu_3(P)$
+be its vanishing sequence at $P$ and $\mathrm{wt}(P)=\sum_j(\nu_j(P)-j+1)\ge0$ its ramification weight. The Pl\"ucker
+formula for a linear series $g^m_d$ on a curve of genus $g$ \cite[Ch.~I, Exercise~C]{ACGH} gives
+$\sum_P\mathrm{wt}(P)=(m+1)d+(m+1)m(g-1)$, which is $3d-6$ here. Every nonzero section has
+order equal to some $\nu_j(P)$, which is (i); and the sections vanishing to order $\ge v$ form a subspace of dimension
+$\#\{j:\nu_j\ge v\}$ containing those $T_i$ with $o_i\ge v$, any three of which are independent, which is (ii). Hence
+$\mathrm{wt}(P)\ge r_{\min}(o(P))$, and dropping the points other than $0$, $\infty$ and the non-free roots gives \eqref{eq:plucker}.
+\end{proof}
+
+\begin{remark}\label{rem:rmin}
+For a non-free root in one term with multiplicity $\mu$, $r_{\min}=\mu-2$; for a root shared by two terms with
+multiplicities $\mu,\mu'$, $r_{\min}=\mu+\mu'-3$, plus $1$ if $\mu=\mu'$; a root in exactly three terms gives
+$r_{\min}=+\infty$, as does a unique minimum among the $a_i$ (or the $b_i$) at the free points. Since
+$r_{\min}(o)\ge\sum_i\max(o_i-2,0)$, Theorem~\ref{thm:plucker} implies Lemma~\ref{lem:wronskian}. The implementation
+\code{drafts/breakthrough/obstruction-theorem/plucker.py} computes $r_{\min}$ by exhaustive search over $\nu$; every
+known identity (the $\sqrt5$, conic and tetrahedral identities below, and the $K=20$ identity) satisfies
+\eqref{eq:plucker}, with equality for the first three.
+\end{remark}
+
+\begin{theorem}[$K$ is unbounded over $\C$; proof]\label{thm:compose}
+If $(T_i(X,Y))$ is a Price-type identity over $k$ with invariants $(d,K)$, then $(T_i(X^n,Y^n))$ is a Price-type identity
+over $k$ with invariants $(nd,nK)$.
+\end{theorem}
+\begin{proof}
+$(t-\rho)^e$ becomes $\prod_{z^n=\rho}(t-z)^e$ ($n$ distinct roots, exponent unchanged), $t^a$ becomes $t^{na}$; a
+common zero, a vanishing subsum or a proportional pair would already exist for $n=1$.
+\end{proof}
+
+Applied to the identity of Theorem~\ref{thm:k4} below, this gives Price-type identities over $\C$ with $K=4n$ for
+every $n$. Hence no inequality that holds for all complex identities (Wronskian, Pl\"ucker, Riemann--Hurwitz,
+Brownawell--Masser \cite{BrownawellMasser}, orbifold Bogomolov--Miyaoka--Yau, \dots) can bound $K$: \emph{a complete
+negative answer for $r=5$ must use the field of definition}. Over $\Q$ an identity exists if and only if a
+\emph{primitive} one (not of the form $f(t^n)$, $n\ge2$) exists, so an exhaustion ``no identity with $K\le K_0$''
+only shows that every rational identity has a primitive core with $K>K_0$.
+
+\subsection{\texorpdfstring{Exact classification for $K\le5$}{Exact classification for K<=5}}\label{ssec:kle5}
+By Theorem~\ref{thm:mono}, $s\le1$. If $s=1$, the three other terms carry at least one non-free root each, so
+$K\ge3$; if $s=0$, $K\ge4$.
+
+\begin{proposition}[computer-assisted, exact over $\Q$]\label{prop:k3}
+\emph{Source:} \code{search/identities_k3.py}.
+There is no Price-type identity with $R=5$, $s=1$, $K=3$ over $\C$.
+\end{proposition}
+\noindent\emph{What was checked.} The three non-free roots are distinct (shown by hand) and $a_i+e_i\le9$ (Mason--Stothers
+\cite{Mason,Stothers} after applying $\theta-m$). For each pattern with $a_i+e_i\le10$, each position of the normalised
+root $1$ and each exponent $m$ of the monomial, a Gr\"obner basis over $\Q$ of the $3\times3$ minors of the coefficient
+matrix, saturated by $\rho\sigma(\rho-1)(\sigma-1)(\rho-\sigma)$, is $\{1\}$: $33{,}963$ systems, all $\{1\}$, no
+degenerate case (\code{results/identities_k3_part*.txt}). This rests on \code{sympy.groebner} only.
+
+\begin{lemma}[fifth roots; proof]\label{lem:fifthroot}
+Let $k\subset\overline\Q$ be a field and $H\in\overline\Q(u)$ (or a binary form over $\overline\Q$). If $H^5=\kappa R$ with
+$\kappa\in\overline\Q^{\times}$ and $R\in k(u)$ (resp.\ a binary form over $k$), then $H=\beta P$ with $\beta\in\overline\Q^{\times}$
+and $P\in k(u)$ (resp.\ a binary form over $k$).
+\end{lemma}
+\begin{proof}
+Factor $R=c\prod_j\pi_j^{m_j}$ with $\pi_j$ irreducible over $k$. Over $\overline\Q$ each $\pi_j$ splits into distinct
+linear factors, each of multiplicity $m_j$ in $R$; since $R=\kappa^{-1}H^5$, every $m_j$ is divisible by $5$. Put
+$P=\prod_j\pi_j^{m_j/5}$; then $(H/P)^5$ is a constant, so $H/P$ is a constant $\beta$.
+\end{proof}
+
+\begin{theorem}\label{thm:k4}
+The relation
+\begin{equation}\label{eq:sqrt5}
+5\sqrt5\,Y\big[(X+Y)^5+(X-Y)^5\big]=X\big[(X+\sqrt5Y)^5-(X-\sqrt5Y)^5\big]
+\end{equation}
+is a Price-type identity with $R=5$, $s=0$, $K=4$, $d=6$ over $\Q(\sqrt5)$. Both sides equal
+$10\sqrt5\,XY(X^4+10X^2Y^2+5Y^4)$. There is no Price-type identity over $\Q$ obtained from it by a M\"obius change of
+variables, nor any substitution $X=f(u)$, $Y=g(u)$ with $f,g\in\overline\Q(u)$, $f/g$ non-constant, making the four terms
+proportional to elements of $\Q(u)$.
+\end{theorem}
+\begin{proof}
+The equality is a direct expansion (checked in \code{paper/scripts/check_identities.py} and in Lean,
+\code{paper/lean/KnownSolutions.lean}). M\"obius maps: the four non-free roots $1,-1,\sqrt5,-\sqrt5$ each lie alone in a
+term; after a M\"obius change of variables making the identity rational, each term is a form over $\Q$ up to a scalar,
+so its unique non-free root is Galois-fixed, i.e.\ rational; the four images would then have a rational cross-ratio; but
+$(1,-1;\sqrt5,-\sqrt5)=((\sqrt5-1)/(\sqrt5+1))^2=(7-3\sqrt5)/2\notin\Q$, and the cross-ratio is invariant under
+M\"obius maps. Substitutions: suppose $T_i=\kappa_iR_i$ with $\kappa_i\in\overline\Q^\times$, $R_i\in\Q(u)$, and put
+$v=f/g$, $F=(v+1)/(v-1)$, $G=(v+\sqrt5)/(v-\sqrt5)$, all non-constant. Since $F^5=T_1/T_2$ and $G^5=-T_3/T_4$ are
+constant multiples of elements of $\Q(u)$, Lemma~\ref{lem:fifthroot} gives $F=\beta P$ and $G=\gamma Q$ with
+$\beta,\gamma\in\overline\Q^\times$ and $P,Q\in\Q(u)$ non-constant. Eliminating $v=(F+1)/(F-1)$,
+\[
+Q=N(P),\qquad N=\begin{pmatrix}(1+\sqrt5)\beta & 1-\sqrt5\\ \gamma(1-\sqrt5)\beta & \gamma(1+\sqrt5)\end{pmatrix}\in\mathrm{PGL}_2(\overline\Q).
+\]
+For $\sigma\in\Gal(\overline\Q/\Q)$, also $Q=\sigma(N)(P)$; a M\"obius map fixing the transcendental element $P$ is the
+identity, so $\sigma(N)=N$ in $\mathrm{PGL}_2$, and after dividing by its entry $1-\sqrt5$ the matrix $N$ has rational
+entries. The ratio of the first two entries gives $\beta\in\Q^\times\cdot\frac{1-\sqrt5}{1+\sqrt5}=\Q^\times\varphi^{-2}$,
+that of the last and the second gives likewise $\gamma\in\Q^\times\varphi^{-2}$, and that of the third and the second
+gives $\gamma\beta\in\Q$. But $\gamma\beta\in\Q^\times\varphi^{-4}$ and $\varphi^{4}=(7+3\sqrt5)/2\notin\Q$: a contradiction.
+\end{proof}
+
+\begin{proposition}[computer-assisted, exact over $\Q$]\label{prop:k45}
+Up to M\"obius normalisation, the only Price-type identity with $R=5$ and $K\le5$ over $\C$ is \eqref{eq:sqrt5}.
+In particular there is none over $\Q$ with $K\le5$.
+\end{proposition}
+\noindent\emph{What was checked} (all Gr\"obner bases with Singular via Sage/passagemath, saturation by the nonzero and
+pairwise distinct roots and by $\lambda_2\lambda_3\lambda_4$; patterns bounded by Lemma~\ref{lem:wronskian}):
+\begin{itemize}[leftmargin=*]
+\item $s=0$, $K=4$ (\code{search/identities_k4.py}): $881{,}468$ systems over $\Q$ (all exponent patterns and all
+$14$ set partitions of the terms describing shared roots); $44$ not excluded: $43$ are trivial (two identical terms
+cancelling) and one is \eqref{eq:sqrt5}.
+\item $s=1$, $K=4$ (\code{search/identities_k4s1.py}): $1{,}128{,}014$ systems over $\Q$, none survives.
+\item $K=5$ (\code{search/identities_general.py 5 5}): $26$ structures, $36{,}098{,}358$ systems (from structure $8$ on,
+one representative per orbit of the symmetries: renaming roots, permuting terms of equal structure, $t\mapsto1/t$;
+tested to keep exactly one representative per orbit). Structures $1$--$5$ were decided over $\Q$; structures $6$--$26$
+first modulo the two primes $2147483629$ and $2147483587$, then again over $\Q$ (\code{results/kgen/K5Q_part*.txt}):
+every system is $(1)$ over $\Q$ by its Gr\"obner basis or by the ideal of $4\times4$ minors (with the $\lambda_i$
+eliminated); the last $16$ hard systems were decided without time limit by \code{search/decide_one.py}
+(\code{results/kgen/hard16/}), each in under $80$ minutes.
+\item Calibrations: with threshold $R=2$ or $3$ the same programs find the expected relations, e.g.
+$(t+1)^3-(t-1)^3=6t^2+2$.
+\end{itemize}
+An ideal equal to $(1)$ over $\Q$ has no point over $\C$, which is why this statement holds over $\C$.
+
+\subsection{\texorpdfstring{$K=6$: a classification modulo two primes per system}{K=6: a classification modulo two primes per system}}\label{ssec:k6}
+
+\begin{proposition}[computer-assisted, mostly modulo $p$; status of 4 December 2026]\label{prop:k6}
+\code{search/identities_general.py 5 6} enumerates $59$ structures and $619{,}267{,}868$ systems ($619{,}267{,}868$ is the
+sum of the $59$ structure counts in \code{results/kgen/counts_R5_K6.txt}; the per-part progress counters in
+\code{K6_part*.txt} are cumulative and cannot be added). Each system is tested at two primes; which pair depends on the
+structure.
+\begin{enumerate}[label=(\alph*)]
+\item \emph{Pass 1} (\code{results/kgen/K6_part*.txt}): every system is decided modulo two primes ($2147483629$,
+$2147483587$ for structures $1$--$4$, then $536870909$, $536870879$) by the full ideal within $0.5$\,s or the
+ideal of $4\times4$ minors within $2$\,s, except $9{,}148$ lines marked MODHARD, which are $9{,}079$ distinct systems
+(mostly structures with $5$--$6$ roots, $13\le d\le18$).
+\item \emph{Pass 2} (\code{search/decide_modhard.py}, $15$\,s per system, \code{results/kgen/MH_part*.txt}): $4{,}874$
+excluded modulo $p$, $4{,}183$ timeouts, $22$ stuck.
+\item \emph{Pass 3} (\code{search/decide_sp.py}, $60$\,s, roots with equal exponents in one term replaced by their sum and
+product, \code{results/kgen/SP_part*.txt}) on the $4{,}205$ remaining: total after passes 2--3, \textbf{$8{,}126$
+excluded modulo $p$, $951$ timeouts, $2$ non-excluded}.
+\item The $2$ non-excluded systems contain the identity of Proposition~\ref{prop:conic} below, in two charts: one
+(structure $((),(0,1),(2,3),(4,5))$, $d=10$) has a Gr\"obner basis over $\Q$ containing $p_2^2+p_2p_3+p_3^2$ with
+$p_3\ne0$, hence no rational point (\code{search/notone_sp2_check.py}); the other
+(structure $((0),(1),(2,3),(4,5))$, $d=10$, pattern $((0,(5)),(5,(5)),(0,(5,5)),(0,(5,5)))$) is the positive control: its
+ideal is zero-dimensional and contains the genuine identity over $\Q(\omega)$. In both systems every term is a constant
+times the fifth power of a binary quadratic form, so by Corollary~\ref{cor:quadfifth} \emph{no} point of either system
+is rational (not only the conic identity). This uses the computer-assisted Proposition~\ref{prop:planar}.
+\item \emph{This paper} (\code{paper/scripts/thmB_filter.py}): Theorem~\ref{thm:plucker} excludes, exactly and
+independently of any prime, $808$ of the $951$ timeouts. The $143$ remaining systems (structure $((0),(1),(2,3),(4,5))$:
+$139$; $((),(0,1),(2,3),(4,5))$: $4$; degrees $10$: $2$, $11$: $52$, $12$: $89$) are \textbf{undecided}. The two
+non-excluded systems of (d) pass the Pl\"ucker test with excess $0$, as they must.
+\end{enumerate}
+\end{proposition}
+
+\begin{remark}[what ``excluded modulo $p$'' means]\label{rem:modp}
+If the ideal of a system is not $(1)$ over $\Q$, then it is not $(1)$ modulo $p$ for all but finitely many primes $p$.
+An exclusion modulo two primes therefore misses a complex solution only if both primes are among these finitely
+many exceptions. This is strong evidence, but not a proof: we do not bound the exceptional primes. An exact pass over
+$\Q$ (as was done for $K=5$) is needed to turn Proposition~\ref{prop:k6} into a theorem; it has not been done.
+\end{remark}
+
+\begin{proposition}[exact over $\Q(\omega)$]\label{prop:conic}
+Let $\omega$ be a primitive cube root of unity. Then
+\begin{equation}\label{eq:conicid}
+(t^2-t-2)^5+\omega(\omega^2t^2-\omega t-2)^5+\omega^2(\omega t^2-\omega^2t-2)^5+243\,t^5=0
+\end{equation}
+is a Price-type identity with $K=6$, $d=10$. It is the restriction of
+$(x+y+z)^5-x^5-y^5-z^5=5(x+y)(y+z)(z+x)(x^2+y^2+z^2+xy+yz+zx)$ to the conic
+$q=x^2+y^2+z^2+xy+yz+zx=0$, which is positive definite, hence has no real point.
+\end{proposition}
+\noindent\emph{Check.} \code{paper/scripts/check_identities.py} reduces both identities to $0$ (modulo $\omega^2+\omega+1$
+for \eqref{eq:conicid}); the conic parametrisation in the chart of (d) is \code{drafts/breakthrough/curves-on-quintic-surfaces/conic_k6.py}.
+
+Consequently no statement ``there is no $K=6$ identity over $\C$'' is true. The correct statement is the following.
+
+\begin{conjecture}\label{conj:k6}
+There is no Price-type identity over $\Q$ with $R=5$ and $K=6$.
+\end{conjecture}
+Evidence: Proposition~\ref{prop:k6} (all systems but $143$ excluded modulo two primes or by Theorem~\ref{thm:plucker},
+and the two non-excluded ones without rational point by Corollary~\ref{cor:quadfifth}), and the descent results of
+\S\ref{ssec:descent}, which show that the $\Q(\omega)$ identity cannot be made rational and gives no rational relation
+even sporadically.
+
+\begin{remark}[a methods note: the \code{decide_sp} bug]\label{rem:bug}
+Pass 3 initially read the patterns of the four parts of the computation into one dictionary indexed by (structure,
+position), although positions are local to each part; $750$ verdicts were thus computed on the pattern of another
+part. The error was detected because the positive control of Proposition~\ref{prop:k6}(d) was reported as excluded;
+it was fixed (commit ``decide\_sp: read patterns from the matching K6 part'') and the $750$ systems were recomputed.
+We record it as an argument for keeping known identities inside every exclusion run.
+\end{remark}
+
+\subsection{\texorpdfstring{Beyond $K=6$: slices and new non-rational identities}{Beyond K=6: slices and new non-rational identities}}\label{ssec:beyond}
+
+\begin{theorem}[proof using an exact computation]\label{thm:tetra}
+Let $A(t)=(t-1)^5(t+2-\sqrt3)^5$. Then $\sum_{j=0}^3 i^jA(i^jt)=0$ identically. This is a Price-type identity with $K=8$,
+$d=10$, $a_i=b_i=0$ (a relation between fifth powers of four binary quadratic forms) over $\Q(\zeta_{12})$. No M\"obius
+change of variables makes it real, a fortiori rational.
+\end{theorem}
+\begin{proof}
+The identity is checked by expansion modulo $s^2-3$ (\code{paper/scripts/check_identities.py}). For the second
+claim, let $D$ be the discriminant of binary quadratic forms and $J$ its polar bilinear form. For the four quadratic
+forms $Q_j$ of the identity, the $\mathrm{GL}_2$-invariants are $J_{jk}^2/(D_jD_k)=1/9$ for $j\ne k$ and
+$J_{jk}J_{kl}J_{lj}/(J_{jj}J_{kk}J_{ll})=-1/27$ (exact computation,
+\code{drafts/breakthrough/homotopy-k7/rot4_inv.py}). These invariants do not change if each $Q_j$ is multiplied by a
+nonzero constant or if a linear change of variables is applied. Suppose a M\"obius change of variables made the identity
+real. By Lemma~\ref{lem:fifthroot} (with $k=\mathbb R$, the proof being the same) each $Q_j$ becomes a constant multiple
+of a real form, so we may assume the $Q_j$ real. Then $J_{jk}^2>0$ and $D_jD_k>0$, so all $D_j$ have the same sign
+$\epsilon$. Put $v_j=Q_j/\sqrt{\epsilon D_j}$ and $B=\epsilon J$, so that $B(v_j,v_j)=1$ and $|B(v_j,v_k)|=1/3$ for $j\ne k$;
+since $B(v_j,v_k)B(v_k,v_l)B(v_l,v_j)=-1/27$ for distinct $j,k,l$, the signs can be chosen ($v_j\mapsto\pm v_j$) so that
+$B(v_j,v_k)=-1/3$ for all $j\ne k$. The Gram matrix $G=\frac43I-\frac13\mathbf 1\mathbf 1^{T}$ of the $v_j$ is positive
+semidefinite of rank $3$ (eigenvalues $\frac43,\frac43,\frac43,0$). Writing $G=V^TBV$ with $V$ the $3\times4$ matrix of the
+$v_j$, rank $3$ forces $V$ to be onto $\mathbb R^3$, and then $B(x,x)=y^TGy\ge0$ for $x=Vy$, with equality only if $Gy=0$,
+i.e.\ $BVy=0$, i.e.\ $x=0$. So $B=\pm J$ would be definite on the real space of binary quadratic forms. But the
+discriminant form $b^2-4ac$ is indefinite (signature $(2,1)$), whichever the sign $\epsilon$: a contradiction.
+\end{proof}
+
+The tetrahedral identity and the conic identity \eqref{eq:conicid} are the same object up to M\"obius maps (with the
+dual quadric of $q$ the normalised Gram entries are again $\pm1/3$); $K=6,7,8$ correspond to how many of its eight
+roots are placed at $0$ and $\infty$.
+
+\begin{theorem}[proof using an exact computation]\label{thm:k20}
+Let $w^4=-125/3$ and $P(X,Y)=X^5+wX^4Y-\frac65w^2X^3Y^2+\frac{18}{25}w^3X^2Y^3-3XY^4+\frac w5Y^5$. Then
+\[
+Y\,P(X,Y)^5-Y\,P(-X,Y)^5-X\,P(Y,X)^5-X\,P(Y,-X)^5=0,
+\]
+a Price-type identity with $s=0$, $K=20$, $d=26$ over $\Q(w)$. It is not of the form $f(t^n)$ with $n\ge2$, and it is not
+rational in any M\"obius coordinate that preserves the set $\{0,\infty\}$ of free points.
+\end{theorem}
+\begin{proof}
+The identity is verified exactly modulo $3w^4+125$ (\code{paper/scripts/check_identities.py}; first found by a mod-$p$
+scan of $V_4$-symmetric identities, \code{drafts/breakthrough/number-field-identities/v4orbit/}). Primitivity:
+$T_1=Y\,P(X,Y)^5$ contains the monomials $X^{25}Y$ and $X^{24}Y^2$ with coefficients $1$ and $5w$ (checked with sympy); their
+exponents differ by $(1,-1)$, so $T_1$ is not of the form $X^aY^b\,g(X^n,Y^n)$ with $n\ge2$. Rationality: a M\"obius map
+preserving $\{0,\infty\}$ is $t\mapsto\lambda t$ or $t\mapsto\lambda/t$; the swap $X\leftrightarrow Y$ exchanges
+$T_1\leftrightarrow T_3$ and $T_2\leftrightarrow T_4$, so it suffices to treat $t=\lambda\tau$. If the terms become
+proportional to rational forms, Lemma~\ref{lem:fifthroot} makes $P(\lambda X,Y)$ and $P(Y,\lambda X)$ proportional to
+rational forms, so the coefficient ratios $w/\lambda$ and $w\lambda$ are rational, hence $w^2\in\Q$, whereas
+$w^2=\pm\sqrt{-125/3}$.
+\end{proof}
+
+\begin{proposition}[computer-assisted; partly exact, mostly $\F_p$ evidence]\label{prop:k78}
+\emph{Source:} \code{drafts/breakthrough/homotopy-k7/}, \code{drafts/breakthrough/number-field-identities/}.
+In the following slices no Price-type identity other than the known non-rational ones was found; the nature of the
+check is stated for each slice.
+\begin{enumerate}[label=(\alph*)]
+\item $K=8$, identities invariant under $t\mapsto-t$: $2{,}548{,}128$ systems; all decided over $\Q$ (survivors: only
+degenerate ones, with zero subsums), except one part ($45{,}528$ systems) and $27$ timeouts, for which we only know that
+they have no $\F_{23}$-point (evidence, not a proof; see Remark~\ref{rem:fpgap}).
+\item $K=7$, identities invariant under an involution $t\mapsto c/t$: all $213{,}965$ configurations, exhaustive over
+$\F_{23}$ and $\F_{31}$ (collisions of roots allowed): no point (evidence, not a proof; the Galois gap of
+Remark~\ref{rem:fpgap} was not closed for this slice).
+\item $K=7$, general configurations with excess $\le3$ ($1{,}382$ configurations): exhaustive over $\F_{19}$ and
+$\F_{13}$: only the tetrahedral identity (one configuration, $16$ points, all with coordinates in $\Q(\sqrt{-3})$,
+confirmed over $\Q$ by \code{modp/lift.py}).
+\item $V_4$- and $\Z/4$-orbit identities up to $K=16$--$24$ (modulo $p=1000003$, partly $1000033$): only
+\eqref{eq:sqrt5}, the tetrahedral identity, their compositions with $t^n$, and the identity of Theorem~\ref{thm:k20}.
+\end{enumerate}
+\end{proposition}
+
+\begin{remark}[limits of the $\F_p$ enumerations]\label{rem:fpgap}
+Enumerating roots in $\F_p$ misses a rational identity whose roots reduce badly, and an identity with an irreducible
+quadratic factor at every prime where that factor is inert (a ``Galois gap'', found by a referee agent). The gap was
+closed at $p=13$ for (c) and for $K=8$ of excess $2$ by enumerating designated pairs of roots as irreducible
+quadratics (\code{drafts/breakthrough/number-field-identities/modq.c}); it was not closed for (a) and (b). The closure
+enumerates inert pairs with all other root values pairwise distinct, so a rational identity that has an inert pair
+\emph{and} a coincidence of other roots modulo $13$ is still not covered. Small primes are also bad when the number of
+roots is close to $p+1$: the tetrahedral identity, whose roots lie in $\F_{13}$, is \emph{not} seen at $p=13$ because
+every normalised copy puts a root at infinity. For this reason we do not state the negative $K=7$ excess-$4$ and $K=8$
+excess-$\le3$ runs at $p=13$ as results.
+\end{remark}
+
+\subsection{Multivariate families}\label{ssec:multi}
+
+\begin{theorem}[proof]\label{thm:multi}
+\emph{Source:} \code{drafts/breakthrough/multivariate-identities/NOTES.md}, \S5.
+Let $k$ be a field of characteristic $0$. The following are equivalent:
+(a) a Price-type identity with $R=5$ exists over $k$;
+(b) a \emph{pure} identity (four binary forms, every root of multiplicity $\ge5$, no common root, no vanishing subsum)
+exists over $k$;
+(c) there are $n\ge1$ and $F_1+F_2+F_3+F_4=0$ in $k[x_1,\dots,x_n]$ with $F_i=c_i\prod_jf_{ij}^{e_{ij}}$, $f_{ij}$
+irreducible, all $e_{ij}\ge5$, $\gcd(F_1,\dots,F_4)=1$ (no irreducible factor common to all four), no vanishing subsum
+and $(F_1:F_2:F_3)$ non-constant.
+\end{theorem}
+\begin{proof}
+(a)$\Rightarrow$(b): substitute $X=x^5$, $Y=y^5$; the multiplicities at $0$ and $\infty$ become $5a_i$, $5b_i$, so every
+root has multiplicity $0$ or $\ge5$, and the other conditions are preserved. (b)$\Rightarrow$(a) is trivial (a pure identity
+is a Price-type identity), and (b)$\Rightarrow$(c) with $n=2$.
+(c)$\Rightarrow$(a): restrict to a general affine line $x=p+sv$ with $p,v\in k^n$ outside a proper Zariski-closed set
+(which has $k$-points off it). By Bertini (characteristic $0$), each $f_{ij}(p+sv)$ is squarefree of degree $\deg f_{ij}$,
+and distinct $f_{ij}$ have no common root on the line because it misses the codimension-$2$ sets $\{f_{ij}=f_{kl}=0\}$;
+so every finite root of $F_i(p+sv)$ has multiplicity $e_{ij}\ge5$. A finite point where all four restrictions vanish
+would lie on $\{f_{1a}=f_{2b}=f_{3c}=f_{4d}=0\}$; as no irreducible factor divides all four $F_i$, two of these
+factors are distinct, so this set has codimension $\ge2$ and the line misses it: there is no base point.
+(Without the gcd hypothesis the statement fails: a common factor gives a base point, and dividing it out can leave
+exponents between $1$ and $4$.) Non-constancy and the absence of vanishing subsums
+survive on a general line. Homogenising gives a Price-type identity in which only $\infty$ is possibly free.
+\end{proof}
+
+So ``genuinely multivariate'' polynomial families give no new freedom. Spherical orbifold curves (e.g.\
+$Ax^5+By^3=Cz^2$) compose with Klein's parametrisations \cite{Beukers} into pure identities of large degree; only genus-one mechanisms
+lie outside the one-variable framework (\S\ref{sec:geometry}).
+
+\subsection{Descent from number fields}\label{ssec:descent}
+
+\begin{theorem}[sporadic points; proof by Kummer theory]\label{thm:kummer}
+No algebraic point of the conic $q=0$ of Proposition~\ref{prop:conic} gives a relation $x^5+y^5+z^5=(x+y+z)^5$ in which the
+four terms are proportional to rational numbers and no subsum vanishes.
+\end{theorem}
+\begin{proof}
+Scale $x=1$; we need $y^5,z^5,w^5\in\Q$ for $w=1+y+z$. If $\alpha_1,\dots,\alpha_n$ have $\alpha_i^5\in\Q^\times$ with
+pairwise distinct classes in $\Q^\times/\Q^{\times5}$, they are linearly independent over $\Q(\zeta_5)$: they are
+eigenvectors of $\Gal(\Q(\zeta_5,\alpha)/\Q(\zeta_5))$ with distinct characters, because
+$\Q^\times/\Q^{\times5}\to\Q(\zeta_5)^\times/\Q(\zeta_5)^{\times5}$ is injective ($5\nmid[\Q(\zeta_5):\Q]$). Let
+$B,C$ be the classes of $y^5,z^5$ in the $\F_5$-vector space $\Q^\times/\Q^{\times5}$; the monomial $y^az^b$ has class $aB+bC$. In $q(1,y,z)=1+y+z+y^2+yz+z^2=0$ the monomials have
+classes $0,B,C,2B,B+C,2C$, and the monomials of each class must sum to $0$, so no class may contain a single monomial.
+If $B,C\ne0$, the class $0$ forces $C=-B$, and then $B,-B,2B,-2B$ are four singleton classes. If exactly one of $B,C$ is $0$,
+the class $2B$ (or $2C$) is a singleton. Hence $B=C=0$: $y=\zeta^im$, $z=\zeta^jn$ with $m,n\in\Q$. Then
+$w\in\Q(\zeta_5)$ with $w^5\in\Q$ gives $w=\zeta^kl$, $l\in\Q$, and $1+\zeta^im+\zeta^jn-\zeta^kl=0$. Any four distinct
+fifth roots of unity are $\Q$-linearly independent, so the coefficients cancel root by root: either two terms cancel
+(a vanishing subsum) or $i=j=k=0$ and $y,z\in\Q$, impossible since $q$ is positive definite.
+\end{proof}
+
+\begin{proposition}[exact]\label{prop:sporadic5}
+\emph{Source:} \code{drafts/breakthrough/number-field-identities/sporadic_sqrt5.py}, \code{kummer/}.
+The only algebraic values of $t$ at which the four terms of \eqref{eq:sqrt5} have rational ratios are $t=0,\infty$ and the
+four roots of $t^4+10t^2+5$; at all of them two pairs of terms cancel. Hence \eqref{eq:sqrt5} gives no rational
+relation, even sporadically. (A resultant computation, confirmed by a Kummer argument as above.)
+\end{proposition}
+
+\begin{theorem}[symmetry groups; proof using \cite{Beauville}]\label{thm:sym}
+Let $T_1,\dots,T_4\in\Q[X,Y]$ be the terms of a rational Price-type identity, and let $G\subset\mathrm{PGL}_2(\overline\Q)$
+be the group of M\"obius maps permuting the terms up to scalars, acting faithfully on them. Then $G$ is defined over
+$\Q$, hence is cyclic of order $1,2,3,4,6$ or dihedral of order $4,6,8,12$. In particular no rational identity has an
+$A_4$-, $S_4$- or $A_5$-symmetry acting faithfully on its terms.
+\end{theorem}
+\begin{proof}
+For $g\in G$ and $\sigma\in\Gal(\overline\Q/\Q)$, applying $\sigma$ to $g\cdot T_i\sim T_{\pi(i)}$ shows that
+$\sigma(g)$ induces the same permutation $\pi$; by faithfulness $\sigma(g)=g$, so $g\in\mathrm{PGL}_2(\Q)$ by Hilbert's Theorem~90. The finite subgroups of
+$\mathrm{PGL}_2(\Q)$ are as listed \cite{Beauville} ($A_4$, $S_4$, $A_5$ require $-1$ to be a sum of two squares).
+\end{proof}
+
+The tetrahedral identity has a faithful $A_4$-action on its terms: by Theorem~\ref{thm:sym} it has no rational
+analogue of the same symmetry type, in any degree.

@@ -1,0 +1,137 @@
+\section{Introduction}\label{sec:intro}
+
+\subsection{The problem}
+For an integer $r\ge 2$, a positive integer $n$ is \emph{$r$-powerful} (or $r$-full) if $p^r\mid n$ for every prime
+$p\mid n$; by convention $1$ is $r$-powerful. Erd\H{o}s Problem~939 \cite{EP939}, going back to \cite{Er76d}, reads:
+
+\begin{quote}
+Let $r\ge 2$. If $r\ge 4$, can the sum of $r-2$ coprime $r$-powerful numbers ever be itself $r$-powerful? Are there at
+most finitely many such solutions? Are there infinitely many triples of coprime $3$-powerful numbers $a,b,c$ with
+$a+b=c$?
+\end{quote}
+
+The third question was answered positively by Nitaj \cite{Nitaj95}, with further constructions by Cohn \cite{Cohn98}
+and Walsh \cite{Walsh24}; for example $2^3\cdot3^5\cdot73^3+271^3=919^3$. ``Coprime'' is understood as \emph{joint}
+greatest common divisor $1$; this reading was confirmed in the discussion thread of the problem \cite{EPforum}
+(exchange between Kitamura and Cambie) and is the one formalised in the Lean statement of
+\texttt{formal-conjectures} \cite{FC939}, which also requires the summands to be positive and distinct.
+
+For $r=5$ the equation is
+\begin{equation}\label{eq:r5}
+a+b+c=e,\qquad a,b,c,e\ \text{$5$-powerful},\qquad \gcd(a,b,c)=1,
+\end{equation}
+and for $r=4$ it is $a+b=c$ with $a,b,c$ $4$-powerful and $\gcd(a,b)=1$ (then $a,b,c$ are pairwise coprime).
+
+\subsection{History and status}
+\begin{itemize}[leftmargin=*]
+\item \emph{Examples.} Cambie found examples for $r=5,7,8$ (for $r=8$ even with five summands) \cite{EP939}; for $r=5$:
+\begin{equation}\label{eq:cambie}
+2^8\cdot3^{10}\cdot5^7+2^{12}\cdot23^6+11^5\cdot13^5=3^7\cdot61^5 .
+\end{equation}
+Kitamura \cite{EPforum} found a second $r=5$ solution (with the assistance of Codex~5.5, as disclosed in his comment;
+his verification code is \cite{KitamuraRepo}):
+\begin{equation}\label{eq:kitamura}
+2^5\cdot17^6+7^{11}+2^5\cdot3^6\cdot7^8=3^7\cdot13^7 .
+\end{equation}
+In the thread, Cambie reported an exhaustive search for $r=4$ with $\max(a,b)\le 10^{14}$ (no solution) and for $r=5$
+with $e<10^{16}$, except in the case where all three pairwise gcds of $a,b,c$ exceed $1$, and wrote that for $r=5$ he
+did not dare to guess whether there are finitely or infinitely many solutions.
+\item \emph{$r\ge 6$.} Price, prompting GPT-5.5 Pro, gave a construction showing that for every $r\ge6$ there are
+infinitely many $r$-powerful numbers that are sums of $r-2$ (indeed of $\lceil r/2\rceil+1$) coprime $r$-powerful
+numbers \cite{EPforum}; see \S\ref{ssec:price}. Aristotle (Harmonic) formalised it in Lean (the Lean file is linked from Price's comment in \cite{EPforum}).
+\item \emph{The $n$-conjecture.} Asked in the thread (13 October 2025) whether the $n$-conjecture implies
+finiteness, Cambie answered that Ramaekers' variant would have implied it, but that this variant was disproved by
+H\"olzl, Kleine and Stephan \cite{HKS}, and that one would need extra structure, such as large pairwise gcds of the
+summands \cite{EPforum}. Theorem~\ref{thm:ramaekers} below is a precise, pairwise-coprime form of this remark.
+\item \emph{Status.} As of our last reading of the problem page (copy of 14 November 2026, page last edited
+28 May 2026), the problem is open for $r=4$ and $r=5$; new comments on the page are suspended. We could not re-read
+the live page after that date. A literature and code-host survey made on 3 December 2026 found no further solution or
+family (\S\ref{ssec:lit}).
+\end{itemize}
+
+\subsection{Related literature}\label{ssec:lit}
+Browning and Verzobio \cite{BrowningVerzobio} give power-saving upper bounds for the number of primitive $a+b=c$ with
+$a,b,c$ $r$-full, viewed as Campana points on $(\PP^1,\Delta)$; their Theorem~1.1 treats $p=q=r$ for all sufficiently
+large $r$, and for $r=4$ their Corollary~4.4 gives a power saving (\S\ref{sec:r4}). This is the main unconditional
+counting result for $r=4$ that we know of. Conditionally, Campana's conjecture implies finiteness for $r=4$
+(Abramovich--V\'arilly-Alvarado \cite{AVA}, as recalled in \cite{BrowningVerzobio}), as does abc
+(Theorem~\ref{thm:abc4}). H\"olzl, Kleine and Stephan \cite{HKS} disprove Ramaekers' strong $n$-conjecture
+\cite{Ramaekers} for $n\ge5$; the case $n=4$, relevant here through Theorem~\ref{thm:ramaekers}, is open. The Campana conjecture over function fields is known for toric
+orbifolds with large multiplicities \cite{GasbarriGuoWang,GNSW}. Walsh \cite{Walsh24} constructs $r=3$ solutions from
+Mordell--Weil groups of elliptic curves. A survey of public code hosts on 3 December 2026 found, besides the repository
+documented here, a check of Kitamura's solution by its author \cite{KitamuraRepo}, a Lean formalisation of Price's
+construction and of Nitaj's $r=3$ result \cite{LeanRepo}, and the $r=4$ computations of \cite{vanRijn}; no new solution
+or family for $r=4,5$.
+
+\subsection{What this paper does}
+This paper documents the repository \texttt{erdos-939} \cite{repo}. It does \textbf{not} solve the problem. It
+contains a large number of bounded computations, several small theorems, and a map of what an infinite family for
+$r=5$ would have to look like. Its guiding questions are: \emph{how far do exhaustive searches go; is there a polynomial
+identity ``\`a la Price'' for $r=5$; and if not, which geometric objects could still carry infinitely many solutions?}
+Table~\ref{tab:contrib} summarises the contributions with their status.
+
+\begin{table}[ht]
+\centering\small
+\caption{Main contributions. ``Exact'' means exact arithmetic over $\Z$ or $\Q$ (or a number field);
+``mod $p$'' means a Gr\"obner basis computation modulo one or two primes; references are to sections.}
+\label{tab:contrib}
+\begin{tabularx}{\textwidth}{@{}Xll@{}}
+\toprule
+Result & Status & \S\\
+\midrule
+$r=5$: only the two known solutions with $e\le10^{22}$ & computer, exact, 2 generators & \ref{sec:searches}\\
+$r=4$: no solution with $c\le 9\cdot10^{18}$ & computer, exact, 2 code paths & \ref{sec:searches}\\
+$r=4$: none with all primes $\le53$ or $\rad(abc)\le10^7$, any size & computer, exact; relies on \cite{vKM} & \ref{sec:searches}\\
+Elementary structure of four-term Price-type identities (at most one monomial; non-degeneracy) & proof & \ref{ssec:elem}\\
+Sharp local Pl\"ucker inequality (Theorem~\ref{thm:plucker}, ``Theorem B'') & proof & \ref{ssec:elem}\\
+$K$ is unbounded over $\C$ (composition with $t^n$) & proof & \ref{ssec:elem}\\
+Classification $K\le5$: up to M\"obius maps only the $\Q(\sqrt5)$ identity, not rational & computer, exact over $\Q$ & \ref{ssec:kle5}\\
+$K=6$: $619{,}267{,}868$ systems, $143$ undecided, identity over $\Q(\omega)$ & computer, mod $p$ + proof & \ref{ssec:k6}\\
+No rational identity whose terms are fifth powers of quadratic forms & proof using Prop.~\ref{prop:planar} & \ref{ssec:planar}\\
+Non-rational identities at $K=8$ ($\Q(\zeta_{12})$) and $K=20$ & exact verification & \ref{ssec:beyond}\\
+Multivariate families reduce to one-variable identities & proof & \ref{ssec:multi}\\
+Kummer-theoretic descent obstructions & proof & \ref{ssec:descent}\\
+Planar curves of genus $\le1$ on diagonal quintics & proof + exact computation & \ref{ssec:planar}\\
+$\Q$-curves of genus $\le1$, degree $\le7$ (and rigid classes $\le15$) & exact, using \cite{Degtyarev} & \ref{ssec:ns}\\
+Orbit relations under prime-order torsion & proof & \ref{ssec:genus1}\\
+Pairwise coprime infinitude $\Rightarrow$ Ramaekers' $n=4$ conjecture false & proof & \ref{ssec:ramaekers}\\
+Family $F_1$: no solution with $Y\le10^{16}$ ($e$ up to $\approx4\cdot10^{81}$) & computer, exact & \ref{ssec:f1}\\
+$r=4$: $387$ of $636$ open coefficient triples closed ($386$ by a Mordell--Weil sieve, $1$ by \cite{FlynnWetherell}) & computer, exact; one program & \ref{sec:r4}\\
+Heuristic expected counts beyond the searched range & heuristic & \ref{ssec:heur}\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{Conventions on rigour}
+Every mathematical statement is labelled as follows.
+\begin{itemize}[leftmargin=*]
+\item \textbf{Theorem / Lemma / Corollary}: proved in the text, or a precise citation is given.
+\item \textbf{Proposition (computer-assisted)}: the result of a computation. We always state the script, the exact
+object computed and the nature of the check: \emph{exact over $\Q$} (or over a number field), \emph{modulo $p$} (a
+Gr\"obner basis equal to $(1)$ modulo one or two primes, which is strong evidence but not a proof, see
+Remark~\ref{rem:modp}), or \emph{numerical}.
+\item \textbf{Conjecture / Heuristic}: not proved; the reasoning is explained.
+\end{itemize}
+``Exact'' refers to the arithmetic used (integers, rationals, number fields), not to a formal verification: every
+computer-assisted statement presupposes the correctness of the software it uses (Python, sympy, Singular through
+Sage/passagemath, PARI/GP, our C programs), and we say so only once, here.
+Paths such as \code{search/verify.py} are relative to the root of the repository \cite{repo}; scripts written for this
+paper are in \code{paper/scripts/}.
+
+\subsection{Computational methods and the use of AI}\label{ssec:ai}
+The computations, searches and first drafts of the proofs reported here were carried out by AI agents (Claude Code
+sessions running many agents in parallel, each on one ``angle'' of the problem), under the supervision of the author,
+with machine checks: exact integer arithmetic, computer algebra (Singular through Sage/passagemath, PARI/GP, sympy),
+brute-force cross-checks on small bounds, independent re-implementations of the critical code, and a Lean~4 check of the
+arithmetic of the known solutions. Several agents acted as adversarial referees of the others; their critiques led to
+the corrections recorded in this paper (for instance the \code{decide_sp} bug of Remark~\ref{rem:bug} and the Galois gap of
+\S\ref{ssec:beyond}). The construction for $r\ge 6$ is due to Price with GPT-5.5 Pro, and its Lean formalisation to
+Aristotle (Harmonic); both are credited as in \cite{EPforum}. None of the computations has yet been reviewed by an
+independent human expert, and we flag in the text the places where a result rests on a single program or a single run.
+
+\subsection{Organisation}
+\S\ref{sec:prelim} recalls definitions, the known solutions and Price's identity. \S\ref{sec:searches} reports the
+exhaustive searches. \S\ref{sec:identities} studies one-variable polynomial identities. \S\ref{sec:geometry} treats the
+geometry (orbifolds, diagonal quintic surfaces, genus-one curves). \S\ref{sec:arith} collects arithmetic obstructions
+and heuristics, \S\ref{sec:r4} the case $r=4$, and \S\ref{sec:open} the open problems. Reproducibility information is
+in the appendix.

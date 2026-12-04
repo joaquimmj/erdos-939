@@ -1,0 +1,25 @@
+\section*{Acknowledgements and credits}
+The problem and its history are due to Erd\H{o}s and to the contributors of \cite{EP939}. The two $r=5$ solutions are
+due to Kenta Kitamura and Stijn Cambie, and the remark linking Ramaekers' conjecture to the problem to Stijn Cambie;
+the construction for $r\ge6$ to Liam Price with GPT-5.5 Pro; its first Lean
+formalisation to Aristotle (Harmonic). The complete lists of $S$-unit equations used in Proposition~\ref{prop:sunit} are
+those of R.~von K\"anel and B.~Matschke, and the abc-triples those of the ABC@Home project. As explained in
+\S\ref{ssec:ai}, the computations, searches and proof drafts of this paper were produced by AI agents under the author's
+supervision and checked by machine; the author is responsible for any error.
+
+\section*{Version history}
+\begin{itemize}[leftmargin=*]
+\item \textbf{v1, 4 December 2026.} First version. Covers the repository state after the third wave of the campaign
+(commit \texttt{8a71e6b}) and adds: the application of Theorem~\ref{thm:plucker} to the $951$ $K=6$ timeouts
+($808$ excluded, $143$ left; \code{paper/scripts/thmB_filter.py}); exact checks of all displayed identities
+(\code{paper/scripts/check_identities.py}); a rigorous positivity certificate for the quartic of
+Proposition~\ref{prop:planar}(2) (\code{paper/scripts/quartic_posdef.py}); a Lean check of the arithmetic of the known
+solutions (\code{paper/lean/KnownSolutions.lean}). Before release, v1 was revised after two internal referee reports
+(mathematics; presentation and literature), produced by AI agents; the changes and the points not adopted are listed in
+\code{paper/RESPONSE.md}. Main mathematical changes: corrected proofs of Theorems~\ref{thm:k4}, \ref{thm:tetra} and
+\ref{thm:k20}; the gcd hypothesis in Theorem~\ref{thm:multi}; the hypothesis $R\ge3$ in Lemma~\ref{lem:nondeg};
+Corollary~\ref{cor:quadfifth}, which shows that the positive-control system of Proposition~\ref{prop:k6}(d) has no
+rational point.
+\end{itemize}
+This paper will be updated as new results arrive; computations still running at the time of v1 (in particular a further
+pass on the $K=6$ timeouts) are not included.

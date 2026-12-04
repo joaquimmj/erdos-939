@@ -1,0 +1,87 @@
+% Erdos Problem 939 -- research paper accompanying the repository erdos-939.
+% Build: latexmk -pdf -interaction=nonstopmode erdos939.tex ; then latexmk -c
+\documentclass[11pt]{amsart}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{booktabs,tabularx,longtable}
+\usepackage[margin=1in]{geometry}
+\usepackage{enumitem}
+\usepackage{microtype}
+\usepackage{xcolor}
+\usepackage{xurl}
+\Urlmuskip=0mu
+\emergencystretch=3em
+\usepackage[colorlinks=true,linkcolor=blue!50!black,citecolor=green!40!black,urlcolor=blue!60!black]{hyperref}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{heuristic}[theorem]{Heuristic}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\newtheorem{example}[theorem]{Example}
+
+\newcommand{\Q}{\mathbb{Q}}
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\C}{\mathbb{C}}
+\newcommand{\F}{\mathbb{F}}
+\newcommand{\PP}{\mathbb{P}}
+\newcommand{\rad}{\operatorname{rad}}
+\newcommand{\ord}{\operatorname{ord}}
+\newcommand{\NS}{\operatorname{NS}}
+\newcommand{\Gal}{\operatorname{Gal}}
+\newcommand{\code}[1]{{\normalfont\nolinkurl{#1}}}
+\newcommand{\status}[1]{\emph{[#1]}}
+
+\title[On Erd\H{o}s Problem 939]{On Erd\H{o}s Problem 939: computations, identities and obstructions for sums of $r$-powerful numbers}
+\author{Joaquim Manji-Jung}
+\address{Paris, France}
+\date{Version 1, 4 December 2026}
+
+\begin{document}
+
+\begin{abstract}
+Erd\H{o}s Problem~939 asks, for $r\ge 4$, whether a sum of $r-2$ coprime $r$-powerful numbers can be $r$-powerful, and
+whether this can happen infinitely often. A construction of Price (found with GPT-5.5 Pro) settles infinitude for every
+$r\ge 6$; for $r=5$ exactly two solutions are known (Kitamura, Cambie), and for $r=4$ none. We report a large
+computational and theoretical campaign on the open cases. (i) Exhaustive searches: for $r=5$ there is no solution with
+sum $e\le 10^{22}$ other than the two known ones (two independent enumerations of the $5$-powerful numbers); for $r=4$
+there is none with $c\le 9\cdot 10^{18}$, and none whose primes are all $\le 53$, of any size. (ii) Polynomial
+identities: we set up the natural framework of four-term ``Price-type'' identities for $r=5$, prove a sharp local
+Pl\"ucker inequality, and classify such identities with $K\le 5$ non-free root incidences exactly: up to M\"obius
+normalisation the only one over $\C$ is an identity over $\Q(\sqrt5)$, which cannot be made rational. For $K=6$ a
+classification modulo two primes per system leaves $143$ of $619{,}267{,}868$ systems undecided and exhibits a genuine
+identity over $\Q(\omega)$, so no statement ``over $\C$'' is possible there; we prove that no rational identity has all
+four terms fifth powers of quadratic forms (using a computer-assisted classification of plane sections). (iii) Geometry: conditionally on Campana's conjecture the problem reduces to
+curves of genus $\le1$ on diagonal quintic surfaces; we classify the planar ones and, using Degtyarev's theorem on
+N\'eron--Severi groups of Fermat surfaces, all $\Q$-curves of genus $\le 1$ and degree $\le 7$. (iv) Arithmetic:
+infinitely many pairwise coprime $r=5$ solutions would disprove Ramaekers' strong $4$-conjecture; both known solutions
+share primes between terms. No new solution and no family is found; the problem remains open for $r=4,5$. Every
+statement is labelled by its status (proof, computer-assisted with the exact nature of the check, or heuristic).
+\end{abstract}
+
+\maketitle
+\tableofcontents
+
+\input{sections/intro}
+\input{sections/prelim}
+\input{sections/searches}
+\input{sections/identities}
+\input{sections/geometry}
+\input{sections/arithmetic}
+\input{sections/rfour}
+\input{sections/open}
+\input{sections/backmatter}
+
+\appendix
+\input{sections/appendix}
+
+\input{sections/biblio}
+
+\end{document}

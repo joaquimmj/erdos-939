@@ -1,0 +1,140 @@
+\section{Exhaustive searches}\label{sec:searches}
+
+\subsection{Algorithms}
+\emph{Enumeration.} \code{search/rpow.py} lists all $r$-powerful $n\le X$ in exact integer arithmetic, using
+Lemma~\ref{lem:shape}(a). A second generator, \code{search/rpow2.py}, was written separately (primes by trial
+division, construction prime by prime, integer roots by bisection). Both agree with the definition on small bounds,
+and with each other on the full lists for $r=5$, $X=10^{20}$ ($122{,}594$ numbers), $r=5$, $X=9\cdot10^{18}$
+($72{,}736$), $r=4$, $X=9\cdot10^{18}$ ($436{,}945$) and $r=3$, $X=10^{10}$ ($8{,}348$); SHA-256 digests are in
+\code{results/generators_agree.txt}.
+
+\emph{$r=5$, meet in the middle.} A solution of \eqref{eq:r5} with $a\le b\le c$ is a coincidence $a+b=e-c$.
+\code{search/search_r5.py} tabulates all pair sums; \code{search/search_r5_seg.py} (second, independent algorithm)
+splits the value range into segments, sorts the sums $a+b$ and the differences $e-c$ falling in each segment and
+matches them; \code{search/search_r5_wide.py} does the same beyond $2^{63}$ by writing $n=\mathrm{key}\cdot2^{s}+\mathrm{low}$
+with explicit carries, re-checks every reported solution with Python integers, and asserts two coverage conditions:
+every difference is counted in exactly one segment, and the number of sums counted equals the exact number of pairs
+whose sum has an admissible key. Coprimality is tested by a bitmask of the primes $\le61$ and then an exact gcd. No
+assumption is made on pairwise gcds. Runs to $10^{22}$ are checkpointed (\code{search/test_checkpoint.py} tests a
+killed-and-resumed run against an uninterrupted one).
+
+\emph{$r=4$.} \code{search/search_r4.py} loops over $a$ and looks up $a+b$; \code{search/search_r4_alt.py} loops over
+$c$ and looks up $c-b$ (second execution path).
+
+\emph{Tests.} \code{search/test_*.py} compare every search with brute force on small bounds, and the searches with one
+another (five bounds for the segment algorithm, forced offsets for the wide one).
+
+\subsection{\texorpdfstring{Results for $r=5$}{Results for r=5}}
+
+\begin{proposition}[computer-assisted, exact]\label{prop:r5search}
+The solutions of \eqref{eq:r5} with $e\le10^{22}$ (positive terms, $\gcd(a,b,c)=1$, no condition on pairwise gcds)
+are exactly \eqref{eq:cambie} and \eqref{eq:kitamura}.
+\end{proposition}
+
+\noindent\emph{What was checked.} \code{search/search_r5_wide.py 5 1e22 4}: $N=329{,}544$ $5$-powerful numbers,
+$3{,}519$ segments, both coverage assertions passed, $11{,}016$\,s on four processes (\code{results/r5_1e22.txt}). The same
+search with the second generator (\code{search/run_gen2.py 5 1e22 4}, $9{,}792$\,s, \code{results/r5_1e22_gen2.txt})
+gives the same $N$ and the same two solutions. So up to $10^{22}$ the result rests on two independent generators but
+on one search program (two executions). Smaller bounds are covered by more independent code: up to $10^{16}$ by two
+different algorithms (\code{results/r5_1e16.txt}, \code{results/r5_1e16_seg.txt}), up to $9\cdot10^{18}$ by the
+segment algorithm, up to $10^{20}$ and $10^{21}$ by the wide program (\code{results/r5_1e20*.txt},
+\code{results/r5_1e21.txt}). This extends Cambie's bound $10^{16}$ by a factor $10^6$ and removes his pairwise-gcd
+restriction.
+
+\begin{corollary}\label{cor:pairwise}
+There is no pairwise coprime solution of \eqref{eq:r5} with $e\le10^{22}$. \status{From Propositions~\ref{prop:known}
+and \ref{prop:r5search}.}
+\end{corollary}
+
+\begin{proposition}[computer-assisted, exact; one run]\label{prop:r5primes}
+The solutions of \eqref{eq:r5} with $e\le10^{22}$ and all prime factors $\le37$ are exactly Kitamura's
+(\code{results/r5_primes37_1e22.txt}, $N=152{,}136$, $757$ segments, $2{,}103$\,s). Restricting to prime sets
+(\code{search/test_support.py}) recovers Kitamura's solution with $\{2,3,7,13,17\}$ and Cambie's with
+$\{2,3,5,11,13,23,61\}$ and nothing with smaller sets.
+\end{proposition}
+
+Restricting the prime support does not allow one to go much further with this method: with the $8$ smallest primes
+there are already $1.4\cdot10^6$ $5$-powerful numbers below $10^{30}$, hence about $10^{12}$ pairs.
+
+\begin{proposition}[computer-assisted, exact]\label{prop:cf}
+\emph{Source:} \code{drafts/breakthrough/literature/convergents_r5.py}.
+Write $c=Cz^5$, $e=Dw^5$ as in Lemma~\ref{lem:shape}(b), and $m=a+b$. There is no solution with $e>10^{22}$,
+$a+b\le10^{13}$, $C,D\le600$ and $z\le10^{100}$.
+\end{proposition}
+
+\begin{proof}[Method]
+\emph{Lemma (proved).} If $0<m<2.5\,C^{4/5}D^{1/5}z^3$, then $w/z$ in lowest terms is a convergent of
+$\theta=(C/D)^{1/5}$. Indeed $w^5-(\theta z)^5=m/D>0$ and $w^5-(\theta z)^5\ge5(\theta z)^4(w-\theta z)$, so
+$0<w/z-\theta\le m/(5D\theta^4z^5)<1/(2z^2)$ and Legendre's criterion applies. For $e>10^{22}$ and $m\le10^{13}$ the
+hypothesis holds for every pair (asserted in the code), so scanning convergents is complete. The run with $C,D\le600$
+covers $335{,}820$ ordered pairs ($766$\,s); a control with relaxed radical conditions produces $8$ valid sums. The
+two known solutions are not found, as expected: their sums $e$ are below $10^{22}$, outside the range of the scan.
+\end{proof}
+
+\subsection{\texorpdfstring{Results for $r=4$}{Results for r=4}}
+
+\begin{proposition}[computer-assisted, exact]\label{prop:r4search}
+There is no $a+b=c$ with $a,b,c$ $4$-powerful, $\gcd(a,b)=1$ and $c\le9\cdot10^{18}$, even allowing $a=1$.
+\end{proposition}
+
+\noindent\emph{What was checked.} \code{search/search_r4.py 4 9e18}: $N=436{,}945$, $1{,}570$\,s on eight processes
+(\code{results/r4_9e18.txt}); \code{search/search_r4_alt.py}: same result by the other loop order, $509$\,s
+(\code{results/r4_9e18_alt.txt}). Control: the same code for $r=3$ up to $10^{10}$ finds Nitaj's solution.
+
+\begin{proposition}[computer-assisted, exact; completeness relies on \cite{vKM}]\label{prop:sunit}
+Using the complete lists of coprime $a+b=c$ of von K\"anel and Matschke \cite{vKM}
+(\code{search/check_sunit_r4.py}, \code{results/r4_sunit.txt}):
+\begin{enumerate}[label=(\alph*)]
+\item there is no $r=4$ solution (with $a=1$ allowed) all of whose prime factors are $\le53$ ($1{,}663{,}449$ triples
+read, count checked against the file header), and none with $\rad(abc)\le10^7$ ($432{,}408$ triples), \emph{of any size};
+\item using their complete lists of $S$-unit sums that are squares or cubes (\code{search/check_sunit_powers_r4.py},
+\code{results/r4_sunit_powers.txt}), for $S=\{2,3,5,7,11\}$, $\{2,3,5,p\}$ ($p\le31$), $\{2,3,p\}$ ($p\le100$) and
+$\{2,p\}$ ($p\le250$): there is no coprime $a+b=c$ with $a,b,c$ all $3$-powerful (a fortiori $4$-powerful) in which two
+terms are $S$-units and the third is a square or a cube, whatever its size and its primes.
+\end{enumerate}
+The filter finds the expected $2$-powerful triples as controls ($562$ and $1{,}068$ in the two lists of (a)). We did not
+re-verify the completeness of the lists of \cite{vKM}.
+\end{proposition}
+
+\begin{proposition}[computer-assisted, exact; completeness relies on ABC@Home]\label{prop:abchome}
+Every coprime $a+b=c$ with $a,b,c$ $3$-powerful satisfies $\rad(abc)\le(abc)^{1/3}<c$, so it is an abc-triple. Among the
+$14{,}482{,}065$ abc-triples with $c<10^{18}$ of the ABC@Home project \cite{ABCatHome} (published as complete; our line
+count matches the published total), none is $4$-powerful and exactly two are $3$-powerful:
+$271^3+2^3\cdot3^5\cdot73^3=919^3$ (Nitaj) and $3^4\cdot29^3\cdot89^3+7^3\cdot11^3\cdot167^3=2^7\cdot5^4\cdot353^3$.
+The additional $9{,}345{,}651$ triples with $10^{18}\le c<2^{63}$ (not complete) contain no $3$-powerful triple.
+(\code{drafts/breakthrough/abc-data/}.)
+\end{proposition}
+
+\begin{remark}[external claim, not verified]\label{rem:external}
+A public repository of R.~van Rijn \cite{vanRijn} reports an exhaustive $r=4$ search with $\max(a,b)\le10^{22}$
+(two generators, no primitive triple), together with searches of special shapes. We have not re-run or reviewed it,
+and we do not use it.
+\end{remark}
+
+\begin{table}[ht]
+\centering\small
+\caption{Summary of searches. ``2 gen.'' = two independent generators of $r$-powerful numbers.}\label{tab:searches}
+\begin{tabularx}{\textwidth}{@{}Xlll@{}}
+\toprule
+Search & Bound & Result & Independence\\
+\midrule
+$r=5$, $a+b+c=e$, joint gcd $1$ & $e\le10^{22}$ & 2 known & 2 gen., 1 program\\
+$r=5$, same & $e\le10^{16}$ & 2 known & 2 algorithms\\
+$r=5$, primes $\le37$ & $e\le10^{22}$ & Kitamura only & 1 run\\
+$r=5$, lopsided (Prop.~\ref{prop:cf}) & $e>10^{22}$, $a+b\le10^{13}$, $C,D\le600$ & none & 1 run\\
+$r=5$, family $(U+V)^2=U^2+2UV+V^2$ & $U,V\le4.5\cdot10^{18}$ & none & 1 run\\
+$r=5$, family $F_1$ (\S\ref{ssec:f1}) & $Y\le10^{16}$ & none & tested vs.\ Python\\
+$r=4$, $a+b=c$ & $c\le9\cdot10^{18}$ & none & 2 code paths\\
+$r=4$, primes $\le53$ or $\rad\le10^7$ & no size bound & none & relies on \cite{vKM}\\
+$r=4$, ABC@Home & $c<10^{18}$ & none & relies on \cite{ABCatHome}\\
+$r=4$, all three terms squares & $m,n\le10^9$ (complete for $c\le10^{36}$) & none & tested vs.\ brute force\\
+$r=3$ (control) & $c\le10^{10}$ & Nitaj & --\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{Verification of solutions}
+Any reported solution is re-checked by \code{search/verify.py} (``protocol H''): exact sum, number and distinctness of
+terms, factorisation by three methods, certified primality of the factors, $r$-powerfulness, joint gcd, and pairwise
+gcds. The arithmetic facts about the two known solutions are also kernel-checked in Lean
+(\code{paper/lean/KnownSolutions.lean}, run with \texttt{lake env lean} from \code{lean/}).

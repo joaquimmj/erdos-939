@@ -10,6 +10,10 @@ open**: for r = 5 only two solutions are known (found by Kitamura and Cambie), a
 **This repository does not solve the problem.** It pushes exhaustive searches much further, checks the known
 solutions independently, and rules out some families of polynomial identities.
 
+**Paper:** [`paper/erdos939.pdf`](paper/erdos939.pdf) explains all of it (searches, identity classifications, geometric
+and arithmetic obstructions, open problems), with each statement labelled as proved, computer-checked exactly, checked
+modulo primes, or heuristic. Source in `paper/`; it is updated as new results come in.
+
 ## Results
 
 | Search | Bound | Result |
@@ -60,6 +64,8 @@ Lean v4.33.1. Build: `cd lean && lake exe cache get && lake build`. See `lean/RE
 | `search/test_*.py` | comparisons with brute force and between the algorithms |
 | `results/` | raw outputs |
 | `notes/` | state of the problem, notes on identities, raw copies of the pages read |
+| `paper/` | the paper (LaTeX sources, PDF, scripts and Lean file it relies on) |
+| `drafts/breakthrough/` | research notes and scripts of the agent waves (one folder per angle) |
 
 `REPORT.md` (results and how certain each one is) and `LOG.md` (work log) are in French.
 

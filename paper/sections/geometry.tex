@@ -1,0 +1,294 @@
+\section{Geometry: orbifolds, diagonal quintic surfaces and genus-one curves}\label{sec:geometry}
+
+\subsection{The orbifold picture and a conditional reduction}\label{ssec:orbifold}
+A solution of \eqref{eq:r5} is a point $(a:b:c)\in\PP^2(\Q)$ such that the four linear forms $L_1=x$, $L_2=y$, $L_3=z$,
+$L_4=x+y+z$ take values whose $p$-adic valuations are $0$ or $\ge5$ (up to a common factor): a \emph{Campana point} of
+the orbifold $(\PP^2,\Delta)$, $\Delta=\sum_{i=1}^4(1-\frac15)L_i$. Here $K_{\PP^2}+\Delta=\mathcal O(-3+\frac{16}5)=
+\mathcal O(\frac15)$ is ample: the orbifold is of general type.
+
+\begin{conjecture}[Campana's orbifold version of the Bombieri--Lang conjecture \cite{Lang,Campana}]\label{conj:campana}
+The Campana points of an orbifold of general type over a number field are not Zariski-dense.
+\end{conjecture}
+
+\begin{heuristic}[conditional reduction]\label{heur:special}
+Assume Conjecture~\ref{conj:campana}. Then infinitely many solutions of \eqref{eq:r5} lie on finitely many curves $C$, and
+at least one of them carries infinitely many solutions, which requires the orbifold curve induced on its normalisation
+not to be of general type. If $C$ meets $L_i$ at a point with contact order $\mu$, the induced multiplicity is
+$\lceil5/\mu\rceil$, i.e.\ $5,3,2,2,1$ for $\mu=1,2,3,4,\ge5$. A non-hyperbolic orbifold curve is then:
+\begin{itemize}[leftmargin=*]
+\item of genus $1$ with all contacts $\ge5$ (``pure genus one'', G1); or
+\item of genus $0$ with orbifold profile $(5,5)$ (the Price-type framework P of \S\ref{sec:identities}), spherical
+$(2,2,n)$, $(2,3,3)$, $(2,3,5)$ (``I''), or Euclidean $(3,3,3)$ (``E3'') or $(2,2,2,2)$ (``E4'').
+\end{itemize}
+Only the multiplicities $\{1,2,3,5\}$ occur, so the Euclidean profiles $(2,4,4)$ and $(2,3,6)$ are vacuous for $r=5$.
+By Theorem~\ref{thm:multi} and Klein's parametrisations \cite{Beukers}, the spherical profiles reduce to P (with $K$ multiplied by up to
+$60$); E3, E4 and G1 need curves of genus one of positive rank. ``No family found'' does not imply finiteness, and the
+reduction itself depends on Conjecture~\ref{conj:campana}.
+\end{heuristic}
+
+\begin{remark}[function fields; \cite{GasbarriGuoWang,GNSW}]\label{rem:funcfield}
+Over function fields, the Campana conjecture is known for toric orbifolds with sufficiently large (ineffective)
+multiplicities. Theorem~\ref{thm:compose} together with \eqref{eq:sqrt5} shows that for multiplicity $5$ any such
+statement must use the field of definition: over $\C$ there are Price-type identities with arbitrarily large $K$. An
+effective function-field statement that sees the field of definition would be the theorem-shaped way to exclude P over
+$\Q$; we do not have it.
+\end{remark}
+
+\subsection{Diagonal quintic surfaces}\label{ssec:diag}
+By Lemma~\ref{lem:shape}(b), every solution lies on a surface
+$S(\mathbf a):\ a_1x_1^5+a_2x_2^5+a_3x_3^5=a_4x_4^5$ with fifth-power-free coefficients; for instance Kitamura's solution
+is the point $(34,49,42,39)$ of $17x^5+7y^5+3\cdot7^3z^5=3^2\cdot13^2w^5$. Over $\C$, every $S(\mathbf a)$ is
+isomorphic to the Fermat quintic $F:\sum u_i^5=0$. A polynomial (or genus-one) family of solutions with pure fifth
+powers is a rational (or genus-one) curve on some $S(\mathbf a)$ over $\Q$.
+
+\begin{lemma}[proof]\label{lem:lines}
+No line on a diagonal quintic surface over $\Q$ passes through a point of \eqref{eq:r5} with positive terms.
+\end{lemma}
+\begin{proof}
+Lines on diagonal quintics are the $75$ Fermat-type lines $\alpha x_i^5+\beta x_j^5=0=\gamma x_k^5+\delta x_l^5$, on which
+two of the signed terms $a,b,c,-e$ cancel; then the other two cancel as well, which is impossible when $a,b,c,e>0$.
+\end{proof}
+
+\begin{lemma}[proof]\label{lem:conictangent}
+\emph{Source:} \code{drafts/breakthrough/lift-known-solutions/NOTES.md}.
+No conic tangent to the four lines $x,y,z,x+y+z$ passes through a real point $(a:b:c)$ with $abc(a+b+c)>0$.
+\end{lemma}
+\begin{proof}
+Conics tangent to $x,y,z$ are $f^2x^2+g^2y^2+h^2z^2-2fgxy-2ghyz-2hfzx=0$; tangency to $x+y+z=0$ forces $h=-f-g$; passing
+through $(a:b:c)$ is then a quadratic equation in $f:g$ of discriminant $-16abc(a+b+c)<0$.
+\end{proof}
+
+\subsection{Planar curves of genus at most one}\label{ssec:planar}
+
+\begin{lemma}[nodes of plane sections; proof]\label{lem:nodes}
+Let $H:\sum\beta_iu_i=0$ with all $\beta_i\ne0$. The singular points of $F\cap H$ are the points $u_i=\varepsilon_iq_i$
+with $q_i^4=\beta_i$ fixed and $\varepsilon\in\mu_4^4/\mu_4$ such that $\sum\varepsilon_ib_i=0$, where $b_i=\beta_iq_i$.
+All of them are ordinary nodes.
+\end{lemma}
+\begin{proof}
+A point of $F\cap H$ is singular iff $\nabla F=(5u_i^4)$ is proportional to $\beta$, i.e.\ $u_i=\varepsilon_iq_i$ up to scaling;
+it lies on $F$ by Euler's formula once it lies on $H$. The Hessian $\mathrm{diag}(20u_i^3)$ restricted to $\beta^\perp$ has
+radical $\{v:\ (u_i^3v_i)\in\C\beta\}=\C u$ because all $u_i\ne0$, so the singularity is an ordinary node.
+\end{proof}
+
+\begin{proposition}[proof + exact computation]\label{prop:planar}
+\emph{Source:} \code{drafts/breakthrough/curves-on-quintic-surfaces/planes_fast.py}.
+Up to the automorphisms of $F$, there are exactly two planes $H$ with all coefficients nonzero whose section with $F$
+has at least $5$ nodes (in particular such planes do not move in a family):
+(1) $\sum u_i=0$ ($9$ nodes): the section is three lines and the conic $x^2+y^2+z^2+xy+yz+zx=0$;
+(2) $b^4\sim(1,1,-\frac14,-\frac14)$ ($6$ nodes): with the $\Q$-model $x_1^5+x_2^5=4(x_3^5+x_4^5)$ and plane
+$\sum x_i=0$, the section is the line $x_1+x_2=0=x_3+x_4$ and a quartic with two nodes, of geometric genus $1$.
+\end{proposition}
+\noindent\emph{What was checked.} By Lemma~\ref{lem:nodes}, nodes correspond to sign vectors $\varepsilon$ with
+$\varepsilon\cdot b=0$; every $b$ with $N(b)\ge5$ is the kernel of a rank-$3$ triple of such vectors or lies on a line
+annihilated by $\ge5$ of them. All $41{,}664$ triples and all $2$-dimensional spans were enumerated in exact Gaussian
+integer arithmetic. Control: with threshold $4$ the program finds the expected one-parameter families (pencils
+through the standard lines).
+
+\begin{corollary}[planar curves]\label{cor:planar}
+On a diagonal quintic surface over $\Q$, every irreducible curve of geometric genus $\le1$ contained in a plane is a
+line or has no real point. Hence plane curves give no family of solutions of \eqref{eq:r5}.
+\end{corollary}
+\begin{proof}
+A plane section of $F$ is a quintic of arithmetic genus $6$ whose singularities are nodes (Lemma~\ref{lem:nodes}); a
+component of degree $\delta\in\{2,3,4,5\}$ meets the rest transversally, so it has genus $\le1$ only if $N\ge6$ for
+$\delta\le4$ or $N\ge5$ for $\delta=5$. Planes with a zero coefficient give cyclic quintic covers $y^5=f$ of a line with
+$f$ a sum of at most three fifth powers of linear forms; genus $\le1$ forces $f=l_1^al_2^b$ with $a+b=5$, $1\le a,b\le4$,
+whose Waring rank is $\max(a,b)+1\ge4>3$, impossible. Real points: a diagonal quintic $S(\mathbf a)$ over $\Q$ is mapped
+to $F$ by the real scaling $u_i=a_i^{1/5}x_i$, so a real plane goes to a real plane; if two real planes
+$\sum\beta_iu_i=0$ and $\sum\beta_{\pi(i)}\varepsilon_iu_i=0$ ($\varepsilon_i\in\mu_5$) are proportional, then all
+$\varepsilon_i/\varepsilon_j$ are real fifth roots of unity, hence $1$, so the automorphism relating them is a
+permutation of coordinates and preserves real points. We may therefore check reality on the models (1) and (2). In case
+(1) the conic is positive definite, since $2q=(x+y)^2+(y+z)^2+(z+x)^2$. In case (2) the quartic $\Phi(x,y,z)$ (given in
+\code{drafts/breakthrough/curves-on-quintic-surfaces/NOTES.md}) is positive definite: this is certified by exact interval
+arithmetic on the faces of the cube $\max(|x|,|y|,|z|)=1$ (\code{paper/scripts/quartic_posdef.py}, $83{,}580$ boxes).
+The genus of the quartic and the classification itself are computer-assisted (Proposition~\ref{prop:planar}); the Waring
+ranks are standard ($\operatorname{rk}(x^ay^b)=a+1$ for $a\ge b\ge1$, \cite{CCG}).
+\end{proof}
+
+\begin{corollary}[fifth powers of quadratic forms; proof using Proposition~\ref{prop:planar}]\label{cor:quadfifth}
+There is no Price-type identity over $\Q$ (with $R=5$) in which every term is a constant times the fifth power of a binary
+quadratic form: $c_1Q_1^5+c_2Q_2^5+c_3Q_3^5+c_4Q_4^5=0$ with $Q_j\in\Q[X,Y]$ quadratic, pairwise non-proportional, and
+$c_j\in\Q^\times$.
+\end{corollary}
+\begin{proof}
+If the $Q_j$ span a space of dimension $\le2$, write $Q_j=\alpha_jA+\beta_jB$; then
+$\sum_jc_j(\alpha_jz+\beta_j)^5=0$ identically in $z=A/B$ (non-constant), a linear relation between fifth powers of four
+pairwise non-proportional linear forms, which is impossible. Otherwise, after renumbering, $Q_1,Q_2,Q_3$ is a basis of the
+binary quadratic forms and $Q_4=\alpha Q_1+\beta Q_2+\gamma Q_3$ with $\alpha,\beta,\gamma\in\Q$. The map
+$(X:Y)\mapsto(Q_1:Q_2:Q_3)$ is an isomorphism over $\Q$ of $\PP^1$ onto a smooth conic $C\subset\PP^2$, and
+$C$ lies in the plane section $u_4=\alpha u_1+\beta u_2+\gamma u_3$ of the diagonal quintic
+$c_1u_1^5+c_2u_2^5+c_3u_3^5+c_4u_4^5=0$. So $C$ is an irreducible curve of genus $0$ over $\Q$ contained in a plane on a
+diagonal quintic over $\Q$, and it has rational, hence real, points: this contradicts Corollary~\ref{cor:planar}.
+\end{proof}
+
+The corollary covers the conic identity \eqref{eq:conicid} and the tetrahedral identity of Theorem~\ref{thm:tetra} in
+every M\"obius chart, and every point of the two systems of Proposition~\ref{prop:k6}(d).
+
+\subsection{N\'eron--Severi classification of curves of low degree}\label{ssec:ns}
+We use one external theorem: $\NS(F)$ is generated by the $75$ lines (Degtyarev \cite{Degtyarev}, valid for every degree
+prime to $6$; for lines on Fermat surfaces see also \cite{SSvL}). Its rank is $37$ and its discriminant $5^{12}$
+(recomputed from the Gram matrix of the lines: \code{drafts/breakthrough/polynomial-fermat-quintic/lines.py},
+\code{nslattice.py}).
+
+\begin{lemma}[Galois action; proof]\label{lem:galoisclass}
+Let $C$ be a curve over $\Q$ on $S(\mathbf a)$ and $C'$ its image on $F$ under $u_i=a_i^{1/5}x_i$ with real fifth roots.
+Then the class of $C'$ in $\NS(F)$ is fixed by $\Gal(\Q(\zeta_{10})/\Q)$.
+\end{lemma}
+\begin{proof}
+$F$ is defined over $\Q$ and $\NS(F)$ is generated by the lines, which are defined over $\Q(\zeta_{10})$; so
+$\Gal(\overline\Q/\Q)$ acts on $\NS(F)$ through its quotient $\Gal(\Q(\zeta_{10})/\Q)$. The curve $C'$ is defined over the
+real field $\Q(\mathbf a^{1/5})$, whose degree is a power of $5$, so $\Q(\mathbf a^{1/5})\cap\Q(\zeta_{10})=\Q$ and
+$\Gal(\overline\Q/\Q(\mathbf a^{1/5}))$, which fixes $C'$, surjects onto $\Gal(\Q(\zeta_{10})/\Q)$.
+\end{proof}
+
+\begin{proposition}[computer-assisted, exact, using \cite{Degtyarev}]\label{prop:ns}
+\emph{Source:} \code{drafts/breakthrough/polynomial-fermat-quintic/}.
+\leavevmode
+\begin{enumerate}[label=(\alph*)]
+\item Every irreducible curve of degree $n\le4$ on $F$ other than a line is one of $125$ conics, a plane quartic in a
+class $H-L$, or a smooth elliptic quartic in one of $2250$ classes ($5$ orbits under $\mathrm{Aut}(F)$), each containing
+exactly one effective divisor. There is no twisted or plane cubic and no rational quartic on $F$.
+\item No class of an elliptic quartic is fixed by $\Gal(\Q(\zeta_{10})/\Q)$.
+\item Hence, on any diagonal quintic over $\Q$, every curve over $\Q$ of degree $\le7$ and geometric genus $\le1$ is a
+line, a conic of the class of Proposition~\ref{prop:planar}(1) (no real point), or a plane curve (Corollary~\ref{cor:planar}).
+\item Every Galois-fixed class of degree $\le15$ with $h^0\le1$ is excluded; a curve over $\Q$ of genus $\le1$ and degree
+$8\le n\le15$ must be a very singular member (with $\delta\ge p_a-1\ge5$) of a moving linear system.
+\end{enumerate}
+\end{proposition}
+\noindent\emph{What was checked.} (a) Hodge index makes the classes $D$ with $D\cdot H=n$, $D\cdot L\ge0$ for all lines
+and $D^2=2p_a-2-n$ a finite set, enumerated exactly with PARI's \code{qfminim}/\code{forqfvec} ($3{,}659{,}676$ vectors for
+$n=4$); candidates with $D\cdot Q<0$ for a conic $Q$ are discarded; the $2250$ elliptic classes are shown to be the
+$\mathrm{Aut}(F)$-closure of $90$ explicit smooth genus-one curves computed exactly over $\Q(\zeta_{10})$, and since
+$D^2=-4<0$ each class contains only that curve. (b) Exact action on the lattice (\code{galois.py}). (c) The
+Galois-invariant sublattice has rank $10$; all invariant classes of degree $\le12$ were enumerated and filtered by
+intersections with the lines, conics, elliptic quartics and classes $H-L$. (d) For each surviving invariant class,
+$h^0$ was computed modulo $p=101$ (and $p=11$ up to degree $12$) after writing $D=kH-B$; upper semicontinuity of $h^0$
+under reduction (good reduction of $F$ and its lines away from $2,5$) makes $h^0_p=0$ a proof of emptiness, and for
+$h^0_p=1$ the unique member was decomposed or its genus bounded below.
+
+\begin{proposition}[computer-assisted, exact over $\Q(\sqrt5)$]\label{prop:ellquart}
+\emph{Source:} \code{drafts/breakthrough/polynomial-fermat-quintic/ellquart_check.py}.
+$F$ contains the smooth genus-one curve $u_0u_1=\alpha s^2+\beta st+\gamma t^2$, $u_2u_3=\delta s^2+\epsilon st+\phi t^2$ with
+$s=u_0+u_1$, $t=u_2+u_3$ and $(\alpha,\beta,\gamma,\delta,\epsilon,\phi)=(\frac12+\frac{\sqrt5}{10},-\frac{\sqrt5}5,
+\frac{\sqrt5}5,-\frac{\sqrt5}5,\frac{\sqrt5}5,\frac12-\frac{\sqrt5}{10})$. Neither it nor its conjugate has a real point.
+\end{proposition}
+\noindent\emph{Reason for the last claim.} At a real point, $u_0,u_1$ are the roots of $Z^2-sZ+(\alpha s^2+\beta st+\gamma t^2)$
+and $u_2,u_3$ those of $Z^2-tZ+(\delta s^2+\epsilon st+\phi t^2)$, so both discriminants
+$s^2-4(\alpha s^2+\beta st+\gamma t^2)$ and $t^2-4(\delta s^2+\epsilon st+\phi t^2)$ are $\ge0$. For the displayed curve the
+first is a negative definite form in $(s,t)$, for its conjugate the second is; hence $s=t=0$, and then all $u_i=0$.
+
+\begin{proposition}[Kummer refinement; exact, using \cite{Degtyarev}]\label{prop:kummerNS}
+Let $k$ be the rank of the subgroup of $\Q^\times/\Q^{\times5}$ generated by the ratios $a_i/a_0$. If $k=3$, every curve
+over $\Q$ on $S(\mathbf a)$ has class $mH$, hence is $S(\mathbf a)\cap\{G=0\}$ with $\deg G=m$; its degree is $5m$, and
+for $m=1$ it is a plane section (Corollary~\ref{cor:planar}). Both known solutions have $k=3$ (Kitamura: classes $17$,
+$7$, $3\cdot7^3$, $3^2\cdot13^2$; Cambie: $2^3\cdot5^2$, $2^2\cdot23$, $1$, $3^2$), so a pure-fifth-power family through
+their coefficient classes would be a complete intersection curve of degree $\ge10$ and geometric genus $\le1$.
+\end{proposition}
+
+\subsection{Genus-one curves}\label{ssec:genus1}
+
+\begin{theorem}[orbit relations under prime-order torsion; proof]\label{thm:orbit}
+Let $E/\Q$ be an elliptic curve, $T\in E(\Q)$ of prime order $\ell\ge5$, $\ell\mid d$, $h\in L(dO)$ defined over $\Q$, and
+$\varphi$ the function over $\Q$ with divisor $d(-T)-d(O)$. Put $Af=(f\circ\tau_T)\varphi$ and $H_k=A^kh$ (the function
+whose divisor is that of $h$ translated by $kT$, up to $d$ copies of $O$). If four of $H_0,\dots,H_{\ell-1}$ are linearly
+dependent, then all $H_k$ are proportional.
+\end{theorem}
+\begin{proof}
+$A$ is a $\Q$-linear endomorphism of $L(dO)$, and $A^\ell$ is multiplication by $\prod_k\varphi\circ\tau_{kT}$, whose
+divisor is $0$; so $A^\ell=\mu\in\Q^\times$ and $A$ is diagonalisable over $\overline\Q$ with eigenvalues among the roots
+$\rho=\lambda\zeta^j$ of $z^\ell=\mu$. Write $h=\sum_{\rho\in J}h_\rho$ with $h_\rho\ne0$ eigenvectors. A relation
+$\sum_{k\in S}c_kA^kh=0$ with $|S|=4$ means $p(\rho)=0$ for all $\rho\in J$, $p(z)=\sum_Sc_kz^k$. If $|J|\ge4$, choosing four
+elements of $J$ gives $(\zeta^{jk})_{j,k}\,\mathrm{diag}(\lambda^k)\,c=0$, and every square minor of the Fourier matrix of
+prime order $\ell$ is nonzero (Chebotarev's theorem \cite{StevenhagenLenstra}); so $c=0$. Hence $|J|\le3$. Since $h$
+and $A$ are rational, $J$ is Galois-stable. If $\mu$ is not an $\ell$-th power, $z^\ell-\mu$ is irreducible and $J$ would
+be all $\ell\ge5$ roots; if $\mu=\lambda^\ell$, the Galois orbits are $\{\lambda\}$ and a set of size $\ell-1\ge4$. So
+$J=\{\lambda\}$, $h$ is an eigenvector and all $H_k$ are proportional to $h$.
+\end{proof}
+
+\begin{remark}\label{rem:sqrt5why}
+Theorem~\ref{thm:orbit} is consistent with the fact that the symmetric genus-one identities found by the campaign live
+over $\Q(\sqrt5)$ (Proposition~\ref{prop:h1}): the $5$-fold symmetry splits only over $\Q(\zeta_5)^+=\Q(\sqrt5)$.
+This is an informal explanation, not a theorem.
+\end{remark}
+
+\begin{proposition}[exact]\label{prop:h1}
+\emph{Source:} \code{drafts/breakthrough/elliptic-function-field/h1_exact.py}.
+Let $E_b:y^2+(1-b)xy-by=x^3-bx^2$ be the Tate normal form with the $5$-torsion point $P=(0,0)$, and $f_k\in L(5O)$ with
+$\mathrm{div}f_k=5(kP)-5O$. The $4\times4$ minors of $(f_P,f_{2P},f_{3P},f_{4P})$ have gcd $b^2-b-1$ in $\Q[b]$; at
+$b=\frac{1+\sqrt5}2$, $f_P-f_{2P}-f_{3P}+f_{4P}=0$ on $E$ ($j=-25/2$, rank $0$ over $\Q(\sqrt5)$ by a $2$-descent in Sage).
+Hence there is no ``$h=1$'' genus-one family over $\Q$.
+\end{proposition}
+\begin{remark}
+The source notes add that $F$ (over $\overline\Q$) contains the image of the $5$-fold cover of $E$ on which the $f_{kP}$
+become fifth powers, a genus-one curve of degree $5$, non-planar by Proposition~\ref{prop:planar}. The degree computation
+is not reproduced here, so this is not part of the exact statement.
+\end{remark}
+
+\begin{proposition}[computer-assisted: exact relations, numerical rank; rank-$0$ curves]\label{prop:kubert}
+Two four-term relations among functions on elliptic curves over $\Q$ with single zeros of high order exist:
+on the curve $y^2+xy+y=x^3+x+2$ (conductor $30$, $E(\Q)\cong\Z/6$), $3s_0-128s_1+24s_3-27s_4=0$ with $\mathrm{div}s_k=6(kT)-6O$;
+on $y^2=x^3+x+2$ (conductor $56$, $E(\Q)_{\mathrm{tors}}\cong\Z/4$), $1-4f_1+f_2-2f_3=0$ with $\mathrm{div}f_k=8(kT)-8O$
+(\code{drafts/breakthrough/multivariate-identities/g1_exact.py}, \code{drafts/breakthrough/beyond-price-r5/z4_exact.py}).
+Both curves have analytic rank $0$ (a numerical computation of $L(E,1)\ne0$ with PARI/GP), hence rank $0$ by
+Kolyvagin's theorem \cite{Kolyvagin} together with modularity \cite{BCDT}; so they have only finitely many points, and at
+the torsion points the relations degenerate. The relations themselves are exact; the rank statement rests on a numerical
+$L$-value.
+\end{proposition}
+
+\begin{theorem}[two contact points in degree $10$; proof]\label{thm:twocontact}
+Let $E/\Q$ carry a G1 identity of degree $10$ in which every term has divisor $5P_i+5P_i'-D$ with $P_i\ne P_i'$ and $D$
+rational. If $E(\Q)[5]=0$, the identity does not exist.
+\end{theorem}
+\begin{proof}
+$\{P_i,P_i'\}$ is Galois-stable, so $s_i=P_i+P_i'\in E(\Q)$ and $5s_i=\Sigma(D)$; thus $s_i-s_j\in E(\Q)[5]=0$ and all
+$s_i$ equal one $s$. With the involution $\iota(P)=s-P$ (quotient $\PP^1$) and an $\iota$-invariant divisor linearly
+equivalent to $D$, each $f_i\circ\iota=\pm f_i$; an odd $f_i$ would vanish to odd order at the four fixed points of $\iota$,
+where it does not vanish, so every $f_i$ is a pull-back $g_i\circ\pi$ with $g_i$ a binary quintic with a single $5$-fold
+root: $g_i=l_i^5$. Four fifth powers of distinct linear forms are linearly independent.
+\end{proof}
+
+\begin{proposition}[mod $p$]\label{prop:g1single}
+\emph{Source:} \code{drafts/breakthrough/beyond-price-r5/g1_cc.py}.
+Single-contact G1 identities (one contact point per line, which is forced for $d\le9$) of degree $5\le d\le12$ over $\Q$
+correspond to torsion configurations on the curves of Mazur's list \cite{Mazur}. A scan of all of them modulo $211$ and
+$401$ finds only reductions of three identities: Proposition~\ref{prop:kubert} (two curves of rank $0$) and the golden
+identity of Proposition~\ref{prop:h1} (over $\Q(\sqrt5)$). Twisting does not help (proof: on a quadratic twist the terms
+are individually rational only if all $T_i\in E[2]$, which reduces to fifth powers of linear forms).
+\end{proposition}
+
+\begin{proposition}[mod $p$ evidence]\label{prop:h2}
+\emph{Source:} \code{drafts/breakthrough/completeness-critic/}.
+For non-symmetric $h=2$ genus-one relations on Tate curves with a $5$-torsion point, scans at $p=23,31,41,61,71$ followed by
+a cross-prime test of rational Tate parameters $b=u/v$, $|u|,|v|\le300$, leave $12$ values of $b$ that pass at all five
+primes (smallest heights $91/53$, $-53/91$, $137/128$); a random model predicts about $14$. There is no evidence of a
+rational identity; none of the $12$ has been checked exactly. The negation-symmetric $h=2$ cases are excluded exactly
+(\code{h2_sym.py}, \code{h2_S2.py}).
+\end{proposition}
+
+\subsection{\texorpdfstring{Spherical and Euclidean profiles on $\PP^1$}{Spherical and Euclidean profiles on P1}}\label{ssec:profiles}
+
+\begin{proposition}[mod $p$, two $29$-bit primes]\label{prop:profiles}
+\emph{Source:} \code{drafts/breakthrough/multivariate-identities/ksearch.py}, \code{drafts/breakthrough/genus1-fibrations/prof.py}.
+Four-term identities on $\PP^1$ with special points of prescribed thresholds and all other roots of multiplicity $\ge5$:
+\begin{itemize}[leftmargin=*]
+\item E3 $(3,3,3)$, $K\le3$, all degrees allowed by the Wronskian bound: $67{,}252$ systems, none;
+\item I $(2,3,5)$, $K\le3$: $266{,}304$ systems, none;
+\item E4 $(2,2,2,2)$, $K\le1$: $28{,}191$ systems, none; $K=2$, $d\le12$: $141{,}175$ systems, one survivor, solved exactly:
+$(t-\sqrt5)^6-(9+4\sqrt5)(t+\sqrt5)^6+500(2+\sqrt5)(t+1)^3+4(2+\sqrt5)t^3(t+5)^3=0$, not rational in any coordinates
+(cross-ratio $1+\sqrt5$);
+\item a second implementation (\code{prof.py}) for $(3,3,3)$, $(2,3,5)$, $(2,2,n)$ and $(2,2,2,2)$ with $K\le3$ finds only
+a $(2,2,2,2)$ identity whose terms $3,4$ are Galois-conjugate over $\Q(\sqrt5)$.
+\end{itemize}
+\end{proposition}
+
+\subsection{Three automatic fifth powers and one defective term}
+
+\begin{proposition}[exact in part, mod $p$ in part]\label{prop:31shape}
+\emph{Source:} \code{drafts/breakthrough/five-term-reduction/}.
+(a) There is no identity $(aX+bY)^5+(cX+dY)^5=G_1+G_2$, nor $c_1L_1^5+c_2L_2^5+c_3L_3^5=G$, with $G_j$ binary quintics of
+total orbifold cost $\le2$ (exact over $\Q$, Gr\"obner bases). (b) There is no identity $c_1Q_1^5+c_2Q_2^5+c_3Q_3^5=G$ with
+$Q_i$ binary quadratic forms, no vanishing subsum, no common root, and $G$ of cost $\le2$, except $G=\lambda(L_1L_2)^5$, which
+comes from the conic of Proposition~\ref{prop:planar}(1). Patterns with a point of multiplicity $\ge6$ are excluded
+exactly (sextactic points of the Fermat quintic curve); the remaining patterns modulo $32003$ and $65521$.
+\end{proposition}

@@ -1,0 +1,32 @@
+\section{Open problems and what remains}\label{sec:open}
+
+No new solution and no infinite family was found. The following list, based on an adversarial completeness review made
+during the campaign (\code{drafts/breakthrough/completeness-critic/CRITIC_wave1.md}), records what is \emph{not} covered,
+most important first.
+
+\begin{enumerate}[leftmargin=*,label=\textbf{\arabic*.}]
+\item \textbf{Spherical and parabolic orbifold profiles beyond $K=3$.} The profiles $(2,2,n)$, $(2,3,3)$, $(2,3,5)$,
+$(3,3,3)$ and $(2,2,2,2)$ were searched only for $K\le3$ (Proposition~\ref{prop:profiles}). Through Klein's
+parametrisations \cite{Beukers} an identity there pulls back to a Price-type identity with $K$ multiplied by up to the order of the group
+(up to $60$), so the $K\le6$ results of \S\ref{sec:identities} say nothing about them. This is the largest unexplored region.
+\item \textbf{Close $K=6$.} Decide the $143$ undecided systems of Proposition~\ref{prop:k6}(e), and redo the whole
+classification exactly over $\Q$ (or at least at a third prime) to turn Conjecture~\ref{conj:k6} into a theorem.
+\item \textbf{Genus one beyond the symmetric cases.} Decide exactly the $12$ Tate parameters of Proposition~\ref{prop:h2};
+open G1 contact types $(5,6)$, $(6,6)$ in degrees $11$--$12$; E4 with $K=2$ in degrees $\ge13$; E3 and I with $K\ge4$.
+\item \textbf{Moving classes on diagonal quintics.} Decide whether the moving linear systems of degree $8$--$15$ in
+Proposition~\ref{prop:ns}(d) contain $\Q$-curves of geometric genus $\le1$; push the enumeration beyond degree $15$.
+\item \textbf{A four-term $S$-unit (lattice) search} with prime support, as in the $3$-term $S$-unit solvers of
+\cite{vKM}: both known solutions are $4$-term $S$-unit solutions, and this method has not been attempted.
+\item \textbf{A theorem over $\Q$.} An effective function-field Campana-type bound that uses the field of definition
+(Theorem~\ref{thm:compose} shows that a field-blind one cannot exist for multiplicity $5$).
+\item \textbf{$r=4$.} Chabauty or covering collections for the $249$ unresolved coefficient triples, in particular the
+$23$ of the form $(1,B,1)$.
+\item \textbf{Independent verification.} Re-implementation of the $10^{22}$ search with a different program; human
+review of the Gr\"obner basis pipelines; re-verification of the completeness of the external lists used
+(\cite{vKM}, \cite{ABCatHome}) and of the external $r=4$ claim \cite{vanRijn}.
+\end{enumerate}
+
+\begin{conjecture}[working conjecture, not a claim]\label{conj:working}
+Problem~939 has only finitely many solutions for $r=5$ and none for $r=4$. \status{Supported only by the heuristics of
+\S\ref{ssec:heur} and the negative results above; Cambie declined to guess for $r=5$, and so should the reader.}
+\end{conjecture}

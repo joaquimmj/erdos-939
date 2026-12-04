@@ -1,0 +1,176 @@
+\section{Arithmetic obstructions and heuristics}\label{sec:arith}
+
+\subsection{\texorpdfstring{Pairwise coprimality and the strong $n$-conjectures}{Pairwise coprimality and the strong n-conjectures}}\label{ssec:ramaekers}
+For $a=(a_1,\dots,a_n)\in(\Z\setminus\{0\})^n$ the quality is $q(a)=\log\max|a_i|/\log\rad(a_1\cdots a_n)$. Ramaekers'
+conjecture \cite{Ramaekers} (in the formulation of \cite{HKS}) states that $\limsup q=1$ over the set $R(n)$ of tuples
+with $\sum a_i=0$, pairwise coprime entries and no vanishing proper subsum. H\"olzl, Kleine and Stephan \cite{HKS}
+disproved it for every $n\ge5$ (with $\limsup\ge5/4$ for $n\ge6$ and $\ge5/3$ for odd $n\ge5$); it is open for $n=4$. The
+link with Problem~939 was pointed out by Cambie in the discussion thread \cite{EPforum} (13 October 2025): Ramaekers'
+variant would have implied finiteness, and without it one would need extra structure such as large pairwise gcds. The
+following theorem makes the pairwise-coprime case precise.
+
+\begin{theorem}[proof]\label{thm:ramaekers}
+If \eqref{eq:r5} has infinitely many solutions with $a,b,c,e$ pairwise coprime, then Ramaekers' conjecture fails for
+$n=4$: $\limsup_{R(4)}q\ge5/4$.
+\end{theorem}
+\begin{proof}
+$(a,b,c,-e)$ sums to $0$ and is pairwise coprime. A proper nonempty subsum without $-e$ is positive; one containing $-e$
+but not all of $a,b,c$ is negative. Since all terms are $5$-powerful and $a,b,c<e$,
+$\rad(abce)\le(abce)^{1/5}<e^{4/5}$, so $q>5/4$. Infinitely many distinct tuples give $\limsup q\ge5/4$.
+\end{proof}
+The bound $5/4$ is the same as the one that \cite{HKS} obtain for $n\ge6$.
+
+\begin{remark}\label{rem:jointgcd}
+With only joint gcd $1$ (the condition of Problem~939), the relevant set is that of the Browkin--Brzezi\'nski
+$n$-conjecture \cite{BrowkinBrzezinski}, whose $\limsup$ is known to be $\ge2n-5=3>5/4$ for $n=4$: no conjecture is in
+tension. Both known solutions share primes between terms (Table~\ref{tab:known}), and by Corollary~\ref{cor:pairwise}
+there is no pairwise coprime solution with $e\le10^{22}$. Price's family for $r\ge6$ also shares the primes of the
+coefficients between terms. \status{Heuristic, not a statement:} these facts suggest that an infinite family for $r=5$, if
+it exists, shares primes between terms.
+\end{remark}
+
+\begin{theorem}[classical; abc]\label{thm:abc4}
+The abc conjecture implies that there are only finitely many coprime $a+b=c$ with $a,b,c$ $4$-powerful.
+\end{theorem}
+\begin{proof}
+$\rad(abc)\le(abc)^{1/4}<c^{3/4}$; with $\varepsilon<1/3$, $c\le C_\varepsilon\rad(abc)^{1+\varepsilon}<C_\varepsilon c^{3(1+\varepsilon)/4}$
+bounds $c$.
+\end{proof}
+
+\subsection{Near-misses}\label{ssec:nearmiss}
+
+\begin{proposition}[computer-assisted, exact enumeration]\label{prop:nearmiss}
+\emph{Source:} \code{drafts/breakthrough/near-misses-r5/}.
+Among relations $a+b+c=e\le10^{14}$, $\gcd(a,b,c)=1$, distinct terms $>1$, in which three terms are $5$-powerful and the
+fourth is $kf$ with $f$ $5$-powerful and $k\le1000$ fifth-power-free, there are $1{,}080$ relations. Those with $k=1$
+are exactly the two known solutions. The best ones, ranked by $\log e/\log k$, are listed in Table~\ref{tab:nearmiss}.
+\end{proposition}
+
+\begin{table}[ht]
+\centering\small
+\caption{Best $r=5$ near-misses with $e\le10^{14}$ (one term off by the factor $k$).}\label{tab:nearmiss}
+\begin{tabular}{@{}rrl@{}}
+\toprule
+$\log e/\log k$ & $k$ & relation\\
+\midrule
+$17.67$ & $3$ & $2^{11}+37^5+3\cdot2^{26}=3^6\cdot13^5$\\
+$14.01$ & $5$ & $2^5\cdot3^9+3^5\cdot5^6+5\cdot2^6\cdot11^7=7^5\cdot13^5$\\
+$12.01$ & $13$ & $2^6\cdot7^5+13\cdot2^8\cdot59^5+3^6\cdot7^5\cdot11^6=3^6\cdot127^5$\\
+$11.51$ & $13$ & $2^5\cdot3^5+3^8\cdot7^{10}+13\cdot2^9\cdot59^5=137^6$\\
+$11.46$ & $15$ & $2^8\cdot3^6\cdot17^5+2^5\cdot43^7+463^5=15\cdot17^{10}$\\
+$11.38$ & $11$ & $2^9\cdot3^{11}+11^{10}+11\cdot3^7\cdot31^5=2^7\cdot89^5$\\
+$11.28$ & $8$ & $2^{11}\cdot3^8+2^3\cdot5^5\cdot7^5+3^6\cdot29^5=109^5$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The distribution of the near-misses (position of the defective term, the bad prime, recurring exponent patterns) shows
+no structure that would suggest a polynomial family: no two relations look like specialisations of one identity.
+
+\subsection{\texorpdfstring{The family $F_1$}{The family F1}}\label{ssec:f1}
+Regrouping Price's four terms gives a $3+1$ relation:
+\begin{equation}\label{eq:f1}
+(X+Y)^5+(Y-X)^5+8Y^5=10\,Y\,(X^2+Y^2)^2 .
+\end{equation}
+For $0<X<Y$ coprime with $X$ odd and $Y$ even, the left side consists of two fifth powers and $8Y^5$, which is
+$5$-powerful since $2\mid Y$; the right side is $5$-powerful iff $v_2(Y)\ge4$; either $v_5(Y)\ge4$, or $5\nmid Y$ and
+$25\mid X^2+Y^2$; every prime $p\ne2,5$ of $Y$ has $v_p(Y)\ge5$; and every prime $p\ne5$ of $X^2+Y^2$ has
+$v_p(X^2+Y^2)\ge3$. (Since $\gcd(X,Y)=1$, $5$ divides at most one of $Y$ and $X^2+Y^2$, and
+$v_5(10Y(X^2+Y^2)^2)=1+v_5(Y)+2v_5(X^2+Y^2)$.) The last two conditions on $X^2+Y^2$ are automatic when
+$X+iY=A^3B^4C^5\cdot(\text{unit or }(2\pm i)^2)$. The program of Proposition~\ref{prop:f1search} implements exactly these
+conditions.
+
+\begin{theorem}\label{thm:f1unique}
+\emph{Source:} \code{drafts/breakthrough/recurrences-pell/sylvester.py}.
+Up to $\mathrm{GL}_2(\Q)$, \eqref{eq:f1} is the only identity $c_1L_1^5+c_2L_2^5+c_3L_3^5=LQ^2$ with $L_i,L$ rational
+linear forms and $Q$ a rational quadratic form. In particular, no indefinite $Q$ (where Pell's equation would make $Q=\pm1$
+automatic) gives one.
+\end{theorem}
+\begin{proof}
+If $L\mid Q$, then $LQ^2=cL^3M^2$ with $M$ linear: if $M$ is not proportional to $L$ its Waring rank is $4>3$ \cite{CCG};
+if $M\sim L$ it is $cL^5$, and four fifth powers of pairwise non-proportional linear forms are linearly independent. So
+$L\nmid Q$ and we may normalise $L=Y$, $Q=X^2+bXY+dY^2$. The $3\times4$ catalecticant of $YQ^2$ has a one-dimensional kernel, spanned by the
+apolar cubic $s\,(2t^2-2bst+(b^2-2d)s^2)$, of discriminant proportional to $-\operatorname{disc}(Q)$. By Sylvester's
+theorem $YQ^2$ is a sum of three fifth powers of distinct rational linear forms iff this cubic has three distinct rational
+roots (Sylvester's theorem; see \cite{Reznick} for the version over subfields of $\mathbb R$), i.e.\ iff
+$-\operatorname{disc}(Q)$ is a nonzero rational square: $Q$ is equivalent to $X^2+Y^2$.
+\end{proof}
+
+\begin{proposition}[computer-assisted, exact]\label{prop:f1search}
+\emph{Source:} \code{drafts/breakthrough/targeted-search-r5/famFc.c}.
+There is no solution of \eqref{eq:r5} of the form \eqref{eq:f1} with $Y\le10^{16}$ (so $e=10Y(X^2+Y^2)^2$ up to about
+$4\cdot10^{81}$). The C program enumerates all cube-full $n\le2T^2$ with all primitive Gaussian representations; it agrees
+with an independent Python implementation (itself tested against brute force) on the full representation sets for
+$T=10^5,10^6$ and on the total count at $T=10^{12}$ ($42{,}889{,}213$); about $1.9\cdot10^{10}$ representations were
+enumerated for $T=10^{16}$.
+\end{proposition}
+
+\begin{proposition}[computer-assisted, exact]\label{prop:square}
+\emph{Source:} \code{search/search_square_family.py}.
+The identity $(U+V)^2=U^2+2UV+V^2$ gives solutions of \eqref{eq:r5} when $V$ is odd and $5$-powerful, $U=2^km$ with
+$k\ge4$ and $m$ odd $5$-powerful, $\gcd(U,V)=1$ and $U+V$ is $3$-powerful. There is no such solution with $U,V\le4.5\cdot10^{18}$,
+so none with $e\lesssim2\cdot10^{37}$ (\code{results/r5_square_family_4.5e18.txt}; the case $V=1$ was checked separately).
+\end{proposition}
+
+\begin{theorem}\label{thm:vieta}
+\emph{Source:} \code{drafts/breakthrough/literature/NOTES.md}.
+The identity $(x+y)^5=x^5+y^5+5xy(x+y)(x^2+xy+y^2)$ with $\gcd(x,y)=1$ gives an $r=5$ solution only if $x$, $y$, $x+y$ are
+$4$-powerful (up to the factor $5$), i.e.\ only from an $r=4$ solution; by Proposition~\ref{prop:r4search} there is none
+with $(x+y)^5\le6\cdot10^{94}$.
+\end{theorem}
+\begin{proof}
+$x$, $y$, $x+y$, $x^2+xy+y^2$ are pairwise coprime up to $3$; $v_3(x^2+xy+y^2)\le1$ and $5\nmid x^2+xy+y^2$ since $-3$ is
+not a square modulo $5$. So $5xy(x+y)(x^2+xy+y^2)$ $5$-powerful forces $3\nmid x^2+xy+y^2$ and $x,y,x+y$ to be
+$5$-powerful except that one of them may have $v_5=4$; all three are then $4$-powerful.
+\end{proof}
+
+\subsection{Shapes with fixed terms: integral points}\label{ssec:mordell}
+
+\begin{proposition}[computer-assisted, exact]\label{prop:mordell}
+\emph{Source:} \code{drafts/breakthrough/generalized-fermat-shapes/mordell_fixed.py}.
+Write $a=Ax^2$ with $A$ squarefree and $e=Ez^3$ with $E$ cubefree. Fixing $N=b+c$, solutions with $e-a=N$ are integral
+points on $Y^2=X^3-A^3E^2N$. For all pairs $b<c$ of $5$-powerful numbers $\le10^5$ and all $(A,E)$ with $A^3E^2N\le10^8$
+there are $64{,}537$ curves: on the $63{,}922$ decided ones (rank proved, bases saturated, all integral points computed)
+there is no solution of \eqref{eq:r5} of any size; the remaining $615$ curves are undecided.
+\end{proposition}
+\noindent\emph{Control.} Kitamura's solution lies outside this box ($A^3E^2N\gg10^8$); as a separate end-to-end test the
+same code, run on its curve $Y^2=X^3+k$ ($k=-7^3\cdot39^2\cdot N\approx-7.06\cdot10^{16}$), proves the rank and finds it as the unique integral point
+with $Y>0$, an isolated point (\code{drafts/breakthrough/generalized-fermat-shapes/NOTES.md}).
+
+\subsection{Heuristic counts}\label{ssec:heur}
+
+\begin{heuristic}[calibrated random model]\label{heur:calib}
+\emph{Source:} \code{drafts/breakthrough/near-misses-r5/expect.py}.
+A random model of the near-miss counts, with one coprimality factor $0.223$ fitted on the near-misses (flat across
+octaves $2^{17}$--$2^{43}$), predicts $2.04$ exact solutions with $e\le2^{44}$ (observed: $2$), about $0.6$ in
+$(2^{44},10^{22}]$ (observed: $0$) and about $0.1$--$0.3$ beyond $10^{22}$. A cruder model with the asymptotic density
+$X^{-1/5}$ per dyadic range, calibrated on the two known solutions, gives about $10^{-4}$ beyond $10^{22}$; the difference
+comes from the pre-asymptotic regime. Either way the data contain no excess that a polynomial family would produce, and
+further size searches are not a realistic way to find new solutions.
+\end{heuristic}
+
+\begin{heuristic}[other families]\label{heur:other}
+Family $F_1$: about $0.03$ expected solutions beyond $Y=10^{16}$. Pure fifth powers $x^5+y^5+z^5=w$ with $w$ $5$-powerful:
+expected number with $\max\ge Z_0$ about $1.53/Z_0$, i.e.\ $7.7\cdot10^{-5}$ beyond the range covered by
+Proposition~\ref{prop:r5search} ($z>19{,}850$). $r=4$: about $1.4\cdot10^{-4}$ beyond $9\cdot10^{18}$ (singular-series model,
+which over-predicts by about $10\times$ for $r=3$).
+\end{heuristic}
+
+\subsection{Mechanisms that reduce to the above}\label{ssec:reduce}
+The following were examined and shown to reduce to the frameworks of \S\S\ref{sec:identities}--\ref{sec:geometry} or to be
+heuristically finite (details in \code{drafts/breakthrough/*/NOTES.md}):
+\begin{itemize}[leftmargin=*]
+\item \emph{$S$-units and recurrences}: if every term is a fixed number times an $S$-unit, there are finitely many
+non-degenerate solutions by Evertse--Schlickewei--Schmidt \cite{ESS} \status{theorem, cited}; Lucas and Pell sequences
+acquire primitive prime divisors to the first power \status{heuristic}.
+\item \emph{Arithmetic progressions}: relations built on $N+(N+2\delta)=2(N+\delta)$ must absorb the coefficient $2$ into
+the middle term, which forces common factors between terms in the cases examined (source notes) \status{heuristic}.
+\item \emph{Norm forms} in $\Q(i)$, $\Q(\zeta_3)$, $\Q(\zeta_5)$: they re-parametrise subsets of $5$-powerful numbers with the
+same density \status{heuristic}.
+\item \emph{Three free fifth-power variables}: such a family would be a dominant orbifold map from the Fano orbifold
+$(\PP^2,\frac45(X+Y+Z))$ to an orbifold of general type, which is not expected to exist in Campana's theory
+\cite{Campana}; we have not written out a proof \status{heuristic}. Only curves remain.
+\item \emph{Lifting the known solutions}: plane sections of their twist surfaces through the known point have genus
+$5$--$6$; dimension counts show that rational curves through a given point are over-determined \status{heuristic};
+``near-Price'' identities with one relaxed root were searched for $K\le4$, $d\le11$ modulo $p$ and none is real.
+\end{itemize}

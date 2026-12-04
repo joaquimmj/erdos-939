@@ -1,0 +1,75 @@
+\section{Reproducibility}\label{app:repro}
+
+\subsection{Software}
+Python $\ge3.9$ with \texttt{numpy} and \texttt{sympy}; PARI/GP (optional, for \code{verify.py}); Sage $10$ /
+passagemath with Singular for the Gr\"obner basis computations; a C compiler for the C programs; Lean v4.33.1 with Mathlib as
+pinned in \code{lean/lakefile.toml}.
+
+\subsection{Main commands}
+From \code{search/}:
+\begin{verbatim}
+python3 test_search.py && python3 test_search_r4.py && python3 test_search_seg.py
+python3 search_r5_seg.py 5 1e16            # ~5 min, ~2 GB
+python3 search_r5_seg.py 5 9e18            # ~1 h on 5 processes, ~5 GB
+python3 search_r5_wide.py 5 1e20 6         # ~2 h 40 on 6 processes, ~8 GB
+CKPT=../results/ckpt_r5_1e22 \
+  python3 search_r5_wide.py 5 1e22 4     # ~3 h on 4 processes
+python3 run_gen2.py 5 1e22 4               # same search, second generator
+python3 search_r4.py 4 9e18                # ~30 min on 8 processes
+python3 search_r4_alt.py 4 9e18
+python3 verify.py
+python3 identities_k3.py; sage -python identities_k4.py 5 14 0 1
+sage -python identities_general.py 5 5 0 4  # parts 0..3; EXACT=1: exact
+sage -python identities_general.py 5 6 0 4  # K = 6, parts 0..3
+\end{verbatim}
+From \code{paper/scripts/}:
+\begin{verbatim}
+python3 check_identities.py     # all displayed identities, exact
+python3 thmB_filter.py          # Pluecker test on the K = 6 timeouts
+python3 quartic_posdef.py       # positivity certificate (about 1 min)
+\end{verbatim}
+From \code{lean/}: \texttt{lake exe cache get}, \texttt{lake build}, and
+\texttt{lake env lean} \code{../paper/lean/KnownSolutions.lean}.
+
+\subsection{Hardware and timings}
+The searches ran on a laptop (macOS) and on Linux cloud containers with $4$--$8$ cores; wall-clock times are those quoted in
+\S\ref{sec:searches} and in the \code{results/} files. The $r=5$ run to $10^{20}$ reports $37{,}787$\,s because the machine
+slept during the night; the actual computing time was about $2$\,h\,$40$. The $K=6$ classification took about one day on
+four cores for the first pass and about two days for passes $2$--$3$; the timings of the agents' exploratory runs were not
+systematically recorded.
+
+\subsection{Where the data are}
+\begin{center}\small
+\begin{tabularx}{\textwidth}{@{}lX@{}}
+\toprule
+Path & Content\\
+\midrule
+\code{results/r5_*.txt}, \code{results/r4_*.txt} & raw outputs of the exhaustive searches\\
+\code{results/verification_known.txt} & protocol H on the known solutions\\
+\code{results/identities_k3_part*.txt}, \code{results/k4/}, \code{results/k4s1/} & $K=3,4$ classifications\\
+\code{results/kgen/} & $K=5,6$ classifications (\code{K5*}, \code{K6_part*}, \code{MH_part*}, \code{SP_part*}, counts)\\
+\code{notes/} & state of the problem, notes on identities, raw copies of the pages read\\
+\code{drafts/breakthrough/*/} & one folder per angle of the campaign, each with a \code{NOTES.md}\\
+\code{lean/} & Lean proofs of the solved variants\\
+\code{paper/} & this paper, its scripts and its Lean check\\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+\section{Verified solutions}\label{app:solutions}
+All rows were checked by \code{search/verify.py} (exact sum, factorisations by three methods, certified primes, joint gcd).
+
+\begin{center}\small
+\begin{tabular}{@{}cll@{}}
+\toprule
+$r$ & Solution & Source\\
+\midrule
+$3$ & $271^3+2^3\cdot3^5\cdot73^3=919^3$ & Nitaj \cite{Nitaj95}\\
+$3$ & $3^4\cdot29^3\cdot89^3+7^3\cdot11^3\cdot167^3=2^7\cdot5^4\cdot353^3$ & ABC@Home list (Prop.~\ref{prop:abchome})\\
+$5$ & $2^5\cdot17^6+7^{11}+2^5\cdot3^6\cdot7^8=3^7\cdot13^7$ & Kitamura \cite{EPforum}\\
+$5$ & $2^8\cdot3^{10}\cdot5^7+2^{12}\cdot23^6+11^5\cdot13^5=3^7\cdot61^5$ & Cambie \cite{EP939}\\
+$6$ & $2^7+2^9+5^6+7^7=2^7\cdot3^8$ & small example (repository notes)\\
+$6$ & Price's family, $B=30$, $q=31$ & Theorem~\ref{thm:price}\\
+\bottomrule
+\end{tabular}
+\end{center}
