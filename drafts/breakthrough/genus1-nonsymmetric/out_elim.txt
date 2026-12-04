@@ -1,0 +1,70 @@
+0000 0000 time 0.0 gens 1
+  factors: []
+0000 0001 time 0.0 gens 1
+  factors: []
+0000 0010 time 0.0 gens 1
+  factors: []
+0000 0011 skip
+0000 0100 time 0.0 gens 1
+  factors: []
+0000 0101 skip
+0000 0110 skip
+0000 0111 skip
+0000 1000 time 0.0 gens 1
+  factors: []
+0000 1001 skip
+0000 1010 skip
+0000 1011 skip
+0000 1100 skip
+0000 1101 skip
+0000 1110 skip
+0000 1111 skip
+0001 0000 time 0.0 gens 1
+  factors: []
+0001 0001 time 0.0 gens 1
+  factors: []
+0001 0010 time 0.0 gens 1
+  factors: []
+0001 0011 time 0.0 gens 1
+  factors: []
+0001 0100 time 0.0 gens 1
+  factors: []
+0001 0101 time 0.0 gens 1
+  factors: []
+0001 0110 skip
+0001 0111 skip
+0001 1000 time 0.0 gens 1
+  factors: []
+0001 1001 time 0.0 gens 1
+  factors: []
+0001 1010 skip
+0001 1011 skip
+0001 1100 skip
+0001 1101 skip
+0001 1110 skip
+0001 1111 skip
+0011 0000 time 4.9 gens 1
+  factors: [('b^2 + b - 1', 1)]
+0011 0001 time 0.0 gens 1
+  factors: []
+0011 0010 time 0.0 gens 1
+  factors: []
+0011 0011 skip
+0011 0100 time 0.0 gens 1
+  factors: []
+0011 0101 time 0.0 gens 1
+  factors: []
+0011 0110 time 0.0 gens 1
+  factors: []
+0011 0111 skip
+0011 1000 time 0.0 gens 1
+  factors: []
+0011 1001 time 0.0 gens 1
+  factors: []
+0011 1010 time 0.0 gens 1
+  factors: []
+0011 1011 skip
+0011 1100 skip
+0011 1101 skip
+0011 1110 skip
+0011 1111 skip

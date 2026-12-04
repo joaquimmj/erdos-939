@@ -1,0 +1,6 @@
+Kitamura: pair (0,1): log(x+y)/log e = 0.848, log g/log e = 0.000, log rad h/log e = 0.043, abc-slack = +0.205
+Kitamura: pair (0,2): log(x+y)/log e = 0.999, log g/log e = 0.135, log rad h/log e = 0.000, abc-slack = +0.291
+Kitamura: pair (1,2): log(x+y)/log e = 1.000, log g/log e = 0.607, log rad h/log e = 0.000, abc-slack = -0.086
+Cambie: pair (0,1): log(x+y)/log e = 0.999, log g/log e = 0.196, log rad h/log e = 0.000, abc-slack = +0.242
+Cambie: pair (0,2): log(x+y)/log e = 0.986, log g/log e = 0.000, log rad h/log e = 0.000, abc-slack = +0.386
+Cambie: pair (1,2): log(x+y)/log e = 0.964, log g/log e = 0.000, log rad h/log e = 0.039, abc-slack = +0.325

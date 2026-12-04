@@ -1,0 +1,1 @@
+TH=[2, 2, 2] K=4 part 2/4 FINISHED: 353 systems, 0 survivors, 0 hard, 369s

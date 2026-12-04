@@ -1,0 +1,2 @@
+last w with D>0 (p_w < 2e7): 5994  total w scanned: 1270607
+G(w) > 0 beyond scan at sampled w: []  (G is eventually decreasing: dG/dw ~ loglog w + 1 - (log w)/3 + o(1) < 0 for w > 1e6)

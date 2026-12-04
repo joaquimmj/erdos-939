@@ -1,0 +1,1 @@
+class rep k=4 h0=5 sum e=12; members 16105

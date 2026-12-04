@@ -1,0 +1,1 @@
+k 8 lam 10: HP 12*t - 6, 1 F_p-components: [HP 12*t - 6 red True singlen 1 singpts 1 genus skip(l<5) smoothpt yes]

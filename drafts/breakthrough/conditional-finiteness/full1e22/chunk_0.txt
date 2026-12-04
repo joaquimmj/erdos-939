@@ -1,0 +1,1 @@
+range [0,100000) b<=31844875394255625 NS=2671046 NT=3191130 pairs=59643386364 sums4full=20343 sums4full_localrule=20343 coprime_hits=0

@@ -1,0 +1,3 @@
+class (24, 7, -12) k 8 h0 1 1
+ member HP 24*t - 6
+ singular scheme of the member: HP 0

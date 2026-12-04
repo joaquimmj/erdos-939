@@ -1,0 +1,4 @@
+k 6 lam 0: HP 12*t - 6, 2 F_p-components: [HP 6*t - 1 red True singlen 0 singpts 0 genus skip(l<5) smoothpt yes] [HP 6*t - 1 red True singlen 0 singpts 0 genus skip(l<5) smoothpt yes]
+k 6 lam 10: HP 12*t - 6, 2 F_p-components: [HP 10*t - 3 red True singlen 0 singpts 0 genus skip(l<5) smoothpt yes] [HP 2*t + 1 red True singlen 0 singpts 0 genus skip(l<5) smoothpt yes]
+k 6 lam 9: HP 12*t - 6, 2 F_p-components: [HP 10*t - 3 red True singlen 0 singpts 0 genus skip(l<5) smoothpt yes] [HP 2*t + 1 red True singlen 0 singpts 0 genus skip(l<5) smoothpt yes]
+k 6 lam 6: HP 12*t - 6, 1 F_p-components: [HP 12*t - 6 red True singlen 1 singpts 1 genus skip(l<5) smoothpt yes]

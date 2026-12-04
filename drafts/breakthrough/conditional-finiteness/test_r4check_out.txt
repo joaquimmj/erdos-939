@@ -1,0 +1,3 @@
+k=4 B=1000000000: r4check sums=2307 hits=0 | brute sums=2307 hits=0 []
+k=3 B=10000000000: r4check sums=34799 hits=1 | brute sums=34799 hits=1 [(19902511, 756249048, 776151559)]
+all tests passed

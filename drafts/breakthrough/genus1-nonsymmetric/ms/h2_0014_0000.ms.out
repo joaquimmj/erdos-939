@@ -1,0 +1,9 @@
+#Reduced Groebner basis data
+#---
+#field characteristic: 0
+#variable order:       b
+#monomial order:       graded reverse lexicographical
+#length of basis:      1 element
+#---
+[b^10-30*b^9+155*b^8+1810*b^7-6915*b^6-92536*b^5+215840*b^4+1062560*b^3+5990720*b^2-1383680*b+973824
+]:
