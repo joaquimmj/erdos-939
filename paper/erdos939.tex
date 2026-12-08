@@ -1,14 +1,12 @@
 % Erdos Problem 939 -- research paper accompanying the repository erdos-939.
 % Build: latexmk -pdf -interaction=nonstopmode erdos939.tex ; then latexmk -c
-\documentclass[11pt]{amsart}
+\documentclass[11pt]{article}
 \usepackage[utf8]{inputenc}
-\usepackage[T1]{fontenc}
-\usepackage{lmodern}
 \usepackage{amsmath,amssymb,amsthm,mathtools}
 \usepackage{booktabs,tabularx,longtable}
 \usepackage[margin=1in]{geometry}
 \usepackage{enumitem}
-\usepackage{microtype}
+\usepackage[expansion=false]{microtype}
 \usepackage{xcolor}
 \usepackage{xurl}
 \Urlmuskip=0mu
@@ -39,12 +37,15 @@
 \newcommand{\code}[1]{{\normalfont\nolinkurl{#1}}}
 \newcommand{\status}[1]{\emph{[#1]}}
 
-\title[On Erd\H{o}s Problem 939]{On Erd\H{o}s Problem 939: computations, identities and obstructions for sums of $r$-powerful numbers}
-\author{Joaquim Manji-Jung}
-\address{Paris, France}
-\date{Version 1, 4 December 2026}
+\title{On Erd\H{o}s Problem 939: computations, identities and obstructions for sums of $r$-powerful numbers}
+\author{Joaquim Manji-Jung\\ Paris}
+\date{December 4, 2026; revised December 8, 2026\\[2pt] {\small Preprint, not peer reviewed}}
 
 \begin{document}
+
+
+
+\maketitle
 
 \begin{abstract}
 Erd\H{o}s Problem~939 asks, for $r\ge 4$, whether a sum of $r-2$ coprime $r$-powerful numbers can be $r$-powerful, and
@@ -66,7 +67,6 @@ share primes between terms. No new solution and no family is found; the problem 
 statement is labelled by its status (proof, computer-assisted with the exact nature of the check, or heuristic).
 \end{abstract}
 
-\maketitle
 \tableofcontents
 
 \input{sections/intro}
